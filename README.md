@@ -4,7 +4,7 @@ Open, machine-readable headword lists extracted from three printed Uyghur
 dictionaries, released as plain TSV under CC BY 4.0.
 
 <!-- stats:headline -->
-**131,731 written forms** and **48,182 sub-entry phrases**, each traceable to
+**131,748 written forms** and **48,146 sub-entry phrases**, each traceable to
 the scanned column it came from.
 <!-- stats:end -->
 
@@ -24,10 +24,12 @@ volumes; 2011, two volumes) were converted to spreadsheets with Tesseract and
 `gemini-3.1-flash-lite`. `gemini-3.1-pro-preview` then compared each spreadsheet
 against the scanned pages and flagged likely errors. A native speaker checked
 every flag against the scan, one by one, and the headword lists were built and
-published here. The remaining headwords are being checked manually one by one, with
-corrections pushed to this repository as they are made.
+published here. Every entry is then checked by hand against the scan, one by
+one. The 2009 imla list is finished: all of its entries are verified (v1.4.0).
+The 1990s and 2011 lists are next, with corrections pushed to this repository
+as they are made.
 
-\* **Human-in-the-Loop Verified (In Progress):** Entries are actively being hand-audited against original scans. The `status_v1` column tracks the real-time verification status as we release ongoing updates.
+\* **Human-in-the-Loop Verified:** The `status_v1` column shows, for every entry, whether a human has checked it against the original scan.
 
 ---
 
@@ -47,7 +49,7 @@ To counteract this, 1,120 entries were reviewed individually across two rounds. 
 
 This is a deliberate editorial intervention, and we prioritize absolute transparency over silent deletion. Every removed entry is documented in [`excluded/excluded_wordlist.tsv`](excluded/excluded_wordlist.tsv) alongside its original `row_id`, source dictionary, and scanned page, allowing anyone who disagrees with this assessment to trace or reverse the decision. Crucially, this curation was performed word-by-word by a native Uyghur speaker rather than by automated pattern matching. This human review ensures precision; for example, several rejected Chinese transliterations share spellings with legitimate Uyghur homographs (such as جازا *punishment*, پەن *science*, and باشى *his head*), which remain fully intact and protected within the dataset.
 
-**This list will grow, and entries may be restored.** The 2009 imla dictionary has no etymology column at all, so its transliterations cannot be identified systematically — they are found by cross-reference against the 2011 dictionary, or one at a time during the ongoing audit. Expect further removals as that work proceeds. Equally, a removal is a judgment and not a verdict: where the community makes a case that a form did enter ordinary Uyghur usage, it can be restored. Open an issue.
+**This list will grow, and entries may be restored.** The 2009 imla dictionary has no etymology column at all, so its transliterations cannot be identified systematically — they are found by cross-reference against the 2011 dictionary, or one at a time during the audit. Expect further removals as that work proceeds. Equally, a removal is a judgment and not a verdict: where the community makes a case that a form did enter ordinary Uyghur usage, it can be restored. Open an issue.
 
 ---
 
@@ -105,19 +107,17 @@ orthography, not of senses.
 <!-- stats:coverage -->
 | work | headwords | sub-entries | verified | excluded |
 |---|---|---|---|---|
-| [Imla Lughiti 2009](data/imla_lughiti_2009/) | 37,946 | 43,353 | 21,292 | 312 |
-| [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 53,792 | 4,829 | 10,840 | 443 |
-| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 39,993 | 0 | 8,298 | 350 |
-| **total** | **131,731** | **48,182** | **40,430** | **1,105** |
+| [Imla Lughiti 2009](data/imla_lughiti_2009/) | 37,963 | 43,317 | 37,963 | 312 |
+| [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 53,792 | 4,829 | 10,849 | 443 |
+| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 39,993 | 0 | 8,390 | 350 |
+| **total** | **131,748** | **48,146** | **57,202** | **1,105** |
 <!-- stats:end -->
 
 Counts are **after** the exclusions described above; the *excluded* column shows
-how many rows were removed from each work. The verified headword count is
-40,430 out of the 131,731 headwords. Sub-entries are verified at the same
-time as their parent headwords. So, the newly verified figure in the changelog
-is the total of both the verified headwords and the words in their
-sub-entries. Therefore, the figure in the changelog is larger than the change
-shown in this table, especially regarding the 2009 Imla dictionary.
+how many rows were removed from each work. The *verified* column counts
+headwords only. Sub-entries are verified together with their parent headword,
+and the "newly verified" figures in the changelog count both, so they are
+larger than the change in this column, especially for the 2009 dictionary.
 
 Load a whole multi-volume work with a glob:
 
@@ -134,10 +134,11 @@ df = pd.concat(pd.read_csv(f, sep="\t", dtype=str)
 **These files change. That is the point, not a defect.**
 
 The lists were produced by OCR of printed scans and then audited by a native
-speaker, page by page, against the original images. The audit is ongoing and
-will take months. Expect a steady stream of corrections, and expect the raw
-counts above to drift as errors are fixed, duplicates merge, and skipped
-entries are restored.
+speaker, page by page, against the original images. The 2009 imla dictionary
+has been audited entry by entry in full (v1.4.0); the 1990s and 2011
+dictionaries are still in progress. Expect a steady stream of corrections, and
+expect the raw counts above to drift as errors are fixed, duplicates merge, and
+skipped entries are restored.
 
 Pin a release tag or a DOI if you need reproducibility. Track `main` if you want
 the most correct data.
@@ -152,7 +153,7 @@ the most correct data.
 - *blank* — the entry was added after round 1 had already passed that page.
 
 <!-- stats:verified -->
-Currently **40,430 of 131,731 forms (30.7%) are verified**.
+Currently **57,202 of 131,748 forms (43.4%) are verified**.
 <!-- stats:end -->
 
  When round 2 begins, a
@@ -165,14 +166,15 @@ its last non-empty `status_vN` column.**
 The 2009 list was compared with Gheyret's independent digitization of the
 same dictionary ([gheyret/imlalughet](https://github.com/gheyret/imlalughet)).
 Of 80,864 entries, 1,357 (1.7%) differed; each was resolved against the scan.
-743 were our OCR errors (now corrected), 320 were errors in the other list,
+742 were our OCR errors (now corrected), 315 were errors in the other list,
 162 were misprints in the book itself (corrected, see
-[`audit/print_errors.tsv`](audit/print_errors.tsv)), 117 are genuine spelling
-variants kept as printed, and 15 were alignment artefacts. 269 of our errors
+[`audit/print_errors.tsv`](audit/print_errors.tsv)), 121 are genuine spelling
+variants kept as printed, and 17 were alignment artefacts. 269 of our errors
 were in rows already marked `verified`: a single human pass misses things,
 which is why a second, independent source is worth having. Errors that both
-digitizations share cannot show up in such a comparison, so the manual audit
-continues. Details in [`audit/README.md`](audit/README.md).
+digitizations share cannot show up in such a comparison; the full manual audit
+of the 2009 list (v1.4.0) covered those, and also corrected ten of the
+cross-check's own resolutions. Details in [`audit/README.md`](audit/README.md).
 
 ### Known limitations
 
@@ -200,10 +202,13 @@ These are errors of the source, not of the extraction. Where the intended form
 is unambiguous it is corrected and noted in the changelog; where it is not, the
 printed form stands. Misprints found during the audit are listed, with the
 printed and corrected forms, in
-[`audit/print_errors.tsv`](audit/print_errors.tsv).
+[`audit/print_errors.tsv`](audit/print_errors.tsv). Most of the 2009 misprints
+were found through the cross-check above.
 
-**Remaining OCR errors, and missing or spurious entries.** 69.3% of entries have
-not yet been checked by a human. Assume a residual error rate in that portion.
+**Remaining OCR errors, and missing or spurious entries.** Every entry of the
+2009 list has been checked by a human. In the 1990s and 2011 lists, entries
+still marked `unverified` (see the table above) have not; assume a residual
+error rate in that portion.
 The audit finds three distinct problems, not one: characters misread by OCR,
 headwords the OCR skipped entirely, and — where a machine-assisted pass was
 used — plausible-looking entries that are not in the printed dictionary at all.
@@ -255,6 +260,43 @@ accuracy fell to 80%. Where it required understanding how a Uyghur dictionary is
 organized, it collapsed to 7%: the model repeatedly reported compounds as
 "missing headwords" when they were already present as sub-entries of the
 preceding lemma, which is simply how this dictionary lists compounds.
+
+### Imla Lughiti 2009: what the model missed
+
+Precision says how often a proposal was right. It cannot say how many errors
+the model never proposed. The 2009 list has now been checked by hand, entry by
+entry (v1.4.0), so for this dictionary the misses can be counted: every OCR
+error corrected after the model's pass is one it did not catch. The model had
+read every column of the book.
+
+| error class                                     | model found | found later by hand | recall |
+| ----------------------------------------------- | ----------- | ------------------- | ------ |
+| `split_parenthetical` — text in the wrong column | 482         | 24                  | 95.3%  |
+| `wrong_characters` — spelling                    | 2,470       | 1,551               | 61.4%  |
+| `missing_headword` — entry skipped by OCR        | 29          | 21                  | 58.0%  |
+
+**It found six spelling errors in ten.** After the model's pass the list
+still held 1,551 spelling errors: 716 surfaced through the cross-check with an
+independent digitization and 835 in the manual audit. Round 1's corpus screens
+had already documented 79 more, not traceable row by row; counted in, recall
+falls to 60.2%. Recall was higher in headwords (68.0%) than in sub-entries
+(55.8%). Put together with the precision above, the model was wrong about one
+spelling proposal in five *and* left four spelling errors in ten untouched.
+
+**Seeing an error is not fixing it.** In 125 of the misses the model flagged
+the right cell but proposed the wrong spelling. In the other direction, 32
+proposals that the round-1 review rejected turned out to be right; they count
+as found here, and the precision table above is left as published.
+
+**Layout beats language again.** The model caught almost every piece of text
+in the wrong column, and missed four spelling errors in ten.
+
+These are upper bounds on recall: an error that neither the model nor the
+manual audit found is not counted. Misprints of the printed book, formatting
+changes, moved entries and encoding errors (invisible on the scan) are left
+out; about 40 further structural fixes could not be assigned to one class.
+Every miss is listed in [`audit/gemini_recall.tsv`](audit/), so the table can
+be recomputed.
 
 ### Izahliq Lughet 2011
 
@@ -386,7 +428,8 @@ one that predicts it.
 **A triage rule that works.** Review structural findings first. Treat any
 single-vowel "correction" toward a more familiar form, and any proposal whose
 result does not occur elsewhere in the same book, as probably wrong until the
-scan says otherwise.
+scan says otherwise. And do not treat a page the model passed as checked: in
+the 2009 dictionary it left four spelling errors in ten behind.
 
 All figures are from the first audit round (`status_v1`). The 1990s vowel and
 edit-pattern counts were recomputed uniformly from the six `Processed` sheets,
@@ -411,6 +454,10 @@ for the models that will be asked to help correct the next dictionary.
 
 - **[uyghur-normalizer](https://github.com/UyghurReferenceTexts/uyghur-normalizer)**
   — orthographic normalization to the 2009 standard.
+- **[gheyret/imlalughet](https://github.com/gheyret/imlalughet)** — an
+  independent digitization of the 2009 imla dictionary. The 2009 lists here
+  were cross-checked against it; every difference was resolved against the
+  scan, in both directions ([`audit/gheyret_crosscheck.tsv`](audit/)).
 
 ## Sources
 

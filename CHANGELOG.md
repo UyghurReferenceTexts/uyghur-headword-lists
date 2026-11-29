@@ -20,6 +20,35 @@ that row was deleted, not renumbered.
 
 ## [Unreleased]
 
+## [1.4.0] — 2026-11-28
+
+136 entries corrected, 20 headwords added, 3 removed, 33,988 newly verified.
+
+The manual audit of the 2009 imla dictionary is complete (November 28, 2026). Every headword and
+sub-entry has been checked against the scanned page, and every 2009 entry is
+now marked `verified`. This finishes round 1 for the 2009 list; the 1990s and
+2011 lists continue. The audit also caught OCR errors that both our extraction
+and Gheyret's independent digitization shared, which the 1.3.4 cross-check
+could not see.
+
+### Changed
+- `imla_lughiti_2009` — 134 entries corrected, 20 headwords added, 3 removed, 19 sub-entries added, 55 sub-entries removed, 33,880 newly verified.
+- `izahliq_lughet_1990s_v3` — 1 newly verified.
+- `izahliq_lughet_1990s_v5` — 2 newly verified.
+- `izahliq_lughet_1990s_v6` — 13 newly verified.
+- `izahliq_lughet_2011_v1` — 32 newly verified.
+- `izahliq_lughet_2011_v2` — 2 entries corrected, 60 newly verified.
+
+### Corrected by hand
+* `imla_lughiti_2009` — 40 OCR misspellings corrected by hand (15 headwords, 25 sub-entries); 16 headword rows inserted; 43 sub-entries moved out of a sub-entry cell (mostly into their own headword rows); 15 entries removed; 6 sub-entries added; 1 POS labels changed; 16,648 headwords and 17,255 sub-entries newly verified.
+
+### Added
+- `audit/gemini_recall.tsv` — every error the model missed in the 2009 dictionary (1,628 rows), now that every entry has been checked by hand. The README benchmark section gains a recall table: the model found 61.4% of the real spelling errors (2,470 of 4,021), 95.3% of the text in the wrong column and 58.0% of the skipped headwords. Method, exclusions and a reproduction snippet in `audit/README.md`.
+
+### Changed (audit data)
+- `audit/gheyret_crosscheck.tsv` — revised after the full audit. Ten resolutions changed: `D_11468` and `D_19202` his_wrong → his_normalized; `D_23197` print_error → variant (both forms are printed headwords); `D_26974` ours_wrong → era_form; `D_25748` ours_wrong → print_error; `D_20862` and `D_28918` ours_wrong → misaligned; `D_22124`, `D_33321` and `D_18615` his_wrong → ours_wrong. Totals are now 742 ours_wrong, 315 his_wrong, 162 print_error, 92 his_normalized, 20 variant, 9 era_form, 17 misaligned. `published_form` follows the audited list, and a working note published by mistake on `D_29112` was removed.
+- `audit/print_errors.tsv` — 2009 dictionary: 14 misprints added (13 found by the manual audit, plus `D_25748` from the revised cross-check); `D_23197` removed. References to internal worksheet rows were removed from the notes.
+
 ## [1.3.4] — 2026-10-30
 
 881 entries corrected, 18 headwords added, 23 removed, 178 newly verified.
