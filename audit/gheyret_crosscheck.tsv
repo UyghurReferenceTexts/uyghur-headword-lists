@@ -96,7 +96,7 @@ D_11143	headword	verified	243_col3.png	جالاقىشت _	جالاقشىت _	our
 D_11357	headword	verified	249_col1.png	جەلپىكارلىق	جەلپكارلىق	ours_wrong	جەلپكارلىق	
 D_11418	headword	verified	250_col1.png	جورتىش _	جورىتىش _	ours_wrong	جورىتىش _	
 D_11456	headword	verified	250_col3.png	جويۇز	جوپۇز	his_wrong	جويۇز	
-D_11468	headword	verified	251_col1.png	جۇخارگۈل	جۈخارگۈل	his_wrong	جۇخارگۈل	
+D_11468	headword	verified	251_col1.png	جۇخارگۈل	جۈخارگۈل	his_normalized	جۇخارگۈل	Kept as printed: scan shows جۇخارگۈل, used throughout 2009 (headword and sub-entries D_19202, D_21088, D_24974) and the 1990s headword (D90-2-05760 h, verified). 2011 form: جۈخارگۈل (D01-11970 h). Resolution changed from his_wrong in v1.4.0, after the full manual audit.
 D_11486	headword	verified	251_col1.png	جۇشۇەي	جۇشۈەي	his_wrong	جۇشۇەي	
 D_11618	headword	verified	254_col1.png	جۈسۈنلە _	جۈسۈنلەن _	ours_wrong	جۈسۈنلەن _	
 D_11657	headword	verified	254_col3.png	جېكى _	جېكە-	his_wrong	جېكى _	
@@ -214,7 +214,7 @@ D_20653	headword	unverified	447_col2.png	فاسسيولا	فاسسىيولا	our
 D_20694	headword	unverified	448_col1.png	فوتوئېلېكترون	فوتوئېلېكتىرون	ours_wrong	فوتوئېلېكتىرون	
 D_20736	headword	unverified	449_col1.png	فولكلورشۇناس (فولكلورشۇناسى)	فولكلورشۇناس (فولكلورشۇناس)	his_wrong	فولكلورشۇناس (فولكلورشۇناسى)	
 D_20837	headword	unverified	450_col3.png	فىلوگىستون	فىلوكىستون	his_wrong	فىلوگىستون	
-D_20862	headword	unverified	451_col1.png	قابىن	قابىل	ours_wrong	قابىل	
+D_20862	headword	unverified	451_col1.png	قابىن	قابىل	misaligned	قابىن	misaligned: scan shows قابىن, as extracted (alphabetical position after قابىلىيەتلىك confirms it; attested in the 1990s definition D90-1-05326 d). The comparison paired it with Gheyret's قابىل, which is the headword D_20856. Resolution changed from ours_wrong in v1.4.0, after the full manual audit.
 D_20871	headword	unverified	451_col2.png	قاپارتىلا _	قاپارتىل _	ours_wrong	قاپارتىل _	
 D_20878	headword	unverified	452_col1.png	قاپاڭئوت	قاپاقئوت	ours_wrong	قاپاقئوت	
 D_20904	headword	unverified	452_col2.png	قاپقان - توزاق	قاپقان-تۇزاق	his_wrong	قاپقان - توزاق	
@@ -229,7 +229,7 @@ D_21543	headword	unverified	468_col1.png	قاڭسە _	قاڭسى _	ours_wrong	ق
 D_21571	headword	unverified	468_col3.png	قالاڭقۇرماق	قالاڭۇرماق	his_wrong	قالاڭقۇرماق	
 D_21639	headword	unverified	470_col1.png	قاماڭلىق	قاماقلىق	ours_wrong	قاماقلىق	
 D_21899	headword	unverified	477_col1.png	قەبىلەچىلىك	قەبىلىچىلىك	ours_wrong	قەبىلىچىلىك	
-D_22124	headword	unverified	482_col1.png	قوداڭشە _	قوداڭشى _	his_wrong	قوداڭشە _	
+D_22124	headword	unverified	482_col1.png	قوداڭشە _	قوداڭشى _	ours_wrong	قوداڭشى _	Scan shows قوداڭشى _, as in its own sub-entries قوداڭشىماق, قوداڭشىش. Resolution changed from his_wrong in v1.4.0, after the full manual audit.
 D_22189	headword	unverified	483_col3.png	قورلۇغ	قورلۇق	his_wrong	قورلۇغ	
 D_22490	headword	unverified	492_col3.png	قوۋۇق²	قوۋۇق2	his_wrong	قوۋۇق²	
 D_22545	headword	unverified	494_col1.png	قۇتگىيا	قۇتگىياھ	his_wrong	قۇتگىيا	
@@ -248,7 +248,7 @@ D_23060	headword	unverified	507_col1.png	قىتىڭشە _	قىتىڭشى _	ours_
 D_23112	headword	unverified	508_col1.png	قىرچىلا _	قىرچىل _	ours_wrong	قىرچىل _	
 D_23120	headword	unverified	508_col2.png	قىرسىدە	قىرسسىدە	ours_wrong	قىرسسىدە	
 D_23192	headword	unverified	510_col1.png	قىزا	قىز	his_wrong	قىزا	
-D_23197	headword	unverified	510_col1.png	قىزەنگۈل	قىزەيگۈل	print_error	قىزەيگۈل	print_error: scan shows قىزەنگۈل; 2009's own headword قىزەيگۈل (D_23198 h).
+D_23197	headword	unverified	510_col1.png	قىزەنگۈل	قىزەيگۈل	variant	قىزەنگۈل	Both printed: 2009 gives قىزەنگۈل (D_23197) and قىزەيگۈل (D_23198) as consecutive headwords; neither is in 2011 or the 1990s. Kept as printed. Resolution changed from print_error in v1.4.0, after the full manual audit.
 D_23254	headword	unverified	512_col3.png	قىزىلپىچە	قىزىلپېجە	ours_wrong	قىزىلپېجە	
 D_23257	headword	unverified	512_col3.png	قىزىلجولا	قىزىلجۇلا	ours_wrong	قىزىلجۇلا	
 D_23286	headword	unverified	513_col1.png	قىستا - قىستاق	قىستا-قىستاڭ	ours_wrong	قىستا - قىستاڭ	
@@ -347,7 +347,7 @@ D_26873	headword	unverified	594_col2.png	لالو	لالۇ	print_error	لالۇ	
 D_26881	headword	unverified	594_col3.png	لاماركىزم	لامارگىزم	his_wrong	لاماركىزم	
 D_26882	headword	unverified	594_col3.png	لامپا	لامبا	ours_wrong	لامبا	
 D_26965	headword	unverified	596_col1.png	لەپەڭشە _	لەپەڭشى _	ours_wrong	لەپەڭشى _	
-D_26974	headword	unverified	596_col2.png	لەپشىرىن	لەپشېرىن	ours_wrong	لەپشېرىن	print error. Follow the rules: D01-20749, "شېرىن", «شېرىن» سۆزىنىڭ باش بوغۇمى ئانا تىلىمىزنىڭ ئۆلچەملىك ئىملا نىزامىدا جەزمەن «ئې» تاۋۇشى بىلەن (شېرىن) يېزىلىدۇ. سۆز بىرىكمە ھالەتتە كەلسىمۇ، شۇ ئاساسىي يىلتىزدىكى «شې-» بوغۇمىنىڭ «ئې» تاۋۇشى ئۆزگەرمەستىن ساقلىنىدۇ 
+D_26974	headword	unverified	596_col2.png	لەپشىرىن	لەپشېرىن	era_form	لەپشىرىن	era_form: scan shows لەپشىرىن, exactly as the 1990s headword D90-4-09830 (dialect word). Kept as printed. Rule-based 2011 form: لەپشېرىن (2011 has no entry; its شېرىن D01-20749 says the first syllable takes ې). Resolution changed from ours_wrong in v1.4.0, after the full manual audit.
 D_27034	headword	unverified	597_col2.png	لەڭگىدە	لەڭڭىدە	ours_wrong	لەڭڭىدە	
 D_27041	headword	unverified	597_col2.png	لەلەڭشە _	لەلەڭشى _	ours_wrong	لەلەڭشى _	
 D_27051	headword	unverified	597_col3.png	لەنەتلە _	لەنەتلەن _	ours_wrong	لەنەتلەن _	
@@ -387,7 +387,7 @@ D_28865	headword	unverified	638_col1.png	مۇنقەرىز	مۇنقەرز	era_for
 D_28866	headword	unverified	638_col1.png	مۇنقەرىزچىلىك	مۇنقەرزچىلىك	era_form	مۇنقەرىزچىلىك	era_form: 2009 prints مۇنقەرىز consistently (headwords D_28865–67 and sub-entries). 2011 form: مۇنقەرز (D02-08649 h, D02-08654 h); 1990s also مۇنقەرز (D90-5-02504 h, D90-5-02507 h).
 D_28867	headword	unverified	638_col1.png	مۇنقەرىزلىك	مۇنقەرزلىك	era_form	مۇنقەرىزلىك	era_form: 2009 prints مۇنقەرىز consistently (headwords D_28865–67 and sub-entries). 2011 form: مۇنقەرز (D02-08649 h, D02-08654 h); 1990s also مۇنقەرز (D90-5-02504 h, D90-5-02507 h).
 D_28899	headword	unverified	639_col1.png	مۇۋەببەلىسپىت	مۇۋەببەلسىپىت	his_normalized	مۇۋەببەلىسپىت	spelling variant: 1990s D90-5-02567 agrees with the print; 2011 D02-08701 spells مۇۋەببەلسىپىت. Kept as printed.
-D_28918	headword	unverified	639_col2.png	مۆتىدىللىك	مۆتىدىل	ours_wrong	مۆتىدىل	
+D_28918	headword	unverified	639_col2.png	مۆتىدىللىك	مۆتىدىل	misaligned	مۆتىدىللىك	misaligned: scan shows مۆتىدىللىك, as extracted. The comparison paired it with Gheyret's مۆتىدىل, which is the headword D_28916. Resolution changed from ours_wrong in v1.4.0, after the full manual audit.
 D_28966	headword	unverified	640_col2.png	مۆنۈرمەك	مۆنۈرىمەك	ours_wrong	مۆنۈرىمەك	
 D_29007	headword	verified	641_col1.png	مۈشۈكقۇيرۇق	مۈشۈگقۇيرۇق	his_wrong	مۈشۈكقۇيرۇق	
 D_29029	headword	unverified	641_col3.png	مۈلكى	مۈلكىي	ours_wrong	مۈلكىي	
@@ -455,7 +455,7 @@ D_33258	headword	unverified	740_col3.png	ۋاستەپەرەس	ۋاسىتەپەر
 D_33264	headword	unverified	741_col2.png	ۋاسدەميان = ۋاسا تاق	ۋاسىدەميان = ۋاسا تاق	ours_wrong	ۋاسىدەميان = ۋاسا تاق	
 D_33267	headword	unverified	741_col2.png	ۋاشاڭ = پاساك¹	ۋاشاڭ = پاساڭ¹	ours_wrong	ۋاشاڭ = پاساڭ¹	
 D_33273	headword	unverified	741_col2.png	ۋاغجىر	ۋاغچىر	his_wrong	ۋاغجىر	
-D_33321	headword	unverified	742_col3.png	ۋاڭشە _	ۋاڭشى _	his_wrong	ۋاڭشە _	
+D_33321	headword	unverified	742_col3.png	ۋاڭشە _	ۋاڭشى _	ours_wrong	ۋاڭشى _	Scan shows ۋاڭشى _, as in its own sub-entries ۋاڭشىماق, ۋاڭشىش. Resolution changed from his_wrong in v1.4.0, after the full manual audit.
 D_33430	headword	verified	744_col3.png	ۋەسىل (ۋەسىلى)	ۋەسىل (ۋەسلى)	ours_wrong	ۋەسىل (ۋەسلى)	
 D_33479	headword	unverified	745_col2.png	ۋولفگراف	ۋولىفگراف	ours_wrong	ۋولىفگراف	
 D_33657	headword	unverified	749_col2.png	ئېتىكلىق	ئېتىكىلىق	ours_wrong	ئېتىكىلىق	
@@ -697,7 +697,7 @@ D_11039	sub-entry	verified	241_col3.png	جازا لاگىرى	جازا لاگې�
 D_11223	sub-entry	verified	246_col2.png	جاھاننى ئاستىن - ئۈستۈن قىلماق	جاھاننى ئاستىن-ئۈستۈن تىلماق	his_wrong	جاھاننى ئاستىن - ئۈستۈن قىلماق	
 D_11379	sub-entry	verified	249_col2.png	جەنۇبىي ماگنىت قۇتۇبى	جەنۇبىي ماگنىت قۇتۇپى	print_error	جەنۇبىي ماگنىت قۇتۇپى	print_error: scan shows قۇتۇبى; 2009's own headword ئېلېكتىرود = ئېلېكتىر قۇتۇپى (D_34055 h) and sub-entries D_01414, D_17086, D_27588 have قۇتۇپى, as do 2011 (D02-07054 h) and 1990s (D90-2-05661 h).
 D_11512	sub-entry	verified	251_col3.png	جۇڭغار بوۋانىسى	جۇڭغار بۇۋانىسى	his_wrong	جۇڭغار بوۋانىسى	
-D_11514	sub-entry	verified	251_col3.png	جۇڭگو پېچەكگۈلى	جۇڭگو پىچەكگۈلى	print_error	جۇڭگو پىچەكگۈلى	print_error: scan shows پېچەكگۈلى; 2009's own headword پىچەكگۈل (D_06954 h) and sub-entry ئېتىز پىچەكگۈلى (D_33638), also 2011 (D01-07166 h). پېچەكگۈل also printed in 2009 D_20446 (غۇژمەك).
+D_11514	sub-entry	verified	251_col3.png	جۇڭگو پېچەكگۈلى	جۇڭگو پىچەكگۈلى	print_error	جۇڭگو پىچەكگۈلى	print_error: scan shows پېچەكگۈلى; 2009's own headword پىچەكگۈل (D_06954 h), also 2011 (D01-07166 h). پېچەكگۈل also printed in 2009 D_20446 (غۇژمەك).
 D_11753	sub-entry	verified	256_col3.png	جىگەر زۇلۈكى	جىگەر زۈلۈكى	ours_wrong	جىگەر زۈلۈكى	
 D_11870	sub-entry	verified	259_col2.png	جىنسىي ئۆسپورا	جىنسىي ئىسپورا	ours_wrong	جىنسىي ئىسپورا	
 D_11880	sub-entry	verified	259_col3.png	جىنۇ تىلى	جىنو تىلى	ours_wrong	جىنو تىلى	
@@ -808,7 +808,7 @@ D_18560	sub-entry	verified	401_col2.png	سېسىق كامپورا	سېسىق ك�
 D_18577	sub-entry	unverified	401_col3.png	سېغىن ئىنىك	سېغىن ئىنەك	ours_wrong	سېغىن ئىنەك	
 D_18593	sub-entry	verified	402_col1.png	سېكۇنت كۇپ مېتىر	سېكۇنت كۇب مېتىر	print_error	سېكۇنت كۇب مېتىر	print_error: scan shows كۇپ مېتىر (كۇپ = vat, D_23594); «كۇپ مېتىر» found nowhere else. 2009's own headword كۇب (D_24615) has the sub-entry كۇب مېتىر, as does 2011 (D02-03940).
 D_18615	sub-entry	verified	402_col2.png	سېلىشتۇرما سەنئەتتەشۇناسلىق	سېلىشتۇرما سەنئەتشۇناسلىق	ours_wrong	سېلىشتۇرما سەنئەتشۇناسلىق	
-D_18615	sub-entry	verified	402_col2.png	سېلىشتۇرما ئىستاتىستىكا	سېلىشتۇرما ئىستىلىستىكا	his_wrong	سېلىشتۇرما ئىستاتىستىكا	
+D_18615	sub-entry	verified	402_col2.png	سېلىشتۇرما ئىستاتىستىكا	سېلىشتۇرما ئىستىلىستىكا	ours_wrong	سېلىشتۇرما ئىستىلىستىكا	Scan shows سېلىشتۇرما ئىستىلىستىكا. Resolution changed from his_wrong in v1.4.0, after the full manual audit.
 D_18655	sub-entry	verified	403_col3.png	سېھىرلىتمەك	سېھىرلەتمەك	ours_wrong	سېھىرلەتمەك	
 D_18657	sub-entry	verified	403_col3.png	سېھىرلىنمەك	سېھىرلەنمەك	ours_wrong	سېھىرلەنمەك	
 D_18675	sub-entry	unverified	404_col1.png	سىبىرىيە ئاغىمچىنى	سىبىرىيە ئاغمىخىنى	ours_wrong	سىبىرىيە ئاغمىخىنى	
@@ -833,7 +833,7 @@ D_19121	sub-entry	unverified	414_col3.png	سىير خوجىلىقى	سىيىر �
 D_19144	sub-entry	unverified	415_col2.png	شاپتۇل پېتى	شاپتۇل پىتى	ours_wrong	شاپتۇل پىتى	
 D_19144	sub-entry	unverified	415_col2.png	شاپتۇل قېپى	شاپتۇل قېقى	ours_wrong	شاپتۇل قېقى	
 D_19202	sub-entry	unverified	416_col3.png	شادا پاپورتنىك	شادا پاپوروتنىك	his_wrong	شادا پاپورتنىك	
-D_19202	sub-entry	unverified	416_col3.png	شادا جۇخارگۈل	شادا جۈخارگۈل	his_wrong	شادا جۇخارگۈل	
+D_19202	sub-entry	unverified	416_col3.png	شادا جۇخارگۈل	شادا جۈخارگۈل	his_normalized	شادا جۇخارگۈل	Kept as printed: scan shows جۇخارگۈل, which is 2009's own headword (D_11468 h) and the 1990s headword (D90-2-05760 h, verified). Same as D_11468, D_21088 «قارا جۇخارگۈل», D_24974 «كۆك جۇخارگۈل». 2011 form: جۈخارگۈل (D01-11970 h). Resolution changed from his_wrong in v1.4.0, after the full manual audit.
 D_19209	sub-entry	verified	417_col1.png	شادلاندۇرۇلىماق	شادلاندۇرۇلماق	ours_wrong	شادلاندۇرۇلماق	
 D_19314	sub-entry	unverified	418_col3.png	شال پاخلى	شال پاخىلى	ours_wrong	شال پاخىلى	
 D_19314	sub-entry	unverified	418_col3.png	شال پېتى	شال پىتى	ours_wrong	شال پىتى	
@@ -857,7 +857,7 @@ D_19998	sub-entry	unverified	433_col1.png	شىلتەش	شىلتىش	ours_wrong	�
 D_20000	sub-entry	unverified	433_col1.png	شىلتەڭ ئاتماق	شىلتىڭ ئاتماق	ours_wrong	شىلتىڭ ئاتماق	
 D_20274	sub-entry	unverified	439_col1.png	غەلىتە رېتىم	غەلىتە رىتىم	print_error	غەلىتە رىتىم	print_error: scan shows رېتىم. 2009's own headword رىتىم (D_16135 h), also 2011 (D01-17119 h) and 1990s (D90-3-02840 h). رېتىم only in one 2011 definition (D02-01575).
 D_20312	sub-entry	unverified	440_col1.png	غەيرىي رېتسىپ	غەيرىي رېتسېپ	his_normalized	غەيرىي رېتسىپ	Kept as printed: scan shows رېتسىپ, as in 2009 D_27876 and D_28609, 2011 D02-10092 d and 1990s D90-5-04408 d. Gheyret's form: رېتسېپ (2009 D_16070 h; 2011 D01-17052 h).
-D_20446	sub-entry	unverified	442_col3.png	غۇژمەك پېچەكگۈل	غۇژمەك پىچەكگۈل	print_error	غۇژمەك پىچەكگۈل	print_error: scan shows پېچەكگۈل; 2009's own headword پىچەكگۈل (D_06954 h) and sub-entry ئېتىز پىچەكگۈلى (D_33638), also 2011 (D01-07166 h). Same misprint as D_11514.
+D_20446	sub-entry	unverified	442_col3.png	غۇژمەك پېچەكگۈل	غۇژمەك پىچەكگۈل	print_error	غۇژمەك پىچەكگۈل	print_error: scan shows پېچەكگۈل; 2009's own headword پىچەكگۈل (D_06954 h), also 2011 (D01-07166 h). Same misprint as D_11514.
 D_20786	sub-entry	unverified	449_col3.png	فېنىتوئىن ناترى	فېنىتوئىن ناترىي	print_error	فېنىتوئىن ناترىي	print_error: scan shows ناترى (found nowhere). 2009's own headword ناترىي (D_29508 h), also 2011 (D02-09423 h) and 1990s (D90-5-03537 h).
 D_20797	sub-entry	unverified	450_col1.png	فىتور شىپاتى	فىتور ئىشپاتى	variant	فىتور شىپاتى	Both spellings are headwords: شىپات (2009 D_19850 h) and ئىشپات. Same case as D_03200 and D_16375.
 D_20797	sub-entry	unverified	450_col1.png	فىتور شۆلتىسى	فىتور شۇلتىسى	ours_wrong	فىتور شۇلتىسى	
@@ -1035,7 +1035,7 @@ D_25680	sub-entry	verified	567_col2.png	كىچىك جىنسىي لەۋ	كىچى�
 D_25680	sub-entry	verified	567_col2.png	كىچىك مونگۇس	كىچىك موڭگۇس	his_wrong	كىچىك مونگۇس	
 D_25680	sub-entry	verified	567_col2.png	كىچىك يوپۇرماقلىق ئەرمىدۇن	كىچىك يوپۇرماقلىق ئەرمۇدۇن	his_normalized	كىچىك يوپۇرماقلىق ئەرمىدۇن	Kept as printed: scan shows «ئەرمىدۇن». Print: 1990s hw D90-4-07978 1990s def D90-1-01668 (+4). Gheyret «ئەرمۇدۇن»: 2009 hw D_02415 2009 sub D_02415 (+1) 2011 hw D01-02370 2011 def D01-02370 (+2), 1990s def D90-1-06034 (+1). Other form: كىچىك يوپۇرماقلىق ئەرمۇدۇن.
 D_25680	sub-entry	verified	567_col2.png	كىچىك يوپۇرماقلىق تېرەك	كىچىك يوپۇرماقلىق تىرەك	his_wrong	كىچىك يوپۇرماقلىق تېرەك	his_wrong: scan shows «تېرەك». Print: 2009 hw D_10289 (+1) 2009 sub D_01130 (+10) 2011 hw D01-04283 (+2) 2011 def D01-03143 (+29), 1990s hw D90-1-01594 1990s def D90-1-01594 (+63). Gheyret «تىرەك»: 2009 hw D_10569 2009 sub D_00287 (+5) 2011 hw D01-00634 (+1) 2011 def D01-00286 (+22), 1990s hw D90-1-00826 1990s def D90-1-00374 (+28). تېرەك = poplar; تىرەك = prop/support, a different word.
-D_25748	sub-entry	verified	569_col2.png	كىرېست ئارمىيەسى = ئەھلى - سەلب	كىرېست ئارمىيەسى = ئەھلىسەلىپ	ours_wrong	كىرېست ئارمىيەسى = ئەھلىسەلىپ	
+D_25748	sub-entry	verified	569_col2.png	كىرېست ئارمىيەسى = ئەھلى - سەلب	كىرېست ئارمىيەسى = ئەھلىسەلىپ	print_error	كىرېست ئارمىيەسى = ئەھلىسەلىپ	print_error: scan shows ئەھلىسەلب (our extraction ئەھلى - سەلب also misread it). 2009's own headword ئەھلىسەلىپ (D_02945 h), also 2011 (D01-02935 h, D01-02936 h). The word is from سەلىپ 'cross' (2011: «سەلىپ (كرېست) بەلگىسى»); سەلب 'negative' (D_17510) is a different word. ئەھلىسەلب is found nowhere. Resolution changed from ours_wrong in v1.4.0, after the full manual audit.
 D_25776	sub-entry	unverified	570_col2.png	كىرىشمە ئېرسىيەت	كىرىشمە ئىرسىيەت	ours_wrong	كىرىشمە ئىرسىيەت	
 D_25800	sub-entry	verified	570_col3.png	كىسلاتاسىزلاندۇرماق	كىسلاتاسىزلاتدۇرماق	his_wrong	كىسلاتاسىزلاندۇرماق	
 D_25841	sub-entry	unverified	571_col3.png	كىلاسسىفىكاتسىيەلەمەك	كىلاسسىفىكاتسىيەلىمەك	ours_wrong	كىلاسسىفىكاتسىيەلىمەك	
@@ -1123,7 +1123,7 @@ D_29091	sub-entry	unverified	643_col1.png	مېغىز چوچۇرىسى	مېغىز
 D_29107	sub-entry	verified	643_col2.png	مېڭە ئېلېكتر دولقۇنى	مېڭە ئېلېكتىر دولقۇنى	ours_wrong	مېڭە ئېلېكتىر دولقۇنى	
 D_29107	sub-entry	verified	643_col2.png	مېڭە يىگىلەش	مېڭە يىگلەش	ours_wrong	مېڭە يىگلەش	
 D_29107	sub-entry	verified	643_col2.png	مېڭىسى ئىلەشمەك	مېڭىسى ئىشلىمەك	his_wrong	مېڭىسى ئىلەشمەك	his_wrong: scan shows «ئىلەشمەك». Print: 2009 sub D_35083 2011 hw D02-16129 2011 def D02-16125, 1990s hw D90-6-03805 1990s def D90-6-03801. Gheyret «ئىشلىمەك»: 2009 sub D_03240 (+8) 2011 hw D02-15961 2011 def D01-01213 (+56), 1990s hw D90-1-04340 1990s def D90-1-00220 (+92). ئىلەشمەك is a 2011 headword (D02-16129); ئىشلىمەك changes the meaning.
-D_29112	sub-entry	verified	643_col3.png	مېلودىيە ئىلىمى	مېلودىيە ئىلمى	ours_wrong	مېلودىيە ئىلمى	many ocr errors in definition of other dictionary, please update the cells in column I, J, K
+D_29112	sub-entry	verified	643_col3.png	مېلودىيە ئىلىمى	مېلودىيە ئىلمى	ours_wrong	مېلودىيە ئىلمى	
 D_29156	sub-entry	verified	644_col2.png	مېۋە چۆنى	مېۋە چىۋىنى	ours_wrong	مېۋە چىۋىنى	
 D_29156	sub-entry	verified	644_col2.png	مېۋە شۈپۈكى	مېۋە شۆپۈكى	print_error	مېۋە شۆپۈكى	print_error: scan shows «شۈپۈكى». Print: none. Gheyret «شۆپۈكى»: 2011 def D01-01162 (+8), 1990s hw D90-5-02986 1990s def D90-1-02327 (+23).
 D_29156	sub-entry	verified	644_col2.png	مېۋە شىرىنىسى	مېۋە شىرنىسى	ours_wrong	مېۋە شىرنىسى	

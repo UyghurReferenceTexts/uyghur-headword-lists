@@ -1,0 +1,1629 @@
+row_id	source_page	class	field	outcome	before	after	found_by	gemini_flagged
+D_00117	003_col2.png	wrong_characters	Sub-entries	missed	ئات قېپچەر	ئات قېچىر	manual_audit	no
+D_00272	006_col2.png	wrong_characters	Sub-entries	missed	ئاجىز ئېلېكترولىت	ئاجىز ئېلېكتىرولىت	manual_audit	no
+D_00349	008_col1.png	wrong_characters	Headword	missed	ئاچ - يېلىك = ئاچ - يالىڭاچ	ئاچ - يېلىڭ = ئاچ - يالىڭاچ	manual_audit	no
+D_00494	011_col3.png	wrong_characters	Sub-entries	missed	ئارا كەككۈك	ئارا كاككۇك	crosscheck	yes
+D_00560	013_col1.png	wrong_characters	Headword	missed	ئارتىڭ	ئارتىغ	manual_audit	no
+D_00675	015_col2.png	wrong_characters	Headword	missed	ئارقىن	ئارقېن	manual_audit	no
+D_00744	016_col3.png	wrong_characters	Headword	missed	ئارىلاشتۇرۇش	ئارىلاشتۇرۇش _	crosscheck	no
+D_00747	016_col3.png	wrong_characters	Sub-entries	missed	ئارىلاشما ئوقۇنۇش	ئارىلاشما ئوقۇتۇش	crosscheck	no
+D_00779	017_col3.png	wrong_characters	Headword	found_rejected_round1	ئازاراقى = كۈچۇلا	ئازاراقى = كۇچۇلا	manual_audit	yes
+D_00781	017_col3.png	wrong_characters	Sub-entries	missed	ئازايىش	ئازىيىش	manual_audit	no
+D_00844	019_col1.png	wrong_characters	Sub-entries	missed	ئازىيىشمىش	ئازىيىشىش	manual_audit	no
+D_00855	019_col2.png	wrong_characters	Headword	missed	ئاسارۈن	ئاسارۇن	manual_audit	no
+D_00958	022_col1.png	wrong_characters	Sub-entries	missed	ئاسانلاش	ئاسلانلاش	manual_audit	no
+D_00964	022_col2.png	wrong_characters	Sub-entries	missed	ئاسمان قۇتۈپى	ئاسمان قۇتۇپى	crosscheck	no
+D_00980	022_col3.png	wrong_characters	Sub-entries	missed	ئاش سۇيى	ئاش سۈيى	crosscheck	no
+D_01003	023_col2.png	wrong_characters	Sub-entries	missed	ئاشقازان چۆينى	ئاشقازان چىۋىنى	manual_audit	no
+D_01011	023_col3.png	wrong_characters	Sub-entries	missed	ئاشكارىلىق پرىنسىپى	ئاشكارىلىق پىرىنسىپى	manual_audit	no
+D_01021	024_col1.png	wrong_characters	Sub-entries	missed	ئاشلىق دۆكىنى	ئاشلىق دۇكىنى	manual_audit	no
+D_01021	024_col1.png	wrong_characters	Sub-entries	missed	ئاشلىق مېتىسى	ئاشلىق مىتىسى	manual_audit	yes
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق تۈمشۇق بۇغا	ئاق تۇمشۇق بۇغا	manual_audit	no
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق سۇختە	ئاق سۈختە	manual_audit	no
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق سېپەگۇل	ئاق سىپەگۈل	crosscheck	no
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق شتەر	ئاق شىتىر	manual_audit	no
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق قورساق قارا تۆمۇرتۇمشۇق	ئاق قورساق قارا تۆمۈرتۇمشۇق	manual_audit	no
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق كېپچە	ئاق كېچە	manual_audit	no
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق يالبۇز	ئاق يالپۇز	manual_audit	no
+D_01130	026_col2.png	wrong_characters	Sub-entries	missed	ئاق چويۈن	ئاق چويۇن	manual_audit	no
+D_01236	030_col2.png	wrong_characters	Headword	missed	ئاقىياغلىق	ئاقياغلىق	manual_audit	no
+D_01406	034_col1.png	wrong_characters	Sub-entries	missed	ئالايىش	ئالىيىش	manual_audit	no
+D_01414	034_col1.png	wrong_characters	Sub-entries	missed	ئالەم ئۈچقۇچىسى	ئالەم ئۇچقۇچىسى	crosscheck	no
+D_01414	034_col1.png	wrong_characters	Sub-entries	missed	ئالەم قۇتۇپى يۈلتۇۈزلىرى	ئالەم قۇتۇپى يۇلتۇزلىرى	manual_audit	no
+D_01414	034_col1.png	wrong_characters	Sub-entries	missed	ئالەمنى باشقا كېمەك	ئالەمنى باشقا كىيمەك	manual_audit	no
+D_01437	034_col3.png	wrong_characters	Sub-entries	missed	ئالتۇن يالتىش	ئالتۇن يالىتىش	manual_audit	yes
+D_01449	035_col1.png	wrong_characters	Headword	missed	ئالجە _	ئالجى _	manual_audit	no
+D_01453	035_col2.png	wrong_characters	Headword	missed	ئالچاڭشە _	ئالچاڭشى _	manual_audit	no
+D_01459	035_col2.png	wrong_characters	Sub-entries	missed	ئالچۇ چوشمەك	ئالچۇ چۈشمەك	manual_audit	no
+D_01463	035_col2.png	wrong_characters	Headword	missed	ئالدى(ي)	ئالد (ئالدى)	manual_audit	no
+D_01470	035_col3.png	wrong_characters	Sub-entries	missed	ئالدامچىلىق دەلىسى	ئالدامچىلىق دېلوسى	manual_audit	no
+D_01586	038_col1.png	wrong_characters	Headword	missed	ئالۋان - ياساق	ئالۋان - سېلىق = ئالۋان - ياساق	manual_audit	no
+D_01634	038_col3.png	wrong_characters	Sub-entries	missed	ئالىي لىكتور	ئالىي لېكتور	crosscheck	no
+D_01635	039_col1.png	wrong_characters	Sub-entries	missed	ئالىيجانابلار كېلىشمى	ئالىيجانابلار كېلىشىمى	manual_audit	no
+D_01642	039_col1.png	wrong_characters	Sub-entries	found_rejected_round1	ئاليومىن قەغەز	ئاليۇمىن قەغەز	crosscheck	yes
+D_01659	039_col2.png	wrong_characters	Sub-entries	missed	ئامەت قوشى	ئامەت قۇشى	manual_audit	no
+D_01673	039_col3.png	wrong_characters	Headword	missed	ئامبۇلاتورىيە (ئامبۇلاتورىيىسى)	ئامبۇلاتورىيە (ئامبۇلاتورىيەسى)	manual_audit	no
+D_01694	040_col2.png	wrong_characters	Headword	missed	ئاممىبابلاشتۇرۇش _	ئاممىبابلاشتۇر _	manual_audit	no
+D_01694	040_col2.png	wrong_characters	Sub-entries	missed	ئاممىبابلاشتۇرۇشماق	ئاممىبابلاشتۇرماق	manual_audit	no
+D_01694	040_col2.png	wrong_characters	Sub-entries	missed	ئاممىبابلاشتۇرۇشۇش	ئاممىبابلاشتۇرۇش	manual_audit	no
+D_01758	041_col3.png	wrong_characters	Sub-entries	missed	ئانالىتىك ئىستراتېگىرافىيە	ئانالىتىك ئىستراتېگرافىيە	crosscheck	yes
+D_01758	041_col3.png	wrong_characters	Sub-entries	missed	ئانالىتىك گېئومېترىيە	ئانالىتىك گېئومېتىرىيە	manual_audit	yes
+D_01831	042_col3.png	wrong_characters	Sub-entries	missed	ئانىلىق مېھر	ئانىلىق مېھىر	manual_audit	no
+D_01946	045_col2.png	wrong_characters	Sub-entries	missed	ئايىغى ئۈتمەك	ئايىغى ئىتتىك	manual_audit	no
+D_02017	047_col1.png	wrong_characters	Sub-entries	missed	ئايسىمان مىدوزا	ئايسىمان مېدۇزا	crosscheck	no
+D_02040	047_col3.png	wrong_characters	Sub-entries	missed	ئايلانما ئوزۇنلۇق	ئايلانما ئۇزۇنلۇق	manual_audit	no
+D_02052	048_col2.png	wrong_characters	Headword	found_rejected_round1	ئايماقبېگى	ئايمۇئاي	manual_audit	yes
+D_02053	048_col2.png	wrong_characters	Headword	missed	ئاينە _	ئاينى _	manual_audit	no
+D_02078	049_col1.png	wrong_characters	Sub-entries	missed	ئەبجەش چېتىشتۈرۈش	ئەبجەش چېتىشتۇرۇش	manual_audit	no
+D_02133	050_col2.png	wrong_characters	Sub-entries	missed	ئەپقىچىش	ئەپقېچىش	crosscheck	no
+D_02141	050_col3.png	wrong_characters	Sub-entries	missed	ئەپلەتمىش	ئەپلىتىش	manual_audit	no
+D_02193	051_col3.png	wrong_characters	Headword	missed	ئەتۋركە	ئەتۋىركە	crosscheck	no
+D_02204	051_col3.png	wrong_characters	Headword	missed	ئەتىڭگىرى	ئەتىڭكىرى	manual_audit	no
+D_02281	053_col2.png	wrong_characters	Sub-entries	missed	ئەدەپلىش	ئەدەپلەش	manual_audit	no
+D_02309	054_col1.png	wrong_characters	Sub-entries	missed	ئەرەپ كېۋىزى	ئەرەب كېۋىزى	manual_audit	no
+D_02404	056_col1.png	wrong_characters	Headword	missed	ئەرگۈلدا _	ئەرگۇلدا _	manual_audit	no
+D_02408	056_col1.png	wrong_characters	Headword	missed	ئەرگەن	ئەرڭەن	manual_audit	no
+D_02431	056_col2.png	wrong_characters	Sub-entries	missed	ئەزىش	ئېزىش	manual_audit	no
+D_02456	056_col3.png	wrong_characters	Sub-entries	missed	ئەزۋەيلەمەك	ئەزۋەيلىمەك	manual_audit	no
+D_02462	057_col1.png	wrong_characters	Sub-entries	missed	ئەزىزلەمەك	ئەزىزلىمەك	manual_audit	no
+D_02473	057_col1.png	wrong_characters	Sub-entries	missed	ئېسىنى بىلماك	ئېسىنى بىلمەك	manual_audit	no
+D_02501	058_col1.png	wrong_characters	Headword	missed	ئەسەنگۈ	ئەسرىڭۈ	manual_audit	no
+D_02538	058_col3.png	wrong_characters	Headword	missed	ئەسل - نەسل	ئەسل - نەسىل	crosscheck	no
+D_02547	059_col1.png	wrong_characters	Sub-entries	missed	ئەسنىش	ئەسنەش	manual_audit	no
+D_02592	059_col3.png	wrong_characters	Sub-entries	missed	ئەقلىي مۆددىئا	ئەقلىي مۇددىئا	manual_audit	no
+D_02609	060_col2.png	wrong_characters	Sub-entries	missed	ئەكىش	ئېكىش	manual_audit	no
+D_02621	060_col3.png	wrong_characters	Headword	missed	ئەكچە _	ئەكچى _	manual_audit	no
+D_02666	061_col3.png	wrong_characters	Headword	missed	ئەگرۈم	ئەگرۇم	manual_audit	no
+D_02789	063_col3.png	wrong_characters	Sub-entries	missed	ئەمىش	ئېمىش	manual_audit	no
+D_02811	064_col2.png	wrong_characters	Sub-entries	missed	ئەمەلىيلەشمىش	ئەمەلىيلىشىش	manual_audit	no
+D_02825	064_col3.png	wrong_characters	Headword	missed	ئەمدىگى	ئەمدىكى	manual_audit	no
+D_02916	066_col2.png	wrong_characters	Sub-entries	missed	ئەنسىز كېپچە	ئەنسىز كېچە	manual_audit	no
+D_03014	068_col1.png	wrong_characters	Headword	missed	ئەيمەنەرلىك	ئەيمىنەرلىك	crosscheck	no
+D_03069	069_col2.png	wrong_characters	Sub-entries	missed	باتنىش	باتنىشىش	manual_audit	no
+D_03205	072_col1.png	wrong_characters	Sub-entries	missed	بازار ئۈچۈرى	بازار ئۇچۇرى	crosscheck	no
+D_03217	072_col3.png	wrong_characters	Headword	missed	بازار - ئوچا	بازار - ئۇچا	crosscheck	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش ئۆزەر	باش ۋەزىر	manual_audit	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش تىكەك	باش تىكمەك	crosscheck	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش تۈرمەك	باش تۆرىمەك	manual_audit	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش قىتىنچىلىقى	باش قېتىنچىلىقى	manual_audit	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش كېسىم	باش كىيىم	manual_audit	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش مارشال = جۈشۈەي	باش مارشال = جۇشۇەي	crosscheck	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش مۇسكۈلى	باش مۇسكۇلى	manual_audit	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش پېتى	باش پىتى	manual_audit	no
+D_03285	074_col1.png	wrong_characters	Sub-entries	missed	باش ۋەلى	باش ۋەزىپە	manual_audit	no
+D_03291	075_col2.png	wrong_characters	Headword	missed	باشاقلاز _	باشاقلان _	manual_audit	no
+D_03315	075_col3.png	wrong_characters	Sub-entries	missed	باشقۇرۇش جەمئىيەتتەشۇناسلىقى	باشقۇرۇش جەمئىيەتشۇناسلىقى	manual_audit	no
+D_03319	076_col1.png	wrong_characters	Headword	missed	باشقۇرۇلا _	باشقۇرۇل _	manual_audit	no
+D_03357	076_col3.png	wrong_characters	Headword	missed	باغاڭچە	باغاقچە	crosscheck	no
+D_03438	078_col1.png	wrong_characters	Headword	missed	باكتېرىيەسىزلە _	باكتېرىيەسىزلەن _	manual_audit	no
+D_03440	078_col2.png	wrong_characters	Headword	missed	باكتېرىيەسىزلەندۈرۈل	باكتېرىيەسىزلەندۈرۈل _	manual_audit	no
+D_03458	078_col2.png	split_parenthetical	Sub-entries	missed	(بالى) = ھەسەل		manual_audit	no
+D_03460	078_col2.png	wrong_characters	Sub-entries	missed	بالىلار كېسەللىكلىرى ئىلە	بالىلار كېسەللىكلىرى ئىلمى	crosscheck	no
+D_03480	079_col2.png	wrong_characters	Headword	missed	بالپال	بالبال	manual_audit	no
+D_03526	080_col1.png	wrong_characters	Headword	missed	بالىخانلىق	بالىخانىلىق	crosscheck	no
+D_03560	080_col2.png	wrong_characters	Sub-entries	missed	بانكا كېرىدىتى	بانكا كىرېدىتى	manual_audit	no
+D_03662	082_col2.png	wrong_characters	Sub-entries	missed	بەتلەمەك	بەتلىمەك	manual_audit	no
+D_03749	084_col1.png	wrong_characters	Sub-entries	missed	بەزىش	بېزىش	manual_audit	no
+D_03779	084_col3.png	wrong_characters	Sub-entries	missed	بەسلەشمىش پىسخىكىسى	بەسلىشىش پىسخىكىسى	manual_audit	no
+D_03779	084_col3.png	wrong_characters	Sub-entries	missed	بەسلەشىش	بەسلىشىش	manual_audit	no
+D_03783	084_col3.png	wrong_characters	Sub-entries	missed	بەش جەڭ	بەش جىڭ	manual_audit	no
+D_03803	085_col1.png	wrong_characters	Headword	missed	بەگرۇ	بەكرۇ	manual_audit	no
+D_03849	086_col1.png	wrong_characters	Sub-entries	missed	بەلگىلەنمەك	بەلگىلىمەك	manual_audit	no
+D_03851	086_col1.png	wrong_characters	Sub-entries	missed	بىلگىلەشمەك	بەلگىلەشمەك	manual_audit	no
+D_03926	087_col2.png	wrong_characters	Sub-entries	missed	بوتىلتۇش	بوتىلىتىش	manual_audit	no
+D_04171	092_col1.png	wrong_characters	Headword	missed	بولۇشچە	بولۇشىچە	crosscheck	no
+D_04192	092_col2.png	wrong_characters	Headword	missed	بوھران (بوھرانى) = كرىزىس	بوھران (بوھرانى) = كىرىزىس	manual_audit	no
+D_04292	094_col2.png	wrong_characters	Headword	missed	بۇرچۇن	بۇرجۇن	crosscheck	no
+D_04352	095_col3.png	wrong_characters	Headword	missed	بۇرۇلۇش _	بۇرىلىش _	manual_audit	no
+D_04352	095_col3.png	wrong_characters	Sub-entries	missed	بۈرىلىشىش	بۇرىلىشىش	manual_audit	yes
+D_04429	097_col1.png	wrong_characters	Headword	missed	بۇقسىرا _	بۇقىسىرا _	manual_audit	no
+D_04430	097_col1.png	wrong_characters	Headword	missed	بۇقسىراش _	بۇقىسىراش _	manual_audit	no
+D_04563	099_col3.png	wrong_characters	Sub-entries	missed	بۆرتەمەك	بۆرتمەك	manual_audit	no
+D_04566	099_col3.png	wrong_characters	Headword	missed	بۆرتەمەك¹	بۆرتمەك¹	manual_audit	no
+D_04567	099_col3.png	wrong_characters	Headword	missed	بۆرتەمەك²	بۆرتمەك²	manual_audit	no
+D_04569	099_col3.png	wrong_characters	Headword	missed	بۆرىتسكىنى	بۆرىتىكىنى	manual_audit	no
+D_04665	101_col3.png	wrong_characters	Sub-entries	missed	بۈركۈتسىمان ھوقۇش	بۈركۈتسىمان ھۇقۇش	manual_audit	no
+D_04680	102_col1.png	wrong_characters	Headword	missed	بۈكەيمەك _	بۈكەيمەك	crosscheck	no
+D_04683	102_col1.png	wrong_characters	Headword	missed	بۈكرەيمەك _	بۈكرەيمەك	manual_audit	no
+D_04686	102_col1.png	wrong_characters	Headword	missed	بۈككۈدە	بۈككىدە	manual_audit	no
+D_04720	102_col3.png	wrong_characters	Headword	missed	بېجەرگۈچى	بېجىرگۈچى	manual_audit	no
+D_04721	102_col3.png	wrong_characters	Headword	missed	بېجەرىش _	بېجىرىش _	manual_audit	no
+D_04721	102_col3.png	wrong_characters	Sub-entries	missed	بېجەرىشمىش	بېجىرىشىش	manual_audit	no
+D_04721	102_col3.png	wrong_characters	Sub-entries	missed	بېجەرىشمەك	بېجىرىشمەك	manual_audit	no
+D_04722	102_col3.png	wrong_characters	Headword	missed	بېجەرىل _	بېجىرىل _	manual_audit	no
+D_04722	102_col3.png	wrong_characters	Sub-entries	missed	بېجەرىلمەك	بېجىرىلمەك	manual_audit	no
+D_04722	102_col3.png	wrong_characters	Sub-entries	missed	بېجەرىلىش	بېجىرىلىش	manual_audit	no
+D_04723	102_col3.png	wrong_characters	Headword	missed	بېجەرىم	بېجىرىم	manual_audit	no
+D_04724	102_col3.png	wrong_characters	Headword	missed	بېجەرىملىك	بېجىرىملىك	manual_audit	no
+D_04749	103_col1.png	wrong_characters	Sub-entries	missed	بېرىلمىش	بېرىلىش	manual_audit	no
+D_04778	103_col3.png	wrong_characters	Sub-entries	missed	بېسىم تەڭشەگۈچ	بېسىم تەڭشىگۈچ	manual_audit	no
+D_04778	103_col3.png	wrong_characters	Sub-entries	missed	بېسىم سېزگۈچلىكى	بېسىم سىجىللىقى	manual_audit	no
+D_04789	104_col1.png	wrong_characters	Headword	missed	بېشەچە	بېشىچە	manual_audit	no
+D_04794	104_col1.png	wrong_characters	Sub-entries	missed	بېغىرلاپ ئۆزۈش	بېغىرلاپ ئۈزۈش	manual_audit	no
+D_04822	104_col3.png	wrong_characters	Headword	missed	بېكە _	بېكى _	manual_audit	no
+D_04853	105_col2.png	wrong_characters	Sub-entries	missed	بېلىق قىلتۇرقى	بېلىق قىلتىرىقى	manual_audit	no
+D_04877	105_col3.png	wrong_characters	Sub-entries	missed	بېيىش	بېيىشىش	manual_audit	no
+D_04891	106_col1.png	wrong_characters	Headword	missed	بىبلىيوگرافىيەشۇناس (بىبلىيوگرافىيە - شۇناسى)	بىبلىيوگرافىيەشۇناس (بىبلىيوگرافىيەشۇناسى)	manual_audit	no
+D_04968	107_col2.png	wrong_characters	Sub-entries	missed	بىر ئۆمۇر	بىر ئۆمۈر	manual_audit	yes
+D_04968	107_col2.png	wrong_characters	Sub-entries	missed	بىر ئېغىزلىق	بىر ئېغىناپ	manual_audit	yes
+D_04968	107_col2.png	wrong_characters	Sub-entries	missed	بىر تىين	بىر تىيىن	manual_audit	yes
+D_04968	107_col2.png	wrong_characters	Sub-entries	missed	بىر تىينغا يارىماسلىق	بىر تىيىنغا يارىماسلىق	manual_audit	yes
+D_04968	107_col2.png	wrong_characters	Sub-entries	missed	بىر خىل تېزلەك	بىر خىل تېزلىك	manual_audit	yes
+D_05000	109_col1.png	wrong_characters	Headword	missed	بىرتۇرۇقلۇق	بىرتۈرلۈك	manual_audit	no
+D_05017	109_col1.png	wrong_characters	Headword	missed	بىرقاپىسى	بىرقايسى	manual_audit	no
+D_05033	109_col2.png	wrong_characters	Sub-entries	missed	بىرلەشمە ئىمىتىھان	بىرلەشمە ئىمتىھان	manual_audit	no
+D_05051	110_col1.png	wrong_characters	Headword	missed	بىرونى	بىرونې	manual_audit	no
+D_05059	110_col1.png	wrong_characters	Headword	missed	بىرۋاراڭى	بىرۋاراقى	manual_audit	no
+D_05069	110_col2.png	wrong_characters	Sub-entries	missed	بىرىككەن كىۋارتس	بىرىككەن كىۋارتىس	manual_audit	no
+D_05070	110_col2.png	wrong_characters	Sub-entries	missed	بىرىكمە ئېتىلىش	بىرىكمە ئېتىلېن	manual_audit	no
+D_05084	110_col3.png	wrong_characters	Headword	missed	بىزەكلەش _	بىزەڭلەش _	manual_audit	no
+D_05119	111_col2.png	wrong_characters	Headword	missed	بىقسە _	بىقسى _	manual_audit	no
+D_05151	112_col1.png	wrong_characters	Headword	missed	بىلەر - بىلەمەس	بىلەر - بىلمەس	manual_audit	no
+D_05160	112_col1.png	wrong_characters	Sub-entries	missed	بىلەكلىك ئوستىرا	بىلەكلىك ئۇستىرا	manual_audit	no
+D_05191	112_col3.png	wrong_characters	Headword	found_rejected_round1	بىلسىمۈس	بىلسىمۇس	manual_audit	yes
+D_05192	112_col3.png	wrong_characters	Sub-entries	missed	بىلىش پسىخولوگىيەسى	بىلىش پىسخولوگىيەسى	manual_audit	no
+D_05193	112_col3.png	wrong_characters	Sub-entries	missed	بىلىشمىش	بىلىشىش	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Headword	missed	بىۋاستە	بىۋاسىتە	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە ئاكسىيە	بىۋاسىتە ئاكسىيە	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە ئاچقۇچ	بىۋاسىتە ئاچقۇچ	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە باج	بىۋاسىتە باج	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە تەسۋىر	بىۋاسىتە تەسۋىر	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە خۇلاسە	بىۋاسىتە خۇلاسە	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە دەۋا	بىۋاسىتە دەۋا	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە پايدا	بىۋاسىتە پايدا	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاستە پېرېۋوت چېكى	بىۋاسىتە پېرېۋوت چېكى	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاسىتە قازاشلىق شەھەر	بىۋاسىتە قاراشلىق شەھەر	manual_audit	no
+D_05255	113_col3.png	wrong_characters	Sub-entries	missed	بىۋاسىتە كىرىشت	بىۋاسىتە كىرېدىت	manual_audit	no
+D_05278	114_col1.png	wrong_characters	Headword	missed	بىيوسفېرلىق	بىيوسفېرىلىق	manual_audit	no
+D_05447	117_col3.png	wrong_characters	Sub-entries	missed	پارغا ئايلاندۇرغۈچ	پارغا ئايلاندۇرغۇچ	manual_audit	no
+D_05462	118_col1.png	wrong_characters	Sub-entries	missed	پارازىت چۆن	پارازىت چىۋىن	manual_audit	no
+D_05545	120_col1.png	wrong_characters	Sub-entries	missed	پارتلىتىش ئستراتىگرافىيەسى	پارتلىتىش ئىستراتېگرافىيەسى	manual_audit	no
+D_05585	121_col1.png	wrong_characters	Sub-entries	missed	پارقىراش كۈچەيتكۈچى	پارقىراش كۈچىنىشى	manual_audit	no
+D_05589	121_col1.png	wrong_characters	Headword	missed	پارقىرىتىلا _	پارقىرىتىل _	manual_audit	no
+D_05669	123_col1.png	wrong_characters	Headword	missed	پاشخور	پاشىخور	crosscheck	no
+D_05669	123_col1.png	wrong_characters	Sub-entries	missed	پاشخورلار ئائىلىسى	پاشىخورلار ئائىلىسى	crosscheck	no
+D_05675	123_col1.png	wrong_characters	Headword	missed	پاشلىق	پاشىلىق	manual_audit	no
+D_05675	123_col1.png	wrong_characters	Sub-entries	missed	پاشلىق داكا	پاشىلىق داكا	manual_audit	no
+D_05676	123_col1.png	wrong_characters	Headword	missed	پاشئوت	پاشىئوت	manual_audit	no
+D_05761	124_col3.png	wrong_characters	Sub-entries	missed	پالاق توخۇم	پالاق تۇخۇم	manual_audit	no
+D_05783	125_col1.png	wrong_characters	Headword	missed	پالان - پوستان	پالان - پۇستان	manual_audit	no
+D_05783	125_col1.png	wrong_characters	Sub-entries	missed	پالان - پوستان دېيىشمەك	پالان - پۇستان دېيىشمەك	manual_audit	no
+D_05786	125_col1.png	wrong_characters	Headword	missed	پالانچى - پوستانچى	پالانچى - پۇستانچى	manual_audit	no
+D_05799	125_col2.png	wrong_characters	Headword	missed	پالچۇقئۇت	پالچۇقئوت	crosscheck	no
+D_05837	126_col1.png	wrong_characters	Headword	missed	پاناھلا _	پاناھدا _	manual_audit	no
+D_05858	126_col2.png	wrong_characters	Headword	missed	پانۇسئوت = تاۋۈزەك	پانۇسئوت = تاۋۇزەك	crosscheck	no
+D_05909	127_col2.png	wrong_characters	Sub-entries	missed	پايپاقلىق ئاتالغۇ	پايپاقلىق ئىتالغۇ	manual_audit	no
+D_05980	129_col2.png	wrong_characters	Headword	missed	پەجمۈردە	پەجمۇردە	crosscheck	no
+D_05980	129_col2.png	wrong_characters	Sub-entries	missed	پەجمۈردە بولماق	پەجمۇردە بولماق	crosscheck	no
+D_05980	129_col2.png	wrong_characters	Sub-entries	missed	پەجمۈردە قىلماق	پەجمۇردە قىلماق	crosscheck	no
+D_06125	132_col2.png	wrong_characters	Sub-entries	missed	بېشىنى تۇنماق	پېشىنى تۇتماق	manual_audit	no
+D_06216	134_col2.png	wrong_characters	Sub-entries	missed	پەنجىلىتمەك	پەنجىلەتمەك	manual_audit	no
+D_06321	136_col2.png	wrong_characters	Headword	missed	پۇر¹	پور¹	manual_audit	no
+D_06321	136_col2.png	wrong_characters	Sub-entries	missed	پۇر رەڭ	پور رەڭ	manual_audit	no
+D_06321	136_col2.png	wrong_characters	Sub-entries	missed	پۇر سۈمبە	پور سۈمبە	manual_audit	no
+D_06321	136_col2.png	wrong_characters	Sub-entries	missed	پۇر سېمىز	پور سېمىز	manual_audit	no
+D_06322	136_col2.png	wrong_characters	Headword	missed	پۇر²	پور²	manual_audit	no
+D_06322	136_col2.png	wrong_characters	Sub-entries	missed	پۇر بېتون	پور بېتون	manual_audit	no
+D_06326	136_col3.png	wrong_characters	Sub-entries	missed	پورەكلەمەك	پورەكلىمەك	manual_audit	no
+D_06353	137_col1.png	wrong_characters	Headword	missed	پورۇقش _	پورۇقشى _	manual_audit	no
+D_06396	137_col3.png	wrong_characters	Sub-entries	missed	پوقى. قىڭغىر	پوقى قىڭغىر	manual_audit	no
+D_06577	142_col1.png	wrong_characters	Sub-entries	missed	پۇرچاق كۈنجۇرىسى	پۇرچاق كۈنجۈرىسى	crosscheck	no
+D_06606	143_col1.png	wrong_characters	Headword	missed	پۇزۇلا _	پۇزىلا _	manual_audit	no
+D_06607	143_col1.png	wrong_characters	Headword	missed	پۇزۇلات _	پۇزىلات _	manual_audit	no
+D_06608	143_col1.png	wrong_characters	Headword	missed	پۇزۇلاش _	پۇزىلاش _	manual_audit	no
+D_06609	143_col1.png	wrong_characters	Headword	missed	پۇزۇلان _	پۇزىلان _	manual_audit	no
+D_06656	144_col2.png	wrong_characters	Headword	missed	پۇلاڭگىدە	پۇلاڭڭىدە	crosscheck	no
+D_06667	144_col3.png	wrong_characters	Headword	missed	پۇلتاي	پۇلتاي _	crosscheck	no
+D_06668	144_col3.png	wrong_characters	Headword	missed	پۇلتايت	پۇلتايت _	crosscheck	no
+D_06823	148_col1.png	wrong_characters	Headword	missed	پېچەتلى _	پېچەتلە _	manual_audit	no
+D_06837	148_col2.png	wrong_characters	Headword	missed	پېرسۈلفات	پېرسۇلفات	crosscheck	no
+D_06857	148_col3.png	wrong_characters	Headword	missed	پېرىكلېن	پېرىكلىن	crosscheck	no
+D_06880	149_col1.png	wrong_characters	Headword	missed	پېڭىش	پېقىش	crosscheck	no
+D_06892	149_col2.png	wrong_characters	Headword	missed	پېنسلىن	پېنسىلىن	crosscheck	no
+D_06894	149_col2.png	wrong_characters	Headword	missed	پېنىن	پېننىن	manual_audit	no
+D_06898	149_col2.png	wrong_characters	Sub-entries	missed	پېئىللىق بېرىكمە	پېئىللىق بىرىكمە	manual_audit	no
+D_06907	149_col3.png	wrong_characters	Sub-entries	missed	پىتخور چۆن	پىتخور چىۋىن	manual_audit	no
+D_06975	151_col1.png	wrong_characters	Headword	missed	پىخسىدە	پىخخىدە	manual_audit	no
+D_07033	151_col3.png	wrong_characters	Sub-entries	missed	پىرقىرىما ئوتىغۇم	پىرقىرىما ئوتىغۇچ	manual_audit	no
+D_07060	152_col2.png	wrong_characters	Headword	missed	پىروكاتلاز _	پىروكاتلان _	manual_audit	no
+D_07080	152_col3.png	wrong_characters	Sub-entries	missed	پىرويېكسىيە گېئومېتىرىيە	پىرويېكسىيە گېئومېتىرىيەسى	crosscheck	no
+D_07195	155_col1.png	wrong_characters	Headword	missed	پىكوسېكونت	پىكوسېكۇنت	crosscheck	no
+D_07227	155_col3.png	wrong_characters	Sub-entries	missed	پىلان خەرتىسى	پىلان خەرىتىسى	manual_audit	no
+D_07249	156_col1.png	wrong_characters	Sub-entries	missed	پىلە كېپىنكىسى	پىلە كېپىنىكى	manual_audit	no
+D_07260	156_col2.png	wrong_characters	Headword	missed	پىلتىڭگىدە	پىلتىڭڭىدە	manual_audit	no
+D_07331	157_col3.png	wrong_characters	Sub-entries	missed	پىيېزوكىرىستال پلاستىنكا	پىيېزوكىرىستال پىلاستىنكا	manual_audit	no
+D_07413	159_col2.png	wrong_characters	Sub-entries	missed	تاتلىق جۇيخۇا	تاتلىق جۈيخۇا	manual_audit	no
+D_07423	159_col3.png	wrong_characters	Headword	missed	تاتىشماق	تاتىقماق	manual_audit	no
+D_07454	160_col2.png	wrong_characters	Sub-entries	missed	تاختا خالى	تاختا خاڭ	manual_audit	no
+D_07504	161_col2.png	wrong_characters	Headword	missed	تاراقىش _	تاراقشى _	manual_audit	no
+D_07504	161_col2.png	wrong_characters	Sub-entries	missed	تاراقىشماق	تاراقشىماق	manual_audit	no
+D_07504	161_col2.png	wrong_characters	Sub-entries	missed	تاراقىشىش	تاراقشىش	manual_audit	no
+D_07512	161_col3.png	wrong_characters	Headword	missed	تاراڭشە _	تاراڭشى _	manual_audit	no
+D_07527	162_col1.png	wrong_characters	Sub-entries	missed	تارايىش	تارىيىش	manual_audit	yes
+D_07527	162_col1.png	wrong_characters	Sub-entries	missed	تارايىش چېكى	تارىيىش چېكى	manual_audit	no
+D_07597	163_col2.png	wrong_characters	Headword	missed	تارقاڭچىلىق	تارقاقچىلىق	crosscheck	no
+D_07603	163_col3.png	wrong_characters	Sub-entries	missed	تارقالىش	تارقىلىش	manual_audit	no
+D_07629	164_col2.png	wrong_characters	Sub-entries	missed	تارىتىشمىش	تارىتىشىش	manual_audit	no
+D_07637	164_col2.png	wrong_characters	Sub-entries	missed	تارىخىي ئېنسانسىشۇناسلىق	تارىخىي ئىنسانشۇناسلىق	manual_audit	no
+D_07637	164_col2.png	wrong_characters	Sub-entries	missed	تارىخىي كېلىچەكشۇناسلىق	تارىخىي كېلەچەكشۇناسلىق	manual_audit	no
+D_07688	165_col3.png	wrong_characters	Sub-entries	missed	تاش ئۈستەك	تاش ئۆستەڭ	crosscheck	no
+D_07688	165_col3.png	wrong_characters	Sub-entries	missed	تاش ئېگەر	تاش ئېگىر	manual_audit	no
+D_07688	165_col3.png	wrong_characters	Sub-entries	missed	تاش بېجەك	تاش بىجىك	manual_audit	no
+D_07693	166_col2.png	wrong_characters	Headword	missed	تاشايىن (تاشايىنى)	تاشايىن (تاشاينى)	manual_audit	no
+D_07716	166_col3.png	wrong_characters	Sub-entries	missed	تاشسىز جوۋا	تاشسىز جۇۋا	manual_audit	no
+D_07738	167_col2.png	wrong_characters	Sub-entries	missed	تاشلىق قاراقىتى	تاشلىق قاراقېتى	manual_audit	no
+D_07747	167_col3.png	wrong_characters	Sub-entries	missed	تاغ ئۈچكىسى	تاغ ئۆچكىسى	crosscheck	yes
+D_07747	167_col3.png	wrong_characters	Sub-entries	missed	تاغ ئېپىپىكتى	تاغ ئېففېكتى	manual_audit	yes
+D_07747	167_col3.png	wrong_characters	Sub-entries	missed	تاغ يېشىلگۈلى	تاغ يېشىلكۆكى	manual_audit	yes
+D_07777	168_col2.png	wrong_characters	Sub-entries	missed	تاغىل چىمۇن	تاغىل چىۋىن	manual_audit	yes
+D_07787	168_col3.png	wrong_characters	Sub-entries	missed	تاقىش	تاقاش	crosscheck	no
+D_07865	170_col2.png	wrong_characters	Sub-entries	missed	تاكتىكىلىق يادرو قوراللىزى	تاكتىكىلىق يادرو قوراللىرى	crosscheck	no
+D_07872	170_col2.png	wrong_characters	Headword	missed	تاكىراڭ - تۇگۇرۇڭ	تاكىراڭ - تۇكۇرۇڭ	crosscheck	yes
+D_07873	170_col2.png	wrong_characters	Headword	missed	تاكىراڭشە _	تاكىراڭشى _	manual_audit	no
+D_07913	171_col1.png	wrong_characters	Sub-entries	missed	تاڭلايلاشتۇرۇش	تاڭلايلىشىش	manual_audit	no
+D_07919	171_col2.png	wrong_characters	Sub-entries	missed	تال چوقۇقى	تال چۇقۇقى	manual_audit	no
+D_07995	172_col3.png	wrong_characters	Sub-entries	missed	تاللىما يالتىش	تاللىما يالىنىش	manual_audit	no
+D_08051	174_col1.png	wrong_characters	Headword	missed	تامچە _	تامچى _	manual_audit	no
+D_08092	175_col1.png	wrong_characters	Sub-entries	missed	تانكا قىسمى	تانكا قىسىم	crosscheck	no
+D_08094	175_col1.png	wrong_characters	Headword	missed	تانگىچى	تانكىچى	manual_audit	no
+D_08109	175_col1.png	wrong_characters	Sub-entries	missed	تاۋار ئىشلىەپچىقىرىش	تاۋار ئىشلەپچىقىرىش	manual_audit	no
+D_08146	176_col1.png	wrong_characters	Sub-entries	missed	تاۋۇز چاغنى	تاۋۇز چاغىنى	manual_audit	no
+D_08205	177_col2.png	wrong_characters	Headword	missed	تايىنلا _	تايىنىل _	manual_audit	no
+D_08226	178_col1.png	wrong_characters	Sub-entries	missed	تەبىئىي پەسل	تەبىئىي پەسىل	crosscheck	no
+D_08230	178_col1.png	wrong_characters	Sub-entries	missed	تەپسە تەئورمەس	تەپسە تەۋرىمەس	manual_audit	no
+D_08232	178_col2.png	wrong_characters	Headword	missed	تەپەت	تەپت	manual_audit	no
+D_08235	178_col2.png	wrong_characters	Sub-entries	missed	تەپتىش سوبىيېكتى	تەپتىش سۇبيېكتى	manual_audit	no
+D_08237	178_col2.png	wrong_characters	Headword	missed	تەپچە _	تەپچى _	manual_audit	no
+D_08246	178_col3.png	wrong_characters	Headword	missed	تەپزەمەك _	تەپزەمەك	crosscheck	no
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ئىسپات	تەتۈر ئىسپات	manual_audit	yes
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ئىسپاتلاش ئۇسۇلى	تەتۈر ئىسپاتلاش ئۇسۇلى	manual_audit	yes
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ئىندۇكسىيە	تەتۈر ئىندۇكسىيە	manual_audit	yes
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ئۆسۈم	تەتۈر ئۆسۈم	manual_audit	yes
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ئۇلاق	تەتۈر ئۇلاق	manual_audit	yes
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ئېقىم	تەتۈر ئېقىم	manual_audit	yes
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ھۆكۈم	تەتۈر ھۆكۈم	manual_audit	yes
+D_08278	179_col2.png	wrong_characters	Sub-entries	missed	تەتۇر ھېساب ئالماق	تەتۈر ھېساب ئالماق	manual_audit	yes
+D_08325	180_col3.png	wrong_characters	Sub-entries	missed	تەدبىر پەنى	تەدبىر پېنى	manual_audit	no
+D_08353	181_col2.png	wrong_characters	Sub-entries	missed	تەرەتدۇتلىنىش	تەرەددۇتلىنىش	manual_audit	no
+D_08383	182_col1.png	wrong_characters	Sub-entries	missed	تەرجىمە پرىنسىپى	تەرجىمە پىرىنسىپى	manual_audit	no
+D_08451	183_col1.png	wrong_characters	Sub-entries	missed	تەزىش	تېزىش	manual_audit	no
+D_08496	184_col1.png	wrong_characters	Headword	missed	تەسلەك	تەسلىك	manual_audit	no
+D_08582	186_col1.png	wrong_characters	Sub-entries	missed	تەقدىرلەمەك	تەقدىرلىمەك	manual_audit	no
+D_08624	186_col3.png	wrong_characters	Headword	found_rejected_round1	تەگبۇرۇن	تەكبۇرۇن	manual_audit	yes
+D_08648	187_col2.png	wrong_characters	Sub-entries	missed	تەكشىلىك	تەكشىلەشمەك	manual_audit	no
+D_08672	188_col1.png	wrong_characters	Headword	missed	تەگگۈز _	تەگكۈز _	manual_audit	no
+D_08672	188_col1.png	wrong_characters	Sub-entries	missed	تەگگۈزمەك	تەگكۈزمەك	manual_audit	no
+D_08672	188_col1.png	wrong_characters	Sub-entries	missed	تەگگۈزۈش	تەگكۈزۈش	manual_audit	no
+D_08673	188_col1.png	wrong_characters	Headword	missed	تەگگۈزۈش _	تەگكۈزۈش _	manual_audit	no
+D_08673	188_col1.png	wrong_characters	Sub-entries	missed	تەگگۈزۈشمەك	تەگكۈزۈشمەك	manual_audit	yes
+D_08673	188_col1.png	wrong_characters	Sub-entries	missed	تەگگۈزۈشۈش	تەگكۈزۈشۈش	manual_audit	no
+D_08674	188_col1.png	wrong_characters	Headword	missed	تەگگۈزۈل _	تەگكۈزۈل _	manual_audit	no
+D_08674	188_col1.png	wrong_characters	Sub-entries	missed	تەگگۈزۈلمەك	تەگكۈزۈلمەك	manual_audit	no
+D_08674	188_col1.png	wrong_characters	Sub-entries	missed	تەگگۈزۈلۈش	تەگكۈزۈلۈش	manual_audit	no
+D_08684	188_col2.png	wrong_characters	Headword	missed	تەگىمبىز	تەگىمسىز	manual_audit	no
+D_08690	188_col2.png	wrong_characters	Sub-entries	missed	تەڭ ماگنىت كۈچى سىزىقلى	تەڭ ماگنىت كۈچى سىزىقلىرى	manual_audit	no
+D_08690	188_col2.png	wrong_characters	Sub-entries	missed	تەڭ مەشغۇلاتلىق ھېسابلاش	تەڭ مەشغۇلاتلىق ھېسابلاش ماشىنىسى	manual_audit	no
+D_08715	189_col2.png	wrong_characters	Sub-entries	missed	تەڭرىتاغ كۈسۈنكىسى	تەڭرىتاغ كۈسۈتكىسى	manual_audit	no
+D_08723	189_col3.png	wrong_characters	Headword	missed	تەڭشەگلىك	تەڭشەكلىك	manual_audit	no
+D_08783	191_col1.png	wrong_characters	Sub-entries	missed	تەلۋە بەندە	تەلۋە بېدە	manual_audit	no
+D_08805	191_col2.png	wrong_characters	Sub-entries	missed	تەمتىلەمەك	تەمتىلىمەك	manual_audit	no
+D_08832	192_col1.png	wrong_characters	Sub-entries	missed	تەمىنلەشمىش	تەمىنلىشىش	manual_audit	no
+D_08864	192_col3.png	wrong_characters	Sub-entries	missed	تەنقىدىي ئەدەبىياتچىلىق	تەنقىدىي ئەقلىيچىلىك	crosscheck	no
+D_08880	193_col1.png	wrong_characters	Headword	missed	تەھرىرلى _	تەھرىرلە _	manual_audit	no
+D_08966	195_col1.png	wrong_characters	Sub-entries	missed	توپا تۈرتۇش ماشىنىسى	توپا تۈرتۈش ماشىنىسى	manual_audit	no
+D_09055	197_col1.png	wrong_characters	Sub-entries	missed	تورسىمان يۇسۇن	تورسىمان يۈسۈن	crosscheck	no
+D_09060	197_col1.png	wrong_characters	Sub-entries	missed	تورلىشىش	تورفلىشىش	manual_audit	no
+D_09092	198_col1.png	wrong_characters	Headword	missed	تورۇك	تورۇڭ	manual_audit	no
+D_09093	198_col1.png	wrong_characters	Headword	missed	تورۇك - تورۇك	تورۇڭ - تورۇڭ	crosscheck	no
+D_09093	198_col1.png	wrong_characters	Sub-entries	missed	تورۇك - تورۇك تەگمەك	تورۇڭ - تورۇڭ تەگمەك	manual_audit	no
+D_09093	198_col1.png	wrong_characters	Sub-entries	missed	تورۇك - تورۇك قىلماق	تورۇڭ - تورۇڭ قىلماق	manual_audit	no
+D_09094	198_col1.png	wrong_characters	Headword	missed	تورۇڭگىدە	تورۇڭڭىدە	manual_audit	no
+D_09130	198_col3.png	wrong_characters	Sub-entries	missed	توسمىدىن سەكرەش ئات بەيگە	توسمىدىن سەكرەش ئات بەيگىسى	crosscheck	no
+D_09153	199_col1.png	wrong_characters	Headword	missed	توشقانياڭقى	توشقانياڭىقى	manual_audit	no
+D_09188	200_col1.png	wrong_characters	Headword	missed	توغرىلىغا	توغرىغا	manual_audit	no
+D_09189	200_col1.png	wrong_characters	Sub-entries	missed	توغرىلاش رېيىكسى	توغرىلاش رېيكىسى	manual_audit	no
+D_09238	201_col1.png	wrong_characters	Headword	missed	توقۇچ = جىبەك	توقۇچ = جىيەك	manual_audit	no
+D_09247	201_col1.png	wrong_characters	Headword	missed	توقۇلمىشۇناس (توقۇلمىشۇناسلىقى)	توقۇلمىشۇناس (توقۇلمىشۇناسى)	manual_audit	no
+D_09254	201_col2.png	wrong_characters	Headword	missed	توقۇمچى	توقۇمىچى	crosscheck	no
+D_09255	201_col2.png	wrong_characters	Headword	missed	توقۇمچىلىق	توقۇمىچىلىق	crosscheck	no
+D_09255	201_col2.png	wrong_characters	Sub-entries	missed	توقۇمچىلىق ئىشچىسى	توقۇمىچىلىق ئىشچىسى	crosscheck	no
+D_09255	201_col2.png	wrong_characters	Sub-entries	missed	توقۇمچىلىق سانائىتى	توقۇمىچىلىق سانائىتى	crosscheck	no
+D_09255	201_col2.png	wrong_characters	Sub-entries	missed	توقۇمچىلىق فابرىكىسى	توقۇمىچىلىق فابرىكىسى	crosscheck	no
+D_09276	202_col1.png	wrong_characters	Headword	missed	توكسكولوگىيە = زەھەرشۇناسلىق	توكسىكولوگىيە = زەھەرشۇناسلىق	crosscheck	no
+D_09295	202_col2.png	wrong_characters	Sub-entries	missed	توڭ تۈمان	توڭ تۇمان	manual_audit	no
+D_09312	202_col3.png	wrong_characters	Headword	missed	توڭگىدە	توڭڭىدە	manual_audit	no
+D_09354	204_col2.png	wrong_characters	Headword	missed	تولۇئۇل	تولۇئول	crosscheck	no
+D_09457	206_col2.png	wrong_characters	Sub-entries	missed	تويىن گومپىسى	تويىن گۇمپىسى	manual_audit	no
+D_09506	207_col3.png	wrong_characters	Headword	missed	تۇتقۇسىز	تۇتقىسىز	manual_audit	no
+D_09507	207_col3.png	wrong_characters	Headword	found_rejected_round1	تۇتقۇنلۇق	تۇتقىلىق	manual_audit	yes
+D_09539	208_col1.png	wrong_characters	Headword	missed	تۇجۇرگا	تۇجۇركا	manual_audit	no
+D_09609	210_col2.png	wrong_characters	Sub-entries	missed	تۇرۇبا كەسكۈچ	تۇرۇبا كەرگۈچ	manual_audit	no
+D_09765	213_col1.png	wrong_characters	Headword	found_rejected_round1	تۇمشۇقلىق¹	تۇمشۇقلۇق¹	crosscheck	yes
+D_09766	213_col1.png	wrong_characters	Headword	found_rejected_round1	تۇمشۇقلىق²	تۇمشۇقلۇق²	crosscheck	yes
+D_09766	213_col1.png	wrong_characters	Sub-entries	found_rejected_round1	تۇمشۇقلىق سالماق	تۇمشۇقلۇق سالماق	manual_audit	yes
+D_09823	214_col2.png	wrong_characters	Sub-entries	missed	تۆت خىسلەت	تۆت خىلىت	manual_audit	yes
+D_09839	214_col3.png	wrong_characters	Sub-entries	missed	تۆرەلمە تەخمە	تۆرەلمە تەخسە	manual_audit	no
+D_09911	216_col2.png	wrong_characters	Headword	missed	تۆلە _	تۆلەن _	manual_audit	no
+D_09932	216_col3.png	wrong_characters	Sub-entries	missed	تۆنەمەك	تۆنىمەك	manual_audit	no
+D_09950	217_col2.png	wrong_characters	Headword	missed	تۆۋەنلەتـ _	تۆۋەنلەت _	manual_audit	no
+D_09958	217_col3.png	wrong_characters	Headword	missed	تۈپتەن	تۈپتىن	manual_audit	no
+D_09978	218_col1.png	wrong_characters	Headword	missed	تۈتەكلەك	تۈتەكلىك	manual_audit	no
+D_10003	218_col3.png	wrong_characters	Headword	missed	تۈرتەكلە _	تۈرتەكلەن _	crosscheck	no
+D_10109	220_col3.png	wrong_characters	Sub-entries	missed	تۈك يارسسى	تۈك يارىسى	manual_audit	no
+D_10126	221_col2.png	wrong_characters	Headword	missed	تۈگەد _	تۈگەت _	manual_audit	no
+D_10134	221_col2.png	wrong_characters	Headword	missed	تۈگەللەد _	تۈگەللەت _	manual_audit	no
+D_10173	222_col2.png	wrong_characters	Headword	missed	تۈگۈنۈش	تۈگۈنۈش _	crosscheck	no
+D_10176	222_col2.png	wrong_characters	Headword	missed	تۈگكەلمەك	تۈڭكەلمەك	manual_audit	no
+D_10196	222_col3.png	wrong_characters	Headword	missed	تۈمگە	تۈمكە	manual_audit	no
+D_10236	223_col2.png	wrong_characters	Sub-entries	missed	تېپىشتۈرۈش	تېپىشتۇرۇش	manual_audit	no
+D_10245	223_col3.png	wrong_characters	Sub-entries	found_rejected_round1	تېپىلماسلىق خورمىسى	تېپىلماسنىڭ خورمىسى	crosscheck	yes
+D_10248	223_col3.png	wrong_characters	Headword	missed	تېتە _	تېتى _	manual_audit	no
+D_10281	224_col2.png	wrong_characters	Sub-entries	missed	تېخنىكا ئىستېتىكىسى	تېخنىكا ئېستېتىكىسى	manual_audit	no
+D_10287	224_col3.png	wrong_characters	Sub-entries	missed	تېرە چۆنى	تېرە چىۋىنى	manual_audit	no
+D_10345	225_col3.png	wrong_characters	Headword	missed	تېرىكش _	تېرىكىش _	manual_audit	no
+D_10345	225_col3.png	wrong_characters	Sub-entries	missed	تېرىكشمەك	تېرىكىشمەك	manual_audit	no
+D_10345	225_col3.png	wrong_characters	Sub-entries	missed	تېرىكشىش	تېرىكىشىش	manual_audit	no
+D_10350	225_col3.png	wrong_characters	Headword	missed	تېرىلىن	تېرىلېن	manual_audit	no
+D_10357	226_col1.png	wrong_characters	Sub-entries	missed	تېزەكى قاتماق	تېزىكى قاتماق	manual_audit	no
+D_10364	226_col1.png	wrong_characters	Sub-entries	missed	تېزلەنمەك	تېزلىمەك	manual_audit	no
+D_10387	226_col3.png	wrong_characters	Headword	missed	تېكتونىكلىق	تېكتونىكىلىق	manual_audit	no
+D_10421	227_col1.png	wrong_characters	Sub-entries	missed	تېلېتېخنىكا سېپىسى	تېلېتېخنىكا سۇپىسى	manual_audit	no
+D_10437	227_col2.png	wrong_characters	Sub-entries	missed	تېلېۋىزىيە سىنارىيەسى	تېلېۋىزىيە سېنارىيەسى	crosscheck	no
+D_10456	228_col1.png	wrong_characters	Sub-entries	missed	تېمىتىلىماق	تېمىتىلماق	manual_audit	no
+D_10461	228_col1.png	wrong_characters	Sub-entries	missed	تېنەمەك	تېنىمەك	manual_audit	no
+D_10490	228_col3.png	wrong_characters	Headword	missed	تىبەتشۇناسلىق = شىزاڭشۇناس	تىبەتشۇناسلىق = شىزاڭشۇناسلىق	manual_audit	no
+D_10496	228_col3.png	wrong_characters	Sub-entries	missed	تىپىك مۇھىم	تىپىك مۇھىت	manual_audit	no
+D_10506	229_col1.png	wrong_characters	Sub-entries	missed	تىترەمەك	تىترىمەك	manual_audit	no
+D_10508	229_col1.png	wrong_characters	Sub-entries	missed	تىترەتمە خالى	تىترەتمە خاڭ	manual_audit	no
+D_10527	229_col3.png	wrong_characters	Sub-entries	missed	تىتىنشىش	تىتىشىش	manual_audit	no
+D_10531	229_col3.png	wrong_characters	Headword	missed	تىتىلا _	تىتىل _	manual_audit	no
+D_10564	230_col1.png	wrong_characters	Sub-entries	missed	تىرمەك	تىرىمەك	manual_audit	no
+D_10571	230_col2.png	wrong_characters	Headword	missed	تىرەك	تىرەڭ	manual_audit	no
+D_10572	230_col2.png	wrong_characters	Sub-entries	missed	تىرەلىش	تىرىلىش	manual_audit	no
+D_10573	230_col2.png	wrong_characters	Sub-entries	missed	تىرەنىش	تىرىنىش	manual_audit	no
+D_10583	230_col3.png	wrong_characters	Headword	missed	تىرسىدە	تىرسسىدە	manual_audit	no
+D_10584	230_col3.png	wrong_characters	Sub-entries	missed	تىرسىلداماق	تىرسىلدىماق	manual_audit	no
+D_10593	230_col3.png	wrong_characters	Headword	missed	تىرگەلەن	تىرگەن	manual_audit	no
+D_10610	231_col1.png	wrong_characters	Sub-entries	missed	تىرىلىنىش	تىرنىلىنىش	manual_audit	no
+D_10616	231_col2.png	wrong_characters	Headword	missed	تىرىپانگ	تىرېپانگ	crosscheck	no
+D_10635	231_col3.png	wrong_characters	Sub-entries	missed	تىرىقلتىش	تىرىقلىتىش	manual_audit	no
+D_10646	231_col3.png	wrong_characters	Sub-entries	missed	تىرىگونومېترىيىلىك فونكىسىيە	تىرىگونومېتىرىيەلىك فۇنكسىيە	crosscheck	no
+D_10649	232_col1.png	wrong_characters	Headword	missed	تىرىڭشە _	تىرىڭشى _	manual_audit	no
+D_10663	232_col2.png	wrong_characters	Sub-entries	missed	تىز ياغىقى	تىز ياغىچى	manual_audit	no
+D_10679	232_col3.png	wrong_characters	Sub-entries	missed	تىزگىنلەنمەس تەنتەنىرخ	تىزگىنلەنمەس تەننەرخ	manual_audit	no
+D_10708	233_col2.png	wrong_characters	Headword	missed	تىزىملىتىلا _	تىزىملىتىل _	manual_audit	no
+D_10718	233_col3.png	wrong_characters	Headword	missed	تىق = كېزىك	تىف = كېزىك	crosscheck	no
+D_10731	233_col3.png	wrong_characters	Sub-entries	missed	تىك قىزتقۇچ	تىك قىزىتقۇچ	crosscheck	no
+D_10731	233_col3.png	wrong_characters	Sub-entries	missed	تىك نۇرلاتغۇچ	تىك نۇرلاتقۇچ	crosscheck	no
+D_10731	233_col3.png	wrong_characters	Sub-entries	missed	تىك چوشۇش	تىك چۈشۈش	manual_audit	no
+D_10735	234_col2.png	wrong_characters	Sub-entries	missed	تىكەن ئۆنمەك	تىكەن ئۈنمەك	manual_audit	no
+D_10742	234_col2.png	wrong_characters	Sub-entries	missed	تىكەنلىك توخۇمەك	تىكەنلىك تۇخۇمەك	crosscheck	no
+D_10761	235_col1.png	wrong_characters	Headword	missed	تىكلەك	تىكلىك	manual_audit	no
+D_10768	235_col1.png	wrong_characters	Sub-entries	missed	تىكىچى سۆڭۈلمەك	تىكىچى سۆكۈلمەك	manual_audit	no
+D_10791	235_col2.png	wrong_characters	Sub-entries	missed	تىل ئاستى بەزى	تىل ئاستى بېزى	manual_audit	no
+D_10792	235_col3.png	wrong_characters	Sub-entries	missed	تىل ئىشتىنمەك	تىل ئىشىتمەك	manual_audit	yes
+D_10792	235_col3.png	wrong_characters	Sub-entries	missed	تىل جوغراپىيەسى	تىل جۇغراپىيەسى	manual_audit	yes
+D_10792	235_col3.png	wrong_characters	Sub-entries	missed	تىل ياغلىماق	تىل ياغلىمىلىق	manual_audit	yes
+D_10792	235_col3.png	wrong_characters	Sub-entries	missed	تىلى ئوزۇن	تىلى ئۇزۇن	manual_audit	yes
+D_10792	235_col3.png	wrong_characters	Sub-entries	missed	تىلى ئۈستۈن	تىلى ئىتتىك	manual_audit	yes
+D_10852	237_col2.png	wrong_characters	Headword	missed	تىلمۆق	تىلمۇق	manual_audit	no
+D_10882	238_col1.png	wrong_characters	Headword	missed	تىنتە _	تىنتى _	manual_audit	no
+D_10883	238_col1.png	wrong_characters	Sub-entries	missed	تىنتىشمىش	تىنتىشىش	manual_audit	no
+D_10890	238_col1.png	wrong_characters	Sub-entries	missed	تىنچسىزلەنىش	تىنچسىزلىنىش	manual_audit	no
+D_10928	239_col1.png	wrong_characters	Headword	missed	تۈۋەرچى	تىۋەرچى	manual_audit	no
+D_10929	239_col1.png	wrong_characters	Headword	missed	تۈۋەزۈن	تىۋەزۇن	manual_audit	no
+D_10930	239_col1.png	wrong_characters	Headword	missed	تۈۋۈت	تىۋىت	manual_audit	no
+D_10999	241_col1.png	wrong_characters	Sub-entries	found_rejected_round1	جاراڭلاش	جاراقلاش	manual_audit	yes
+D_10999	241_col1.png	wrong_characters	Sub-entries	found_rejected_round1	جاراڭلىماق	جاراقلىماق	manual_audit	yes
+D_11000	241_col1.png	wrong_characters	Sub-entries	found_rejected_round1	جاراڭلاتماق	جاراقلاتماق	manual_audit	yes
+D_11000	241_col1.png	wrong_characters	Sub-entries	found_rejected_round1	جاراڭلىتىش	جاراقلىتىش	manual_audit	yes
+D_11009	241_col1.png	wrong_characters	Headword	missed	جاراڭشە _	جاراڭشى _	manual_audit	no
+D_11023	241_col2.png	split_parenthetical	Sub-entries	missed	جارت - جارت (تەقلىد)		manual_audit	no
+D_11023	241_col2.png	split_parenthetical	Sub-entries	missed	جارت - جۇرت (تەقلىد)		manual_audit	no
+D_11023	241_col2.png	split_parenthetical	Sub-entries	missed	جارتتىدە (تۇرغۇن)		manual_audit	no
+D_11117	243_col2.png	wrong_characters	Sub-entries	missed	جاڭگال دۇمباقچىسى = تۆمۈر - تۇمشۇق	جاڭگال دۇمباقچىسى = تۆمۈرتۇمشۇق	manual_audit	no
+D_11142	243_col3.png	wrong_characters	Headword	missed	جالاقشە _	جالاقشى _	manual_audit	no
+D_11143	243_col3.png	wrong_characters	Headword	missed	جالاقىشتە _	جالاقشىت _	crosscheck	no
+D_11183	244_col3.png	wrong_characters	Sub-entries	missed	جېنى ئۈچىگە پاتماسلىق	جېنى ئىچىگە پاتماسلىق	manual_audit	no
+D_11183	244_col3.png	wrong_characters	Sub-entries	missed	جېنى چەك	جېنى چىڭ	manual_audit	no
+D_11207	246_col1.png	wrong_characters	Headword	missed	جانلاندۇرۇلا _	جانلاندۇرۇل _	manual_audit	no
+D_11228	246_col2.png	wrong_characters	Headword	missed	جاھانگەزدى	جاھانكەزدى	manual_audit	no
+D_11257	247_col1.png	wrong_characters	Headword	missed	جاۋۇلدا _	جاۋىلدا _	manual_audit	no
+D_11257	247_col1.png	wrong_characters	Sub-entries	missed	جاۋىلدىداش	جاۋىلداش	manual_audit	yes
+D_11258	247_col1.png	wrong_characters	Headword	missed	جاۋۇلدات _	جاۋىلدات _	manual_audit	no
+D_11259	247_col1.png	wrong_characters	Headword	missed	جاۋۇلداش _	جاۋىلداش _	manual_audit	no
+D_11284	247_col2.png	wrong_characters	Sub-entries	missed	جەبىر تارتمىق	جەبىر تارتماق	manual_audit	no
+D_11349	248_col3.png	wrong_characters	Sub-entries	missed	جەڭگىۋارلىشمىش	جەڭگىۋارلىشىش	manual_audit	no
+D_11357	249_col1.png	wrong_characters	Headword	missed	جەلپىكارلىق	جەلپكارلىق	crosscheck	no
+D_11368	249_col1.png	wrong_characters	Sub-entries	missed	جەملەشكەن نۇتا	جەملەشكەن نوتا	manual_audit	no
+D_11417	250_col1.png	wrong_characters	Headword	missed	جورە _	جورى _	manual_audit	no
+D_11418	250_col1.png	wrong_characters	Headword	missed	جورتىش _	جورىتىش _	crosscheck	no
+D_11487	251_col1.png	wrong_characters	Headword	found_rejected_round1	جۇغى¹	جۇغ¹	manual_audit	yes
+D_11499	251_col2.png	wrong_characters	Sub-entries	missed	جۇغلانما پېرسەنت	جۇغلانما پىرسەنت	manual_audit	no
+D_11514	251_col3.png	wrong_characters	Sub-entries	missed	جۇڭگو سوپۈندەرىخى	جۇڭگو سوپۇندەرىخى	manual_audit	no
+D_11581	253_col1.png	wrong_characters	Sub-entries	missed	جۈپتەكلەمەك	جۈپتەكلىمەك	manual_audit	no
+D_11599	253_col2.png	wrong_characters	Headword	missed	جۈدەڭگۇ = جۈدەڭ	جۈدەڭگۈ = جۈدەڭ	manual_audit	no
+D_11618	254_col1.png	wrong_characters	Headword	missed	جۈسۈنلە _	جۈسۈنلەن _	crosscheck	no
+D_11622	254_col1.png	wrong_characters	Sub-entries	missed	جۈلمەرەنمەك	جۈلمەرىمەك	manual_audit	no
+D_11648	254_col2.png	wrong_characters	Sub-entries	missed	جېدەللەتمىش	جېدەللىتىش	manual_audit	no
+D_11657	254_col3.png	wrong_characters	Headword	missed	جېكە _	جېكى _	manual_audit	no
+D_11697	255_col2.png	wrong_characters	Sub-entries	missed	جىرتىش	جىرىتىش	manual_audit	no
+D_11699	255_col3.png	wrong_characters	Headword	missed	جىرا _	جىرال _	manual_audit	no
+D_11699	255_col3.png	wrong_characters	Sub-entries	missed	جىرلىش	جىرىلىش	manual_audit	no
+D_11713	255_col3.png	wrong_characters	Headword	missed	جىرىڭشە _	جىرىڭشى _	manual_audit	no
+D_11732	256_col1.png	wrong_characters	Sub-entries	missed	جىسمانىي بەخەتەرلىك	جىسمانىي بىخەتەرلىك	manual_audit	no
+D_11752	256_col3.png	wrong_characters	Headword	missed	جىبەك	جىك	manual_audit	no
+D_11753	256_col3.png	wrong_characters	Sub-entries	missed	جىگەر زۇلۈكى	جىگەر زۈلۈكى	crosscheck	yes
+D_11824	258_col1.png	wrong_characters	Sub-entries	missed	جىمىجىتلىشىش	جىمجىتلىشىش	manual_audit	no
+D_11825	258_col2.png	wrong_characters	Headword	missed	جىمىجىتلىق	جىمجىتلىق	manual_audit	no
+D_11839	258_col2.png	wrong_characters	Sub-entries	missed	جىمىغۇرلىنىش	جىمىغۇرلىشىش	manual_audit	no
+D_11863	259_col1.png	wrong_characters	Sub-entries	missed	جىنس پسىخولوگىيەسى	جىنس پىسخولوگىيەسى	manual_audit	no
+D_11869	259_col2.png	wrong_characters	Sub-entries	missed	جىنسلىق كۆپەيتىش	جىنسلىق كۆپىيىش	manual_audit	no
+D_11870	259_col2.png	wrong_characters	Sub-entries	missed	جىنسىي ئۆسپورا	جىنسىي ئىسپورا	crosscheck	yes
+D_11880	259_col3.png	wrong_characters	Headword	missed	جىنۇ	جىنو	crosscheck	no
+D_11880	259_col3.png	wrong_characters	Sub-entries	missed	جىنۇ تىلى	جىنو تىلى	crosscheck	no
+D_11881	259_col3.png	wrong_characters	Headword	missed	جىنۇچە	جىنوچە	manual_audit	no
+D_11892	259_col3.png	wrong_characters	Headword	missed	جياڭجۇن	جياڭجۈن	manual_audit	no
+D_11903	259_col3.png	wrong_characters	Headword	missed	جىيەندۈي	جيەندۈي	crosscheck	yes
+D_11955	261_col2.png	wrong_characters	Sub-entries	missed	چاپلىما ئولاق	چاپلىما ئۇلاق	crosscheck	no
+D_11995	262_col2.png	wrong_characters	Headword	missed	چاچتەگگە	چاچتەڭگە	manual_audit	no
+D_12018	262_col3.png	wrong_characters	Headword	missed	چاچىماق _	چاچىماق	crosscheck	no
+D_12024	262_col3.png	wrong_characters	Sub-entries	missed	چار يىلان كۈمىلىچى	چار يىلان كۇمىلىچى	manual_audit	no
+D_12075	263_col3.png	wrong_characters	Sub-entries	missed	چارلىشمىش	چارلىشىش	manual_audit	no
+D_12095	264_col2.png	wrong_characters	Headword	missed	چاستوتامېتىر	چاستوتىمېتىر	manual_audit	no
+D_12284	267_col3.png	wrong_characters	Headword	missed	چالغە _	چالغى _	manual_audit	no
+D_12337	268_col3.png	wrong_characters	Sub-entries	missed	چانشىش	چانىشىش	manual_audit	no
+D_12424	270_col2.png	wrong_characters	Sub-entries	missed	چەتلەمەك	چەتلىمەك	manual_audit	no
+D_12470	271_col1.png	wrong_characters	Sub-entries	missed	چەكچەيتىش	چەكچىيىش	manual_audit	no
+D_12475	271_col2.png	wrong_characters	Sub-entries	missed	چەكسىز يېنىشم	چەكسىز يېشىم	crosscheck	no
+D_12484	271_col3.png	wrong_characters	Sub-entries	missed	چەكلەمەك	چەكلىمەك	manual_audit	no
+D_12505	272_col1.png	wrong_characters	Headword	missed	چەلگە _	چەلگى _	crosscheck	no
+D_12514	272_col2.png	wrong_characters	Headword	missed	چەمبەرسمان	چەمبەرسىمان	manual_audit	no
+D_12514	272_col2.png	wrong_characters	Sub-entries	missed	چەمبەرسمان دىياگرامما	چەمبەرسىمان دىياگرامما	manual_audit	no
+D_12524	272_col2.png	wrong_characters	Sub-entries	missed	چەملەمەك	چەملەنمەك	manual_audit	no
+D_12644	274_col3.png	wrong_characters	Sub-entries	missed	چوڭ بىلەك	چوڭ بىلمەك	manual_audit	no
+D_12644	274_col3.png	wrong_characters	Sub-entries	missed	چوڭ كاككۈك	چوڭ كاككۇك	crosscheck	no
+D_12674	275_col2.png	wrong_characters	Sub-entries	missed	چوڭايىش	چوڭىيىش	manual_audit	no
+D_12694	276_col1.png	wrong_characters	Headword	missed	چوڭىيىش	چوڭىيىش _	crosscheck	no
+D_12708	276_col1.png	wrong_characters	Sub-entries	missed	چولتوگلىتىش	چولتوكلىتىش	manual_audit	no
+D_12732	276_col3.png	wrong_characters	Sub-entries	missed	چۇ چوشمەك	چۇ چۈشمەك	manual_audit	no
+D_12752	276_col3.png	wrong_characters	Sub-entries	missed	چۇخچىلاش	چۇخچىلىتىش	manual_audit	no
+D_12771	277_col1.png	wrong_characters	Sub-entries	missed	چۇرۇڭلاش	چۇرۇقلىتىش	manual_audit	no
+D_12797	277_col3.png	wrong_characters	Headword	missed	چۈك	چۇك	manual_audit	no
+D_12798	277_col3.png	wrong_characters	Headword	missed	چۈك - چۈك	چۇك - چۇك	manual_audit	no
+D_12803	277_col3.png	wrong_characters	Headword	missed	چۈڭ - چۈڭ	چۇڭ - چوڭ	manual_audit	no
+D_12937	280_col2.png	wrong_characters	Sub-entries	missed	چۆنەكلەمەك	چۆنەكلىمەك	manual_audit	no
+D_12955	280_col3.png	wrong_characters	Sub-entries	missed	چۈچۈكدەمەك	چۈچۈكدىمەك	manual_audit	no
+D_12964	281_col1.png	wrong_characters	Headword	missed	چۈرگۈك	چۈركۈك	manual_audit	no
+D_13042	282_col2.png	wrong_characters	Headword	missed	چۈۋۈت	چۈۋىت	manual_audit	no
+D_13063	283_col1.png	wrong_characters	Headword	missed	چېتىنقوش	چېتىنقۇش	manual_audit	no
+D_13071	283_col1.png	wrong_characters	Headword	missed	چېچەكلەك	چېچەكلىك	manual_audit	no
+D_13087	283_col2.png	wrong_characters	Headword	missed	چېغچە	چېخچە	manual_audit	no
+D_13093	283_col2.png	wrong_characters	Headword	missed	چېدەر¹	چېدىر¹	manual_audit	no
+D_13093	283_col2.png	wrong_characters	Sub-entries	missed	چېدەر لىم	چېدىر لىم	manual_audit	no
+D_13125	284_col1.png	wrong_characters	Sub-entries	missed	چېكەتكە ئاپتى	چېكەتكە ئاپىتى	manual_audit	no
+D_13149	284_col3.png	wrong_characters	Sub-entries	missed	چېكىنىش خاراكتېرلىك	چېكىنىش خاراكتېرلىك رېماتىزم	manual_audit	yes
+D_13152	284_col3.png	wrong_characters	Sub-entries	missed	چېگرا رايون ئىقتىسادشۇناسى	چېگرا رايون ئىقتىسادشۇناسلىقى	crosscheck	no
+D_13197	285_col3.png	wrong_characters	Sub-entries	missed	چىپار جوغۇر	چىپار جۇغۇر	manual_audit	yes
+D_13197	285_col3.png	wrong_characters	Sub-entries	missed	چىپار چۆن	چىپار چىۋىن	manual_audit	yes
+D_13225	286_col2.png	wrong_characters	Headword	missed	چىچاڭشە _	چىچاڭشى _	manual_audit	no
+D_13226	286_col2.png	wrong_characters	Headword	missed	چىچاڭشتە _	چىچاڭشىت _	manual_audit	no
+D_13226	286_col2.png	wrong_characters	Sub-entries	missed	چىچاڭشتىش	چىچاڭشىتىش	manual_audit	no
+D_13226	286_col2.png	wrong_characters	Sub-entries	missed	چىچاڭشتىماق	چىچاڭشىتماق	manual_audit	no
+D_13227	286_col2.png	wrong_characters	Headword	missed	چىچاڭششە _	چىچاڭشىش _	manual_audit	no
+D_13227	286_col2.png	wrong_characters	Sub-entries	missed	چىچاڭششىش	چىچاڭشىشىش	manual_audit	no
+D_13227	286_col2.png	wrong_characters	Sub-entries	missed	چىچاڭششىماق	چىچاڭشىشماق	manual_audit	no
+D_13292	287_col2.png	wrong_characters	Headword	missed	چىرە _	چىرى _	manual_audit	no
+D_13292	287_col2.png	wrong_characters	Sub-entries	missed	چىرەش	چىرىش	manual_audit	no
+D_13293	287_col2.png	wrong_characters	Headword	missed	چىرەت _	چىرىت _	manual_audit	no
+D_13341	288_col3.png	wrong_characters	Sub-entries	missed	چىشلىق كەت	چىشلىق كىت	manual_audit	no
+D_13343	289_col1.png	wrong_characters	Sub-entries	missed	چىشى تۇرۇم	چىشى تۈرۈم	manual_audit	no
+D_13344	289_col1.png	wrong_characters	Headword	missed	چىشمەل	چىشىمەل	manual_audit	no
+D_13410	290_col2.png	wrong_characters	Headword	missed	چىگىچىلىك	چىگىچلىك	crosscheck	no
+D_13425	290_col2.png	wrong_characters	Headword	missed	چىڭسەي = يېشىللۈك	چىڭسەي = يېشىلكۆك	manual_audit	no
+D_13437	290_col3.png	wrong_characters	Headword	missed	چىڭگىدە	چىڭڭىدە	manual_audit	no
+D_13457	291_col1.png	wrong_characters	Headword	missed	چىلانگول	چىلانگۈل	manual_audit	no
+D_13462	291_col1.png	wrong_characters	Headword	missed	چىلتار = غۇڭقا	چىلتار = غوڭقا	manual_audit	no
+D_13467	291_col2.png	wrong_characters	Sub-entries	missed	چىلغوزا تەڭچە	چىلغوزا تەنچە	manual_audit	no
+D_13469	291_col2.png	wrong_characters	Sub-entries	missed	چىلگە بېشەكەشپەرىن	چىلگە بىشەكشېرىن	crosscheck	no
+D_13535	292_col3.png	wrong_characters	Headword	missed	چوڭقا _	چىۋىنقا _	manual_audit	no
+D_13537	292_col3.png	wrong_characters	Sub-entries	missed	چىن مەھنە	چىن مەنە	manual_audit	no
+D_13550	292_col3.png	wrong_characters	Sub-entries	missed	چىنلىق نەزەرىيەسى = رېئال	چىنلىق نەزەرىيەسى = رېئالىزم	crosscheck	no
+D_13572	293_col2.png	wrong_characters	Headword	missed	خاتىرجەمسىزلە _	خاتىرجەمسىزلەن _	manual_audit	no
+D_13636	295_col1.png	wrong_characters	Sub-entries	missed	خاشلاشتۇرۇش	خاسلاشتۇرۇش	manual_audit	no
+D_13687	296_col1.png	wrong_characters	Sub-entries	missed	خام ئود	خام ئۇد	manual_audit	no
+D_13704	296_col2.png	wrong_characters	Sub-entries	found_rejected_round1	خامىداشماق	خامداشماق	manual_audit	yes
+D_13736	297_col1.png	wrong_characters	Headword	missed	خاۋاۋا	خاۋازا	manual_audit	no
+D_13737	297_col1.png	wrong_characters	Headword	missed	خاۋالىست	خاۋالىت	manual_audit	no
+D_13738	297_col1.png	wrong_characters	Headword	missed	خاۋىسى	خاۋسى	manual_audit	no
+D_13764	297_col2.png	wrong_characters	Headword	missed	خەتكۆش	خەتكۈش	manual_audit	no
+D_13780	297_col3.png	wrong_characters	Sub-entries	missed	خەجلەمەك	خەجلىمەك	manual_audit	no
+D_13783	297_col3.png	wrong_characters	Sub-entries	missed	خەجلەنىش	خەجلىنىش	manual_audit	no
+D_13801	298_col1.png	wrong_characters	Sub-entries	missed	خەقنىڭ دېپىغا ئۇسسۇل ئوي -	خەقنىڭ دېپىغا ئۇسسۇل ئوينىماق	manual_audit	no
+D_13808	298_col3.png	wrong_characters	Sub-entries	missed	خەلقئارا مۇناسىۋەتشۇناسل	خەلقئارا مۇناسىۋەتشۇناسلىق	manual_audit	yes
+D_13856	300_col1.png	wrong_characters	Sub-entries	missed	خەۋپسىرەمەك	خەۋپسىرىمەك	manual_audit	no
+D_13889	300_col3.png	wrong_characters	Sub-entries	missed	خوتەكلەمەك	خوتەكلىمەك	manual_audit	no
+D_13941	301_col3.png	wrong_characters	Sub-entries	missed	خورۇلداشماق	خورۇلدىماق	manual_audit	no
+D_13954	301_col3.png	wrong_characters	Headword	missed	خوشاك	خوشاڭ	manual_audit	no
+D_13963	302_col1.png	wrong_characters	Headword	missed	خولۇپشت _	خولۇپشىت _	manual_audit	no
+D_13965	302_col1.png	wrong_characters	Headword	missed	خولۇپلتش _	خولۇپلىتىش _	manual_audit	no
+D_14038	303_col2.png	wrong_characters	Sub-entries	missed	خۇش كەتى قىلماق	خۇش كەتتى قىلماق	manual_audit	no
+D_14164	305_col3.png	wrong_characters	Sub-entries	missed	خىرەلەشمىش	خىرەلىشىش	manual_audit	no
+D_14249	307_col3.png	wrong_characters	Sub-entries	missed	خىيالىي تەلپات	خىيالىي تەلىمات	manual_audit	no
+D_14283	308_col3.png	wrong_characters	Headword	missed	داجە _	داجى _	crosscheck	no
+D_14348	310_col1.png	wrong_characters	Headword	missed	دارە _	دارى _	manual_audit	no
+D_14377	310_col2.png	wrong_characters	Headword	missed	داشياۋ (داشىياۋ)	داشياۋ (داشياۋى)	crosscheck	no
+D_14415	311_col2.png	wrong_characters	Headword	missed	داقاڭشا _	داقاڭشى _	manual_audit	no
+D_14441	311_col3.png	wrong_characters	Headword	missed	داڭگىدە _	داڭڭىدە _	manual_audit	no
+D_14470	312_col2.png	wrong_characters	Sub-entries	missed	دالۋايلىشماق	دالۋايلاشماق	crosscheck	yes
+D_14524	313_col2.png	wrong_characters	Sub-entries	missed	داۋالماق	داۋالىماق	manual_audit	no
+D_14525	313_col2.png	wrong_characters	Sub-entries	missed	داۋالتىش	داۋالىتىش	manual_audit	no
+D_14652	316_col1.png	wrong_characters	Headword	missed	دەرھەنە	دەرمەنە	manual_audit	no
+D_14753	318_col1.png	wrong_characters	Headword	missed	دەلدەڭشە _	دەلدەڭشى _	crosscheck	no
+D_14784	318_col3.png	wrong_characters	Sub-entries	missed	دېمى ئىچىگە چۈشۈپ كەت	دېمى ئىچىگە چۈشۈپ كەتمەك	crosscheck	no
+D_14950	322_col1.png	wrong_characters	Headword	missed	دوككەدە	دوككىدە	crosscheck	no
+D_14958	322_col2.png	wrong_characters	Headword	missed	دوكۈلداش _	دوكۇلداش _	manual_audit	no
+D_14983	322_col3.png	wrong_characters	Headword	missed	دوڭگىدە	دوڭڭىدە	manual_audit	no
+D_14995	323_col1.png	wrong_characters	Sub-entries	missed	دولقۇن سۆزگۈچ	دولقۇن سۈزگۈچ	manual_audit	no
+D_14997	323_col2.png	wrong_characters	Sub-entries	missed	دولقۇنلىلاش	دولقۇنلاش	manual_audit	no
+D_15006	323_col2.png	wrong_characters	Sub-entries	missed	دومبايىش	دومبىيىش	manual_audit	no
+D_15013	323_col2.png	wrong_characters	Sub-entries	missed	دومسېيىش	دومسىيىش	manual_audit	no
+D_15096	325_col2.png	wrong_characters	Headword	missed	دۇغلاڭ _	دۇغلان _	manual_audit	no
+D_15171	327_col1.png	wrong_characters	Sub-entries	missed	دۆلەت مۇداپىئە ئىقتىسادشۇ - ناسلىقى	دۆلەت مۇداپىئە ئىقتىسادشۇناسلىقى	manual_audit	no
+D_15171	327_col1.png	wrong_characters	Sub-entries	missed	دۆلەت مۇداپىئە پەن - تېخنى - كىسى	دۆلەت مۇداپىئە پەن - تېخنىكىسى	manual_audit	no
+D_15184	327_col3.png	wrong_characters	Headword	missed	دۆندۇر	دۆندۈر	manual_audit	no
+D_15203	328_col1.png	wrong_characters	Sub-entries	missed	دۈپۈرلەمەك	دۈپۈرلىمەك	crosscheck	no
+D_15217	328_col2.png	wrong_characters	Sub-entries	missed	دۈركىرەمەك	دۈركىرىمەك	manual_audit	no
+D_15223	328_col3.png	wrong_characters	Headword	missed	دۈرۈككيدە	دۈرۈككىدە	manual_audit	no
+D_15239	328_col3.png	wrong_characters	Sub-entries	missed	دۈكۈرلەمەك	دۈكۈرلىمەك	crosscheck	no
+D_15252	329_col1.png	wrong_characters	Sub-entries	missed	دۈگىلەك شىپاك	دۈگىلەك شىپاڭ	crosscheck	no
+D_15277	329_col3.png	wrong_characters	Sub-entries	missed	دۈملىمە مەنجاك	دۈملىمە مەنجاڭ	manual_audit	no
+D_15277	329_col3.png	wrong_characters	Sub-entries	missed	دۈملىمە ھەبىپ	دۈملىمە ھېسىپ	manual_audit	no
+D_15284	330_col1.png	wrong_characters	Sub-entries	missed	دۈيلەشمىش	دۈيلىشىش	manual_audit	no
+D_15317	330_col3.png	wrong_characters	Sub-entries	missed	دېفورماتسىيە چىقى	دېفورماتسىيە چېكى	manual_audit	no
+D_15328	330_col3.png	wrong_characters	Headword	missed	دېكراتسىيە (دېكراتسىيەسى)	دېكىراتسىيە (دېكىراتسىيەسى)	crosscheck	no
+D_15340	331_col1.png	wrong_characters	Sub-entries	missed	دېڭىز شېرى	دېڭىز شىرى	manual_audit	yes
+D_15340	331_col1.png	wrong_characters	Sub-entries	missed	دېڭىز فېلوتى	دېڭىز فىلوتى	manual_audit	yes
+D_15340	331_col1.png	wrong_characters	Sub-entries	missed	دېڭىز كىرىپىسى	دېڭىز كىرپىسى	manual_audit	yes
+D_15340	331_col1.png	wrong_characters	Sub-entries	missed	دېڭىز ياغنى	دېڭىز ياقىنى	manual_audit	yes
+D_15340	331_col1.png	wrong_characters	Sub-entries	missed	دېڭىز يىلىپىزى	دېڭىز يىلپىزى	manual_audit	yes
+D_15342	331_col2.png	wrong_characters	Sub-entries	missed	دېڭىز - ئوكيان ئىقتىسادشۇ - ناسلىقى	دېڭىز - ئوكيان ئىقتىسادشۇناسلىقى	manual_audit	no
+D_15342	331_col2.png	wrong_characters	Sub-entries	missed	دېڭىز - ئوكيان مېتېئورولو - گىيەسى	دېڭىز - ئوكيان مېتېئورولوگىيەسى	manual_audit	no
+D_15361	332_col1.png	wrong_characters	Sub-entries	missed	دېموكراتىيەلەشمىش	دېموكراتىيەلىشىش	manual_audit	no
+D_15372	332_col2.png	wrong_characters	Sub-entries	missed	دېۋەيلەمەك	دېۋەيلىمەك	manual_audit	no
+D_15391	332_col3.png	wrong_characters	Sub-entries	missed	دىپلوماتىك ئەھلى	دىپلوماتىك ۋەكىل	manual_audit	no
+D_15398	332_col3.png	wrong_characters	Sub-entries	missed	دىتقا يارماق	دىتقا يارىماق	manual_audit	no
+D_15446	333_col3.png	wrong_characters	Headword	missed	دىزېنتېرىيە	دىزىنتېرىيە	crosscheck	no
+D_15525	335_col1.png	wrong_characters	Sub-entries	missed	دىل ئېزىلەمەك	دىل ئېزىلمەك	manual_audit	yes
+D_15525	335_col1.png	wrong_characters	Sub-entries	found_rejected_round1	دىل تارتمق	دىل تارتماق	manual_audit	yes
+D_15525	335_col1.png	wrong_characters	Sub-entries	missed	دىل چىكىنلىمەك	دىل چېكىلىمەك	manual_audit	yes
+D_15546	335_col2.png	wrong_characters	Sub-entries	missed	دىمىقى ئۈستۇن	دىمىقى ئۈستۈن	manual_audit	no
+D_15611	336_col3.png	wrong_characters	Sub-entries	missed	دىيالېكتىكىلىق ماتېرىيالىز	دىيالېكتىكىلىق ماتېرىيالىزم	crosscheck	no
+D_15646	337_col2.png	wrong_characters	Sub-entries	missed	رادىياتسىيە ئىنبېرگىيەسى	رادىياتسىيە ئېنېرگىيەسى	manual_audit	no
+D_15680	338_col2.png	wrong_characters	Sub-entries	missed	رازۋېدكا پونكىنى	رازۋېدكا پونكىتى	crosscheck	no
+D_15719	339_col2.png	wrong_characters	Sub-entries	missed	رالاشىش	رالىشىش	crosscheck	no
+D_15792	340_col3.png	wrong_characters	Sub-entries	missed	رەتلەمەك	رەتلىمەك	manual_audit	no
+D_15802	341_col1.png	wrong_characters	Headword	missed	رەدنامچى	رەدنامىچى	manual_audit	no
+D_15817	341_col1.png	wrong_characters	Sub-entries	missed	رەسمىي قىسم	رەسمىي قىسىم	crosscheck	no
+D_15854	342_col1.png	wrong_characters	Sub-entries	missed	زەقەملىك كومپيۇتېر	رەقەملىك كومپيۇتېر	manual_audit	no
+D_15874	342_col2.png	wrong_characters	Sub-entries	missed	رەڭلىك سايال	رەڭلىك ساپال	manual_audit	no
+D_15893	343_col1.png	wrong_characters	Headword	missed	رەنجە _	رەنجى _	manual_audit	no
+D_15903	343_col2.png	wrong_characters	Headword	missed	رەندىلە _	رەندىلەن _	manual_audit	no
+D_16023	345_col2.png	wrong_characters	Sub-entries	missed	رۇدا ئۈۋىسى	رۇدا ئۇۋىسى	crosscheck	no
+D_16101	346_col3.png	wrong_characters	Headword	missed	رېفلېكسىيەلە _	رېفلېكسىيەلەن _	manual_audit	no
+D_16144	347_col2.png	split_parenthetical	Sub-entries	missed	(رىزاسى) = رازى		manual_audit	no
+D_16153	347_col3.png	wrong_characters	Headword	missed	رىشتىگە (رىشتىگىسى)	رىشتىگە (رىشتىگەسى)	manual_audit	no
+D_16167	348_col1.png	wrong_characters	Headword	missed	رىقابەتلەشتۈرۈش	رىقابەتلەشتۈرۈش _	crosscheck	no
+D_16168	348_col1.png	wrong_characters	Headword	missed	رىقابەتلەشتۈرۈل	رىقابەتلەشتۈرۈل _	crosscheck	no
+D_16201	349_col1.png	wrong_characters	Sub-entries	missed	زار قاقشاماق	زار قاقشىماق	crosscheck	no
+D_16229	349_col3.png	wrong_characters	Headword	missed	زاغراچى	زاغرىچى	crosscheck	no
+D_16331	352_col1.png	wrong_characters	Sub-entries	missed	زەرەتلەمەك	زەرەتلىمەك	manual_audit	no
+D_16358	352_col2.png	wrong_characters	Sub-entries	missed	زەردىگۇش بولماق	زەردىگۆش بولماق	manual_audit	no
+D_16358	352_col2.png	wrong_characters	Sub-entries	missed	زەردىگۇش قىلماق	زەردىگۆش قىلماق	manual_audit	no
+D_16372	352_col3.png	wrong_characters	Headword	missed	زەگىي	زەكىي	manual_audit	no
+D_16393	353_col1.png	wrong_characters	Headword	missed	زەنجىرلى _	زەنجىرلە _	manual_audit	no
+D_16395	353_col2.png	wrong_characters	Sub-entries	missed	زەنجىرلەشمىش	زەنجىرلىشىش	manual_audit	no
+D_16397	353_col2.png	wrong_characters	Headword	missed	زەنجىرلەك	زەنجىرلىك	manual_audit	no
+D_16397	353_col2.png	wrong_characters	Sub-entries	missed	زەنجىرلەك قىسقۇچ	زەنجىرلىك قىسقۇچ	manual_audit	no
+D_16414	353_col3.png	wrong_characters	Sub-entries	missed	زەھەرلىك كاككۈكگۈل	زەھەرلىك كاككۇكگۈل	crosscheck	no
+D_16639	358_col2.png	wrong_characters	Sub-entries	missed	زىننەتلەنمەك	زىننەتلىمەك	manual_audit	no
+D_16642	358_col3.png	wrong_characters	Headword	missed	زىننەتلەژ _	زىننەتلەن _	manual_audit	no
+D_16650	358_col3.png	wrong_characters	Sub-entries	missed	زىيادە ئېسىسلىق	زىيادە ئىسسىقلىق	manual_audit	no
+D_16684	361_col3.png	wrong_characters	Sub-entries	missed	سەپىش	سېپىش	manual_audit	no
+D_16687	361_col3.png	wrong_characters	Sub-entries	missed	ساپىقدا يىگىلەپ قالماق	ساپىقىدا يىگىلەپ قالماق	manual_audit	no
+D_16817	364_col2.png	wrong_characters	Sub-entries	missed	سارغىيىشمىش	سارغىيىشىش	manual_audit	no
+D_16867	365_col1.png	wrong_characters	Headword	missed	ساسانگول	ساسانگۈل	crosscheck	no
+D_16920	366_col1.png	wrong_characters	Sub-entries	missed	ساقچى قىسمى	ساقچى قىسىمى	manual_audit	no
+D_16971	367_col1.png	wrong_characters	Headword	missed	ساڭگىل - سۆڭگۈل	ساڭگىل - سۇڭگۇل	manual_audit	no
+D_17068	369_col1.png	wrong_characters	Sub-entries	missed	سالۋارماق	سالۋارىماق	manual_audit	no
+D_17080	369_col1.png	wrong_characters	Sub-entries	missed	سامان قوزساق	سامان قورساق	manual_audit	no
+D_17090	369_col2.png	wrong_characters	Sub-entries	missed	ساماۋى ئوسسۇل	ساماۋى ئۇسسۇل	crosscheck	no
+D_17104	369_col3.png	wrong_characters	Headword	missed	سامرسىن	سامىرسىن	manual_audit	no
+D_17109	369_col3.png	wrong_characters	Headword	missed	سانا (سانايىم، سانايساڭ، ساناسى)	سانا (سانايىم، سانايىڭ، ساناسى)	manual_audit	no
+D_17136	370_col2.png	wrong_characters	Headword	missed	سانجە _	سانجى _	manual_audit	no
+D_17164	370_col3.png	wrong_characters	Headword	missed	سانسكرىتشۇناس (سانسكرىتشۇناس)	سانسكرىتشۇناس (سانسكرىتشۇناسى)	manual_audit	no
+D_17167	370_col3.png	wrong_characters	Sub-entries	missed	سانلىق مىقدار گېئوپېتىكسى	سانلىق مىقدار گېنېتىكىسى	manual_audit	no
+D_17274	373_col1.png	wrong_characters	Headword	missed	سەپ² (سەبى)	سەپ² (سەپى)	manual_audit	no
+D_17276	373_col1.png	wrong_characters	Sub-entries	missed	سەپىش	سېپىش	manual_audit	no
+D_17310	373_col3.png	wrong_characters	Sub-entries	missed	سەپلەمەك	سەپلىمەك	manual_audit	no
+D_17354	374_col2.png	wrong_characters	Sub-entries	missed	سەرەمجانلىمىش	سەرەمجانلىشىش	manual_audit	no
+D_17363	374_col3.png	wrong_characters	Headword	missed	سەرپىلە _	سەرپلە _	manual_audit	no
+D_17363	374_col3.png	wrong_characters	Sub-entries	missed	سەرپىلمەك	سەرپلىمەك	manual_audit	no
+D_17363	374_col3.png	wrong_characters	Sub-entries	missed	سەرپىلەش	سەرپلەش	manual_audit	no
+D_17364	374_col3.png	wrong_characters	Headword	missed	سەرپىلەن _	سەرپلەن _	manual_audit	no
+D_17364	374_col3.png	wrong_characters	Sub-entries	missed	سەرپىلىنىش	سەرپلىنىش	manual_audit	no
+D_17364	374_col3.png	wrong_characters	Sub-entries	missed	سەرپىلەنمەك	سەرپلەنمەك	manual_audit	yes
+D_17400	375_col2.png	wrong_characters	Headword	missed	سەركەت	سەركىت	manual_audit	no
+D_17401	375_col2.png	wrong_characters	Headword	missed	سەركەچۆپ	سەركىچۆپ	manual_audit	no
+D_17429	375_col3.png	wrong_characters	Sub-entries	missed	سەزىش	سېزىش	manual_audit	no
+D_17449	376_col2.png	wrong_characters	Headword	missed	سەڭىمە	سەقىمە	manual_audit	no
+D_17451	376_col2.png	wrong_characters	Headword	missed	سەگەنتىر	سەكەنتىر	manual_audit	no
+D_17455	376_col2.png	wrong_characters	Sub-entries	missed	سەكرەمەك	سەكرىمەك	manual_audit	no
+D_17461	376_col2.png	wrong_characters	Headword	missed	سەگرىتىش _	سەكرىتىش _	manual_audit	no
+D_17464	376_col3.png	wrong_characters	Sub-entries	missed	سەكرىمە ئوسسۇل	سەكرىمە ئۇسسۇل	crosscheck	no
+D_17475	376_col3.png	wrong_characters	Sub-entries	missed	سەككىزلىك ئوسسۇل	سەككىزلىك ئۇسۇل	manual_audit	no
+D_17481	377_col1.png	wrong_characters	Headword	missed	سەگىلدەش _	سەكىلدەش _	manual_audit	no
+D_17481	377_col1.png	wrong_characters	Sub-entries	missed	سەگىلدىشىش	سەكىلدىشىش	crosscheck	no
+D_17481	377_col1.png	wrong_characters	Sub-entries	missed	سەگىلدەشمەك	سەكىلدەشمەك	crosscheck	no
+D_17490	377_col1.png	wrong_characters	Headword	missed	سەگە _	سەگى _	manual_audit	no
+D_17495	377_col1.png	wrong_characters	Sub-entries	missed	سەگىتلىش	سەگىتىلىش	manual_audit	no
+D_17501	377_col2.png	wrong_characters	Headword	missed	سەگرەگۈ	سەڭرەگۈ	manual_audit	no
+D_17502	377_col2.png	wrong_characters	Headword	missed	سەگكىمەك	سەڭكىمەك	manual_audit	no
+D_17503	377_col2.png	wrong_characters	Headword	missed	سەگگەرمەك	سەڭگەرمەك	manual_audit	no
+D_17504	377_col2.png	wrong_characters	Headword	missed	سەگگىقىز	سەڭگىقىز	manual_audit	no
+D_17505	377_col2.png	wrong_characters	Headword	missed	سەگىر	سەڭىر	manual_audit	no
+D_17506	377_col2.png	wrong_characters	Headword	missed	سەگىل	سەڭىل	manual_audit	no
+D_17510	377_col2.png	wrong_characters	Headword	missed	سەلپ	سەلب	manual_audit	no
+D_17514	377_col3.png	wrong_characters	Headword	missed	سەلتەنەت (سەلتەنىتى)	سەلتەنەت (سەلتەنەتى)	manual_audit	no
+D_17517	377_col3.png	wrong_characters	Headword	missed	سەلگىن	سەلكىن	manual_audit	no
+D_17535	377_col3.png	wrong_characters	Sub-entries	missed	سەمرىتىش	سەمرىتىشىش	manual_audit	no
+D_17556	378_col2.png	wrong_characters	Headword	missed	سەنئەقەس	سەنەقەس	manual_audit	no
+D_17562	378_col2.png	wrong_characters	Headword	missed	سەنجۈسەن	سەنجۇسەن	manual_audit	no
+D_17585	378_col3.png	split_parenthetical	Sub-entries	missed	(سەھرايىم، سەھرايىڭ، سەھم		manual_audit	no
+D_17680	380_col2.png	wrong_characters	Sub-entries	missed	سوت كېڭىشمىسى	سوت كېڭەشمىسى	manual_audit	no
+D_17680	380_col2.png	wrong_characters	Sub-entries	missed	سوت مەبدتسىناسى	سوت مېدىتسىناسى	manual_audit	no
+D_17704	381_col1.png	wrong_characters	Sub-entries	missed	سودا ئاتتاشى	سودا ئاتتاشې	manual_audit	no
+D_17763	382_col2.png	wrong_characters	Sub-entries	missed	سوزۇق تاۋۇشلارنىڭ ئاسسىمىل	سوزۇق تاۋۇشلارنىڭ ئاسسىمىلياتسىيەسى	manual_audit	no
+D_17763	382_col2.png	wrong_characters	Sub-entries	missed	سوزۇق تاۋۇشلارنىڭ ئاھاڭداش	سوزۇق تاۋۇشلارنىڭ ئاھاڭداشلىقى	manual_audit	no
+D_17763	382_col2.png	split_parenthetical	Sub-entries	missed	لىقى		manual_audit	no
+D_17763	382_col2.png	split_parenthetical	Sub-entries	missed	ياتسىيەسى		manual_audit	no
+D_17779	382_col3.png	wrong_characters	Headword	missed	سوغدىچە	سوغدچە	crosscheck	no
+D_17801	383_col2.png	wrong_characters	Sub-entries	missed	سوقا نەشپۇت	سوقا نەشپۈت	manual_audit	no
+D_17857	384_col2.png	wrong_characters	Headword	missed	سوگداش _	سوڭداش _	manual_audit	no
+D_17895	385_col1.png	wrong_characters	Sub-entries	missed	سولتىشىش	سولىتىشىش	manual_audit	no
+D_17896	385_col2.png	wrong_characters	Headword	missed	سولىتى _	سولىتىل _	manual_audit	no
+D_17948	386_col1.png	wrong_characters	Sub-entries	missed	سۇ مۇنارىسى	سۇ ئېنېرگىيەسى	manual_audit	no
+D_17948	386_col1.png	wrong_characters	Sub-entries	missed	سۇ مېڭىپەرقى	سۇ ياڭىقى	manual_audit	no
+D_17948	386_col1.png	wrong_characters	Sub-entries	missed	سۇ يارغونچىقى	سۇ يارغۇنچىقى	manual_audit	no
+D_17948	386_col1.png	wrong_characters	Sub-entries	missed	سۇ ياقىقى	سۇ مىڭياپرىقى	crosscheck	no
+D_17948	386_col1.png	wrong_characters	Sub-entries	missed	سۇ چىغىرىقى	سۇ چىغرىقى	manual_audit	no
+D_17948	386_col1.png	wrong_characters	Sub-entries	missed	سۇغا چىلاشاق	سۇغا چىلاشماق	manual_audit	no
+D_17948	386_col1.png	wrong_characters	Sub-entries	missed	سۇنى لېيىتىپ يېلىق تۇتماق	سۇنى لېيىتىپ بېلىق تۇتماق	manual_audit	no
+D_17953	387_col2.png	wrong_characters	Headword	missed	سۇبلىماتسىيەلە _	سۇبلىماتسىيەلەن _	manual_audit	no
+D_17967	387_col3.png	wrong_characters	Headword	missed	سۈپىتە	سۇپىتە	manual_audit	no
+D_17983	387_col3.png	wrong_characters	Headword	missed	سۇرڭى	سۇرقى	manual_audit	no
+D_18006	388_col2.png	wrong_characters	Headword	missed	سۇسرا _	سۇسىرا _	manual_audit	no
+D_18006	388_col2.png	wrong_characters	Sub-entries	missed	سۇسراش	سۇسىراش	manual_audit	no
+D_18007	388_col2.png	wrong_characters	Headword	missed	سۇسرات _	سۇسىرات _	crosscheck	no
+D_18008	388_col2.png	wrong_characters	Headword	missed	سۇسراش _	سۇسىراش _	crosscheck	no
+D_18008	388_col2.png	wrong_characters	Sub-entries	missed	سۇسراشماق	سۇسىراشماق	manual_audit	no
+D_18008	388_col2.png	wrong_characters	Sub-entries	missed	سۇسرىشىش	سۇسىرىشىش	manual_audit	no
+D_18101	390_col2.png	wrong_characters	Sub-entries	missed	سۇنايلىنىشۇش	سۇنايلىنىشىش	crosscheck	no
+D_18198	392_col2.png	wrong_characters	Sub-entries	missed	سۆز ئويناتماق = گەپ يورغى -	سۆز ئويناتماق = گەپ يورغىلاتماق	manual_audit	no
+D_18198	392_col2.png	wrong_characters	Sub-entries	missed	سۆزنى يىرماق = گەپنى يىرما	سۆزنى يىرماق = گەپنى يىرماق	crosscheck	no
+D_18198	392_col2.png	wrong_characters	Sub-entries	missed	سۆزگە ئارىلاشماق = گەپكە	سۆزگە ئارىلاشماق = گەپكە ئارىلاشماق	manual_audit	no
+D_18198	392_col2.png	wrong_characters	Sub-entries	missed	سۆزگە كىرمەك = گەپكە كىرمە	سۆزگە كىرمەك = گەپكە كىرمەك	crosscheck	no
+D_18203	392_col3.png	wrong_characters	Sub-entries	missed	سۆزلەمەك	سۆزلىمەك	crosscheck	no
+D_18221	393_col1.png	wrong_characters	Sub-entries	missed	سۆسۈن يېسىۋىلەك	سۆسۈن يېسسىۋېلەك	crosscheck	no
+D_18284	394_col2.png	wrong_characters	Headword	missed	سۆيۈنچۈلۈك	سۆيۈنچلۈك	crosscheck	no
+D_18325	395_col2.png	wrong_characters	Headword	missed	سۈتگەرمەڭ	سۈتگەرمەك	crosscheck	no
+D_18326	395_col2.png	wrong_characters	Sub-entries	missed	سۈتلەمەك	سۈتلىمەك	crosscheck	no
+D_18328	395_col2.png	wrong_characters	Sub-entries	missed	سۈتلەنىش	سۈتلىنىش	crosscheck	no
+D_18329	395_col2.png	wrong_characters	Sub-entries	missed	سۈتلۈك ئۇماغ	سۈتلۈك ئۇماچ	crosscheck	no
+D_18365	396_col2.png	wrong_characters	Sub-entries	missed	سۈركەمەك	سۈركىمەك	crosscheck	no
+D_18378	396_col3.png	wrong_characters	Sub-entries	missed	سۈرلەمەك	سۈرلىمەك	crosscheck	no
+D_18415	397_col2.png	wrong_characters	Sub-entries	missed	سۈزۈك كاۋچۈك	سۈزۈك كاۋچۇك	crosscheck	no
+D_18416	397_col3.png	wrong_characters	Sub-entries	missed	سۈزۈكلەشمىش	سۈزۈكلىشىش	manual_audit	no
+D_18423	397_col3.png	wrong_characters	Headword	missed	سۈگەن	سۈكەن	crosscheck	no
+D_18440	398_col1.png	wrong_characters	Headword	missed	سۈڭۈلەمەك _	سۈڭۈلەمەك	crosscheck	no
+D_18452	398_col1.png	wrong_characters	Sub-entries	missed	سۈلھىلىشىش	سۈلھىلەشمەك	manual_audit	no
+D_18469	398_col2.png	wrong_characters	Headword	missed	سۈننى	سۈننىي	manual_audit	no
+D_18525	400_col1.png	wrong_characters	Sub-entries	missed	سېرىق تۆش كاككۈك	سېرىق تۆش كاككۇك	crosscheck	yes
+D_18525	400_col1.png	wrong_characters	Sub-entries	missed	سېرىق جۇخار	سېرىق جۈخار	manual_audit	yes
+D_18525	400_col1.png	wrong_characters	Sub-entries	missed	سېرىق كامچا	سېرىق كامپا	crosscheck	yes
+D_18525	400_col1.png	wrong_characters	Sub-entries	missed	سېرىق ناماكا	سېرىق تاماكا	manual_audit	yes
+D_18525	400_col1.png	wrong_characters	Sub-entries	missed	سېرىق پوكان پۆپۈكلۈك قىر - غاۋۇل	سېرىق پوكان پۆپۈكلۈك قىرغاۋۇل	manual_audit	yes
+D_18530	401_col1.png	wrong_characters	Sub-entries	missed	سېرىقتال ئاقتى	سېرىقتال ۋاقتى	crosscheck	no
+D_18546	401_col1.png	wrong_characters	Sub-entries	missed	سېزىشمىش	سېزىشىش	manual_audit	no
+D_18577	401_col3.png	wrong_characters	Sub-entries	missed	سېغىن ئىنىك	سېغىن ئىنەك	crosscheck	no
+D_18602	402_col2.png	wrong_characters	Headword	missed	سېگىرق	سېڭىرىق	crosscheck	no
+D_18608	402_col2.png	wrong_characters	Headword	missed	سېللىئۇلوزا	سېلليۇلوزا	crosscheck	no
+D_18611	402_col2.png	wrong_characters	Sub-entries	missed	سېلىشمىش	سېلىشىش	manual_audit	no
+D_18615	402_col2.png	wrong_characters	Sub-entries	missed	سېلىشتۇرما ئىستاتىستىكا	سېلىشتۇرما ئىستىلىستىكا	crosscheck	yes
+D_18615	402_col2.png	wrong_characters	Sub-entries	missed	سېلىشتۇرما سەنئەتتەشۇناسلىق	سېلىشتۇرما سەنئەتشۇناسلىق	crosscheck	yes
+D_18645	403_col2.png	wrong_characters	Headword	missed	سېنتىبىر	سېنتنېر	crosscheck	no
+D_18655	403_col3.png	wrong_characters	Sub-entries	missed	سېھىرلىتمەك	سېھىرلەتمەك	crosscheck	no
+D_18657	403_col3.png	wrong_characters	Sub-entries	missed	سېھىرلىنمەك	سېھىرلەنمەك	crosscheck	no
+D_18672	403_col3.png	wrong_characters	Headword	missed	سىبجە _	سىبجى _	crosscheck	no
+D_18675	404_col1.png	wrong_characters	Sub-entries	missed	سىبىرىيە ئاغىمچىنى	سىبىرىيە ئاغمىخىنى	crosscheck	no
+D_18675	404_col1.png	wrong_characters	Sub-entries	missed	سىبىرىيە چىنلى	سىبىرىيە چىلى	crosscheck	no
+D_18685	404_col1.png	wrong_characters	Sub-entries	missed	سىپايىلەشمىش	سىپايىلىشىش	manual_audit	no
+D_18693	404_col2.png	wrong_characters	Headword	missed	سىپەڭچى	سىپەنچى	crosscheck	no
+D_18712	404_col2.png	wrong_characters	Sub-entries	missed	سىر دەريخى	سىر دەرىخى	crosscheck	no
+D_18712	404_col2.png	wrong_characters	Sub-entries	missed	سىر سۇرۇغ	سىر سۇرۇخ	crosscheck	no
+D_18737	405_col2.png	wrong_characters	Headword	missed	سىرغە _	سىرغى _	crosscheck	no
+D_18785	406_col1.png	wrong_characters	Sub-entries	missed	سىزلەمەك	سىزلىمەك	crosscheck	no
+D_18792	406_col2.png	wrong_characters	Sub-entries	missed	سىزىشمىش	سىزىشىش	manual_audit	no
+D_18800	406_col2.png	wrong_characters	Sub-entries	missed	سىزىقلىق كۆچەيتكۈچ	سىزىقلىق كۈچەيتكۈچ	crosscheck	no
+D_18846	407_col2.png	wrong_characters	Headword	missed	سىقتۇرۇلا _	سىقتۇرۇل _	crosscheck	no
+D_18874	408_col1.png	wrong_characters	Headword	missed	سىڭارگۆز	سىڭاركۆز	crosscheck	no
+D_18906	408_col3.png	wrong_characters	Headword	missed	سىلتس	سىلتىس	crosscheck	no
+D_18907	408_col3.png	wrong_characters	Headword	missed	سىلجە _	سىلجى _	crosscheck	no
+D_18916	409_col1.png	wrong_characters	Headword	missed	سىلكە _	سىلكى _	crosscheck	no
+D_18937	409_col2.png	wrong_characters	Sub-entries	missed	سىلىق دۆپ	سىلىق دۇپ	crosscheck	no
+D_18979	410_col2.png	wrong_characters	Headword	missed	سىمۋۆللاش _	سىمۋوللاش _	manual_audit	no
+D_18980	410_col2.png	wrong_characters	Headword	missed	سىمۋۆللاشتۇر _	سىمۋوللاشتۇر _	manual_audit	no
+D_18980	410_col2.png	wrong_characters	Sub-entries	found_rejected_round1	سەمۋوللاشتۇرۇش	سىمۋوللاشتۇرۇش	manual_audit	yes
+D_18986	410_col3.png	wrong_characters	Sub-entries	missed	سىنتىش	سىنىتىش	manual_audit	no
+D_19002	411_col1.png	wrong_characters	Headword	missed	سىنتومېتىسىن	سىنتومېتسىن	crosscheck	no
+D_19003	411_col1.png	wrong_characters	Sub-entries	missed	سىنتېتىك ئاممياك	سىنتېتىك ئاممىياك	crosscheck	no
+D_19003	411_col1.png	wrong_characters	Sub-entries	missed	سىنتېتىك سەمۇلا	سىنتېتىك سىمولا	crosscheck	no
+D_19009	411_col2.png	wrong_characters	Sub-entries	missed	سىنتېزلىق گېئومېترىيە	سىنتېزلىق گېئومېتىرىيە	manual_audit	no
+D_19022	411_col2.png	wrong_characters	Sub-entries	missed	سىنك ئۈشپاتى	سىنك ئىشپاتى	crosscheck	no
+D_19024	411_col3.png	wrong_characters	Headword	missed	سىنكسىزلاز _	سىنكسىزلان _	manual_audit	no
+D_19026	411_col3.png	wrong_characters	Headword	missed	سىنكلاز _	سىنكلان _	manual_audit	no
+D_19044	412_col1.png	wrong_characters	Sub-entries	missed	سىيەمەك	سىيمەك	crosscheck	no
+D_19055	412_col2.png	wrong_characters	Sub-entries	missed	سىياسىي بيۇرو	سىياسىي بىيۇرو	manual_audit	no
+D_19055	412_col2.png	wrong_characters	Sub-entries	missed	سىياسىي جوغراپىيە	سىياسىي جۇغراپىيە	manual_audit	yes
+D_19055	412_col2.png	wrong_characters	Sub-entries	missed	سىياسىي كۆرەش	سىياسىي كۈرەش	crosscheck	yes
+D_19121	414_col3.png	wrong_characters	Headword	missed	سىير = ئىنەك	سىيىر = ئىنەك	crosscheck	no
+D_19121	414_col3.png	wrong_characters	Sub-entries	missed	سىير بۆلجۈرگەن	سىيىر بۆلجۈرگەن	crosscheck	no
+D_19121	414_col3.png	wrong_characters	Sub-entries	missed	سىير خوجىلىقى	سىيىر خوجىلىقى	crosscheck	no
+D_19122	414_col3.png	wrong_characters	Headword	missed	سىيرچىلىق	سىيىرچىلىق	crosscheck	no
+D_19144	415_col2.png	wrong_characters	Sub-entries	missed	شاپتۇل قېپى	شاپتۇل قېقى	crosscheck	no
+D_19144	415_col2.png	wrong_characters	Sub-entries	missed	شاپتۇل پېتى	شاپتۇل پىتى	crosscheck	no
+D_19209	417_col1.png	wrong_characters	Sub-entries	found_rejected_round1	شادلاندۇرۇلىماق	شادلاندۇرۇلماق	crosscheck	yes
+D_19314	418_col3.png	wrong_characters	Sub-entries	missed	شال پاخلى	شال پاخىلى	crosscheck	no
+D_19314	418_col3.png	wrong_characters	Sub-entries	missed	شال پېتى	شال پىتى	crosscheck	no
+D_19319	419_col1.png	wrong_characters	Headword	missed	شالا (شالايىم، شالايىق، شالاسى)	شالا (شالايىم، شالايىڭ، شالاسى)	crosscheck	no
+D_19377	420_col1.png	wrong_characters	Sub-entries	missed	شام چىپچىقى	شام چېچىكى	crosscheck	no
+D_19379	420_col2.png	wrong_characters	Sub-entries	missed	شامال ئېلېكتر ئىستانسىسى	شامال ئېلېكتىر ئىستانسىسى	crosscheck	yes
+D_19388	420_col3.png	wrong_characters	Sub-entries	missed	شاماللىق يەلباغ	شاماللىق بەلباغ	crosscheck	no
+D_19456	421_col3.png	wrong_characters	Headword	found_rejected_round1	شەبىنەمىلىك	شەبنەملىك	crosscheck	yes
+D_19461	422_col1.png	wrong_characters	Headword	missed	شەپەگۈل	شەپەقگۈل	crosscheck	no
+D_19551	424_col2.png	wrong_characters	Headword	missed	شەللەڭزە	شەللەك	manual_audit	yes
+D_19552	424_col2.png	wrong_characters	Headword	missed	شەللەگۈزە	شەللەڭزە	manual_audit	no
+D_19554	424_col2.png	wrong_characters	Sub-entries	missed	شەلۋەرەتمىش	شەلۋەرىتىش	manual_audit	no
+D_19589	425_col1.png	wrong_characters	Headword	missed	شەۋگىران	شەۋكىران	crosscheck	no
+D_19590	425_col1.png	wrong_characters	Sub-entries	missed	شەيتانلىق پەيلى	شەيتاننىڭ پەيلى	crosscheck	no
+D_19624	425_col3.png	wrong_characters	Sub-entries	missed	شور ئاپتى	شور ئاپىتى	crosscheck	no
+D_19624	425_col3.png	wrong_characters	Sub-entries	missed	شور ئورلىمەك	شور ئۆرلىمەك	manual_audit	no
+D_19633	426_col1.png	wrong_characters	Headword	missed	شورپىلا _	شورپىلان _	crosscheck	no
+D_19643	426_col2.png	wrong_characters	Headword	missed	شورگا	شوركا	crosscheck	no
+D_19723	428_col1.png	wrong_characters	Sub-entries	missed	شۇم خەۋەر	شۈم خەۋەر	crosscheck	no
+D_19732	428_col1.png	wrong_characters	Headword	missed	شۇمقوش	شۇمقۇش	crosscheck	no
+D_19785	429_col1.png	wrong_characters	Headword	missed	شۈگرانە	شۈكرانە	crosscheck	no
+D_19800	429_col1.png	wrong_characters	Headword	missed	شۈمشەيىت _	شۈمشەيت _	manual_audit	no
+D_19800	429_col1.png	wrong_characters	Sub-entries	missed	شۈمشىيىتمەك	شۈمشەيتمەك	manual_audit	no
+D_19800	429_col1.png	wrong_characters	Sub-entries	missed	شۈمشىيىتىش	شۈمشەيتىش	manual_audit	no
+D_19827	429_col3.png	wrong_characters	Sub-entries	missed	شېكەر پالىمىسى	شېكەر پالمىسى	crosscheck	no
+D_19848	430_col2.png	wrong_characters	Sub-entries	found_rejected_round1	شىپا تايماق	شىپا تاپماق	crosscheck	yes
+D_19866	430_col2.png	wrong_characters	Headword	missed	شىپشىز	شىپشىر	crosscheck	no
+D_19867	430_col2.png	wrong_characters	Sub-entries	missed	شىپىقش	شىپقىش	manual_audit	no
+D_19938	431_col3.png	wrong_characters	Headword	missed	شىرە _	شىرى _	crosscheck	no
+D_19944	432_col1.png	wrong_characters	Headword	missed	شىرىقشە _	شىرىقشى _	crosscheck	no
+D_19959	432_col2.png	wrong_characters	Headword	missed	شش¹	شىش¹	crosscheck	no
+D_19960	432_col2.png	wrong_characters	Headword	missed	شش²	شىش²	crosscheck	no
+D_19968	432_col2.png	wrong_characters	Headword	missed	شق¹	شىق¹	crosscheck	no
+D_19969	432_col2.png	wrong_characters	Headword	missed	شق²	شىق²	crosscheck	no
+D_19998	433_col1.png	wrong_characters	Sub-entries	missed	شىلتەش	شىلتىش	crosscheck	no
+D_19998	433_col1.png	wrong_characters	Sub-entries	missed	شىلتەماق	شىلتىماق	crosscheck	no
+D_20000	433_col1.png	wrong_characters	Headword	missed	شىلتەڭ	شىلتىڭ	crosscheck	no
+D_20000	433_col1.png	wrong_characters	Sub-entries	missed	شىلتەڭ ئاتماق	شىلتىڭ ئاتماق	crosscheck	no
+D_20091	435_col1.png	wrong_characters	Sub-entries	missed	غاجىلىنىش	غاجىلىش	manual_audit	no
+D_20162	436_col3.png	wrong_characters	Headword	missed	غازىيھەمەس	غازيېمەس	crosscheck	no
+D_20215	438_col1.png	wrong_characters	Headword	missed	غايىمۇق	غايمۇق	crosscheck	no
+D_20244	438_col3.png	wrong_characters	Headword	missed	غەزەپلە _	غەزەپلەن _	crosscheck	no
+D_20345	440_col3.png	wrong_characters	Headword	missed	غودۇڭشە _	غودۇڭشى _	crosscheck	no
+D_20377	441_col1.png	wrong_characters	Headword	missed	غوڭشە _	غوڭشى _	crosscheck	no
+D_20493	443_col3.png	wrong_characters	Headword	missed	غېجىرلىماق _	غېجىرلىماق	crosscheck	no
+D_20556	444_col3.png	wrong_characters	Headword	missed	غىرىت	غىرت	crosscheck	no
+D_20576	445_col2.png	wrong_characters	Headword	missed	غىرىڭ	غىرىڭ = غىدىڭ	manual_audit	no
+D_20577	445_col2.png	wrong_characters	Headword	missed	غىرىڭ - پىرىڭ	غىرىڭ - پىرىڭ = غىدىڭ - پىدىڭ	manual_audit	no
+D_20587	445_col2.png	wrong_characters	Sub-entries	missed	غىزالىنىش	غىزالىنىشىش	manual_audit	no
+D_20653	447_col2.png	wrong_characters	Headword	missed	فاسسيولا	فاسسىيولا	crosscheck	no
+D_20694	448_col1.png	wrong_characters	Headword	missed	فوتوئېلېكترون	فوتوئېلېكتىرون	crosscheck	no
+D_20797	450_col1.png	wrong_characters	Sub-entries	missed	فىتور شۆلتىسى	فىتور شۇلتىسى	crosscheck	no
+D_20866	451_col1.png	wrong_characters	Sub-entries	missed	قابىرىش	قاپىرىش	manual_audit	no
+D_20871	451_col2.png	wrong_characters	Headword	missed	قاپارتىلا _	قاپارتىل _	crosscheck	no
+D_20873	451_col2.png	wrong_characters	Sub-entries	missed	قاپاق مۇغ	قاپاق مۇخ	crosscheck	no
+D_20873	451_col2.png	wrong_characters	Sub-entries	missed	قاپاق گىلاش	قاپاق گىلاس	crosscheck	no
+D_20878	452_col1.png	wrong_characters	Headword	missed	قاپاڭئوت	قاپاقئوت	crosscheck	no
+D_20948	453_col2.png	wrong_characters	Headword	missed	قاتاڭشە _	قاتاڭشى _	crosscheck	no
+D_20951	453_col2.png	wrong_characters	Sub-entries	missed	قاتتىق بالا	قاتتىق تالا	crosscheck	no
+D_20951	453_col2.png	wrong_characters	Sub-entries	missed	قاتتىق جىنسىم	قاتتىق جىسىم	crosscheck	no
+D_20951	453_col2.png	wrong_characters	Sub-entries	missed	قاتتىق شانكەر	قاتتىق شانكىر	crosscheck	no
+D_20951	453_col2.png	wrong_characters	Sub-entries	missed	قاتتىق قورغاقچىلىق	قاتتىق قۇرغاقچىلىق	crosscheck	no
+D_20951	453_col2.png	wrong_characters	Sub-entries	missed	قاتتىق نەگمەك	قاتتىق تەگمەك	crosscheck	no
+D_21086	456_col3.png	wrong_characters	Sub-entries	missed	قار كۈمىلىچى	قار كۇمىلىچى	crosscheck	no
+D_21088	457_col1.png	wrong_characters	Sub-entries	missed	قارا ئېبىس	قارا ئىبىس	crosscheck	no
+D_21088	457_col1.png	wrong_characters	Sub-entries	missed	قارا تاجلىق تاغ قۇشچى	قارا تاجىلىق تاغ قۇشقىچى	crosscheck	yes
+D_21088	457_col1.png	wrong_characters	Sub-entries	missed	قارا چېكەنكە	قارا چېكەتكە	crosscheck	yes
+D_21088	457_col1.png	wrong_characters	Sub-entries	found_rejected_round1	قازا قار	قارا قار	crosscheck	yes
+D_21094	459_col1.png	wrong_characters	Sub-entries	missed	قارتىش	قارىتىش	manual_audit	no
+D_21162	460_col3.png	wrong_characters	Headword	missed	قارايتىلا _	قارايتىل _	crosscheck	no
+D_21177	460_col3.png	wrong_characters	Headword	missed	قارسىدە	قارسسىدە	crosscheck	no
+D_21315	463_col3.png	wrong_characters	Sub-entries	missed	قازان تېنى	قازان نېنى	crosscheck	no
+D_21389	465_col1.png	wrong_characters	Sub-entries	missed	قاش ياسماق	قاش ياسىماق	crosscheck	no
+D_21401	465_col2.png	wrong_characters	Sub-entries	missed	قاشالتىش	قاشالىتىش	manual_audit	no
+D_21415	465_col3.png	wrong_characters	Headword	missed	قاششاڭلىق	قاششاقلىق	crosscheck	no
+D_21439	466_col1.png	wrong_characters	Headword	missed	قاغا - قوزغۇن	قاغا - قۇزغۇن	crosscheck	no
+D_21459	466_col2.png	wrong_characters	Sub-entries	missed	قاغىسىمان كاككۈك	قاغىسىمان كاككۇك	crosscheck	no
+D_21499	467_col2.png	wrong_characters	Headword	missed	قاقشتىش _	قاقشىتىش _	manual_audit	no
+D_21543	468_col1.png	wrong_characters	Headword	missed	قاڭسە _	قاڭسى _	crosscheck	no
+D_21552	468_col2.png	wrong_characters	Sub-entries	missed	قاڭغىرتىش	قاڭغىرىتىش	manual_audit	no
+D_21599	469_col2.png	wrong_characters	Sub-entries	missed	قالدۇق ئېسىقلىق	قالدۇق ئىسسىقلىق	crosscheck	no
+D_21639	470_col1.png	wrong_characters	Headword	missed	قاماڭلىق	قاماقلىق	crosscheck	no
+D_21682	471_col1.png	wrong_characters	Sub-entries	missed	قان چۆكۇش	قان چۆكۈش	crosscheck	no
+D_21739	473_col1.png	wrong_characters	Headword	missed	قانسىرىتل _	قانسىرىتىل _	manual_audit	no
+D_21778	474_col1.png	wrong_characters	Sub-entries	missed	قاۋشىش	قاۋىشىش	manual_audit	no
+D_21878	476_col3.png	wrong_characters	Sub-entries	missed	قايناتسا شورپىسى قوشۇلما	قايناتسا شورپىسى قوشۇلماق	manual_audit	no
+D_21887	476_col3.png	wrong_characters	Sub-entries	missed	قاينىتىشمىش	قاينىتىشىش	manual_audit	no
+D_21899	477_col1.png	wrong_characters	Headword	missed	قەبىلەچىلىك	قەبىلىچىلىك	crosscheck	no
+D_21946	478_col1.png	wrong_characters	Sub-entries	missed	قەدىرلەمەك	قەدىرلىمەك	crosscheck	no
+D_22054	480_col2.png	wrong_characters	Sub-entries	missed	قەۋەتلەمەك	قەۋەتلىمەك	crosscheck	no
+D_22091	481_col2.png	wrong_characters	Sub-entries	missed	قوپۇرۇشۈش	قوپۇرۇشۇش	crosscheck	no
+D_22124	482_col1.png	wrong_characters	Headword	missed	قوداڭشە _	قوداڭشى _	crosscheck	no
+D_22162	482_col3.png	wrong_characters	Sub-entries	missed	قۇرساقتا گەپ ياتماسلىق	قورساقتا گەپ ياتماسلىق	manual_audit	no
+D_22204	484_col1.png	wrong_characters	Sub-entries	missed	قورۇقدىشىش	قورۇقدىتىش	manual_audit	no
+D_22250	485_col1.png	wrong_characters	Sub-entries	missed	قوش جىنىسلىق	قوش جىنسلىق	manual_audit	no
+D_22250	485_col1.png	wrong_characters	Sub-entries	missed	قوش قاباق	قوش قاپاق	manual_audit	no
+D_22347	488_col2.png	wrong_characters	Sub-entries	missed	قوقىقى قورۈماق	قوقىقى قورۇماق	crosscheck	no
+D_22370	489_col1.png	wrong_characters	Sub-entries	missed	قوڭۇر جوڭغۇر	قوڭۇر جۇغۇر	crosscheck	no
+D_22370	489_col1.png	wrong_characters	Sub-entries	missed	قوڭۇر كىرىسقال	قوڭۇر كىرىستال	crosscheck	no
+D_22370	489_col1.png	wrong_characters	Sub-entries	missed	قوڭۇر يىلىپىز	قوڭۇر يىلپىز	crosscheck	no
+D_22374	489_col2.png	wrong_characters	Sub-entries	missed	قولنىڭ ئەگرى	قولنىڭ كىرى	crosscheck	no
+D_22374	489_col2.png	wrong_characters	Sub-entries	missed	قولى بېرىكتىلىك	قولى بەرىكەتلىك	crosscheck	no
+D_22412	491_col2.png	wrong_characters	Sub-entries	missed	قوللاپ - قۇۋۋەتلەمەك	قوللاپ - قۇۋۋەتلىمەك	crosscheck	no
+D_22418	491_col2.png	wrong_characters	Headword	missed	قوللىن _	قوللىنىل _	manual_audit	no
+D_22618	496_col1.png	wrong_characters	Sub-entries	missed	قۇرۇلۇش	قۇرىلىش	manual_audit	no
+D_22749	499_col3.png	wrong_characters	Sub-entries	missed	قۇلاققا يەتتەك	قۇلاققا يەتمەك	crosscheck	no
+D_22749	499_col3.png	wrong_characters	Sub-entries	missed	قۇلاقنى پاڭ قىلۋەتمەك	قۇلاقنى پاڭ قىلىۋەتمەك	crosscheck	no
+D_22757	500_col2.png	wrong_characters	Headword	missed	قۇلاڭنەك	قۇلاقنەك	crosscheck	no
+D_22829	502_col1.png	wrong_characters	Headword	missed	قۇمۇلاقلا _	قۇمىلاقلا _	crosscheck	no
+D_22879	503_col1.png	wrong_characters	Sub-entries	missed	قۇيرۇقىنى قۇم باسباق	قۇيرۇقىنى قۇم باسماق	crosscheck	no
+D_22917	504_col1.png	wrong_characters	Sub-entries	missed	قېتىشتۇرغۇچى خورۇچ	قېتىشتۇرغۇچى خۇرۇچ	manual_audit	no
+D_22924	504_col2.png	wrong_characters	Headword	missed	قېتىلـ _	قېتىل _	manual_audit	no
+D_22961	505_col1.png	wrong_characters	Sub-entries	missed	قېرىنداش ئوچلىغۇچ	قېرىنداش ئۇچلىغۇچ	crosscheck	no
+D_22965	505_col1.png	wrong_characters	Headword	missed	قېرىنقولاق	قېرىنقۇلاق	crosscheck	no
+D_22968	505_col1.png	wrong_characters	Sub-entries	missed	قېزىش كۆپى	قېزىش كۇبى	crosscheck	no
+D_22970	505_col1.png	wrong_characters	Headword	missed	قېزىلا _	قېزىل _	crosscheck	no
+D_22973	505_col1.png	wrong_characters	Headword	missed	قېقىر - چوڭقۇر	قېقىر - چۇقۇر	crosscheck	no
+D_22977	505_col2.png	wrong_characters	Headword	missed	قېقىلا _	قېقىل _	crosscheck	no
+D_22988	505_col3.png	wrong_characters	Sub-entries	missed	قېلىپلاشتۇرۇش ئىقتىسادىشۇناسلىقى	قېلىپلاشتۇرۇش ئىقتىسادشۇناسلىقى	crosscheck	no
+D_23008	506_col1.png	wrong_characters	Headword	missed	قېم - قېم	قېھ - قېھ	crosscheck	no
+D_23015	506_col2.png	wrong_characters	Sub-entries	missed	قېيىق ئىشك	قېيىق ئىشىك	crosscheck	no
+D_23016	506_col2.png	wrong_characters	Sub-entries	missed	قېيىق پالقى	قېيىق پالىقى	crosscheck	no
+D_23027	506_col2.png	wrong_characters	Headword	missed	قېيىنئەگىچە	قېيىنئېگىچە	crosscheck	no
+D_23060	507_col1.png	wrong_characters	Headword	missed	قىتىڭشە _	قىتىڭشى _	crosscheck	no
+D_23067	507_col2.png	wrong_characters	Headword	missed	قىچقىرىلما _	قىچقىرىل _	manual_audit	no
+D_23112	508_col1.png	wrong_characters	Headword	missed	قىرچىلا _	قىرچىل _	crosscheck	no
+D_23120	508_col2.png	wrong_characters	Headword	missed	قىرسىدە	قىرسسىدە	crosscheck	no
+D_23151	508_col3.png	wrong_characters	Sub-entries	missed	قىرقىش	قىرقىشىش	manual_audit	no
+D_23165	509_col1.png	wrong_characters	Sub-entries	missed	قىرلىق پېيزەك	قىرلىق پىيىزەك	crosscheck	no
+D_23180	509_col3.png	wrong_characters	Sub-entries	missed	قىرىق چىپچى	قىرىق چېچى	crosscheck	no
+D_23190	509_col3.png	wrong_characters	Sub-entries	missed	قىز يۆتكەمەك	قىز يۆتكىمەك	crosscheck	no
+D_23193	510_col1.png	wrong_characters	Sub-entries	missed	قىزارىش	قىزىرىش	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل ئېبىس	قىزىل ئىبىس	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل ئېپىچتۇ	قىزىل ئېچىتقۇ	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل ئەتقا	قىزىل ئەنقا	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل ئەپىيۈنگۈل	قىزىل ئەپيۈنگۈل	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل تۆمۇر تاش	قىزىل تۆمۈر تاش	manual_audit	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل تۆمۇر رۇدىسى	قىزىل تۆمۈر رۇدىسى	manual_audit	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل شەنمشاد	قىزىل شەمشاد	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل قاشقا تۇرنا = قىزىل باش	قىزىل قاشقا تۇرنا = قىزىل باش تۇرنا	manual_audit	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل قورساق پۆپۈچەك	قىزىل قورساق پۆپۈچەك قىرغاۋۇل	manual_audit	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل پىچاڭگۈل	قىزىل پىچانگۈل	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل چېرىپباشكا	قىزىل چېرېپاشكا	crosscheck	no
+D_23247	511_col1.png	wrong_characters	Sub-entries	missed	قىزىل گۈل	قىزىل گىل	crosscheck	no
+D_23254	512_col3.png	wrong_characters	Headword	missed	قىزىلپىچە	قىزىلپېجە	crosscheck	no
+D_23257	512_col3.png	wrong_characters	Headword	missed	قىزىلجولا	قىزىلجۇلا	crosscheck	no
+D_23286	513_col1.png	wrong_characters	Headword	missed	قىستا - قىستاق	قىستا - قىستاڭ	crosscheck	no
+D_23304	513_col3.png	wrong_characters	Sub-entries	missed	قىسقارش	قىسقىرىش	manual_audit	no
+D_23328	514_col2.png	wrong_characters	Sub-entries	missed	قىسمەن يېتىلىشلىك	قىسمەن يېتىلمەسلىك	crosscheck	no
+D_23333	514_col2.png	wrong_characters	Sub-entries	missed	قىسىشتىش	قىسىشىش	manual_audit	no
+D_23349	514_col3.png	wrong_characters	Headword	missed	قىشچە	قىشىچە	crosscheck	no
+D_23427	516_col2.png	wrong_characters	Headword	missed	قىلىقلاز _	قىلىقلان _	manual_audit	no
+D_23446	516_col3.png	wrong_characters	Headword	missed	قىمشە _	قىمشى _	crosscheck	no
+D_23454	517_col1.png	wrong_characters	Headword	missed	قىممەتسىزلە _	قىممەتسىن _	crosscheck	no
+D_23454	517_col1.png	wrong_characters	Sub-entries	missed	قىممەتسىزلىنىش	قىممەتسىنىش	crosscheck	no
+D_23454	517_col1.png	wrong_characters	Sub-entries	missed	قىممەتسىزلەنمەك	قىممەتسىنمەك	crosscheck	no
+D_23490	518_col1.png	wrong_characters	Headword	missed	قىم	قىھ	crosscheck	no
+D_23505	518_col2.png	wrong_characters	Sub-entries	missed	قىيالىق تۈندىرا كەكلىكى	قىيالىق تۇندىرا كەكلىكى	crosscheck	no
+D_23548	519_col2.png	wrong_characters	Sub-entries	missed	قىيىق كېسەلمەك	قىيىق كېسىلمەك	crosscheck	no
+D_23590	520_col3.png	wrong_characters	Headword	missed	كاپشە _	كاپشى _	manual_audit	no
+D_23591	520_col3.png	wrong_characters	Headword	missed	كاپشتە _	كاپشىت _	crosscheck	no
+D_23591	520_col3.png	wrong_characters	Sub-entries	missed	كاپشتىش	كاپشىتىش	manual_audit	no
+D_23591	520_col3.png	wrong_characters	Sub-entries	missed	كاپشتىماق	كاپشىتماق	manual_audit	no
+D_23665	522_col1.png	wrong_characters	Sub-entries	missed	كاچاتلىنىش	كاچاتلىشىش	manual_audit	no
+D_23769	524_col1.png	wrong_characters	Headword	missed	كاژ - كۈژ	كاژ - كۇژ	crosscheck	no
+D_23800	524_col3.png	wrong_characters	Sub-entries	missed	كاسىلتىش	كاسىلىتىش	manual_audit	no
+D_23832	525_col2.png	wrong_characters	Headword	missed	كاككۇكئۇتى	كاككۇكئوتى	crosscheck	no
+D_23838	525_col2.png	wrong_characters	Headword	missed	كاكىنەچ = شوخلىك	كاكىنەچ = شوخلەك	crosscheck	no
+D_23842	525_col2.png	wrong_characters	Headword	missed	كاڭشە _	كاڭشى _	crosscheck	no
+D_23870	526_col1.png	wrong_characters	Sub-entries	missed	كالپۇكنى چىشلىمەك	كالپۇكىنى چىشلىمەك	crosscheck	no
+D_23877	526_col1.png	wrong_characters	Sub-entries	missed	كالتەكلەمەك	كالتەكلىمەك	crosscheck	no
+D_23884	526_col2.png	wrong_characters	Sub-entries	missed	كالتسىي گىلۈكونات	كالتسىي گىلۇكونات	crosscheck	no
+D_23987	528_col3.png	wrong_characters	Headword	missed	كانايگۈل = مەشقىپىچەك	كانايگۈل = ھەشقىپىچەك	crosscheck	no
+D_24003	529_col1.png	wrong_characters	Sub-entries	missed	كاندىدات باش مۇنژىنېر	كاندىدات باش ئىنژېنېر	crosscheck	no
+D_24043	529_col3.png	wrong_characters	Headword	missed	كايە _	كايى _	crosscheck	no
+D_24098	530_col3.png	wrong_characters	Sub-entries	missed	كەتكۈزۈلۇش	كەتكۈزۈلۈش	crosscheck	no
+D_24111	531_col1.png	wrong_characters	Sub-entries	missed	كەچىش	كېچىش	crosscheck	no
+D_24140	531_col3.png	wrong_characters	Sub-entries	found_rejected_round1	كەرتىمەك	كەرتمەك	manual_audit	yes
+D_24143	531_col3.png	wrong_characters	Sub-entries	missed	كارتىشىش	كەرتىشىش	manual_audit	no
+D_24149	531_col3.png	wrong_characters	Headword	missed	كەرژۇ	كەرژۈ	crosscheck	no
+D_24150	531_col3.png	wrong_characters	Headword	missed	كەركۇ	كەركۈ	crosscheck	no
+D_24171	532_col1.png	wrong_characters	Sub-entries	missed	كەزىش	كېزىش	crosscheck	no
+D_24179	532_col1.png	wrong_characters	Sub-entries	missed	كەسپىي كېسىلىك	كەسپىي كېسەللىك	crosscheck	yes
+D_24184	532_col2.png	wrong_characters	Headword	missed	كەس - كەسىلا	كەس - كەسلا	crosscheck	no
+D_24228	533_col2.png	wrong_characters	Sub-entries	missed	كەشتىلەشمىش	كەشتىلىشىش	manual_audit	no
+D_24240	533_col3.png	wrong_characters	Headword	missed	كەگرىلىك	كەكرىلىك	crosscheck	no
+D_24254	534_col1.png	wrong_characters	Headword	missed	كەڭرە _	كەڭرى _	manual_audit	no
+D_24255	534_col1.png	wrong_characters	Headword	missed	كەڭرەت _	كەڭرىت _	manual_audit	no
+D_24256	534_col1.png	wrong_characters	Headword	missed	كەڭرەتىش _	كەڭرىتىش _	manual_audit	no
+D_24257	534_col1.png	wrong_characters	Headword	missed	كەڭرەتىل _	كەڭرىتىل _	manual_audit	no
+D_24288	534_col3.png	wrong_characters	Sub-entries	missed	كەمبەغەللەشتۈرۈش	كەمبەغەللىشىش	manual_audit	no
+D_24344	536_col1.png	split_parenthetical	Sub-entries	missed	كەھرىۋاسى		manual_audit	no
+D_24344	536_col1.png	split_parenthetical	Sub-entries	missed	كەھرىۋايىم، كەھرىۋايىڭ،		manual_audit	no
+D_24381	536_col3.png	wrong_characters	Headword	missed	كوپراتسىيەلەش _	كوپىراتسىيەلەش _	manual_audit	no
+D_24382	536_col3.png	wrong_characters	Headword	missed	كوپراتسىيەلەشتۈر _	كوپىراتسىيەلەشتۈر _	manual_audit	no
+D_24383	536_col3.png	wrong_characters	Headword	missed	كوپراتسىيەلەشتۈرۈش _	كوپىراتسىيەلەشتۈرۈش _	manual_audit	no
+D_24384	536_col3.png	wrong_characters	Headword	missed	كوپراتسىيەلەشتۈرۈل _	كوپىراتسىيەلەشتۈرۈل _	manual_audit	no
+D_24434	538_col1.png	wrong_characters	Headword	missed	كورنېروپىن	كورنېرۇپىن	crosscheck	no
+D_24470	538_col2.png	wrong_characters	Sub-entries	missed	كوكۇس كەمپۇت	كوكۇس كەمپۈت	crosscheck	no
+D_24483	538_col3.png	split_parenthetical	Sub-entries	missed	كولباساسى		manual_audit	no
+D_24483	538_col3.png	split_parenthetical	Sub-entries	missed	كولباسايىم، كولباسايىڭ،		manual_audit	no
+D_24496	539_col1.png	wrong_characters	Sub-entries	missed	كولدۇرلىتىلمەك	كولدۇرلىتىلماق	crosscheck	no
+D_24533	539_col3.png	wrong_characters	Sub-entries	missed	كومپلېكس سۈندۈرۈشچانلىق	كومپلېكس سۇندۇرۇشچانلىق	crosscheck	no
+D_24570	540_col3.png	wrong_characters	Headword	missed	كونسپېك	كونسپىك	crosscheck	no
+D_24579	540_col3.png	wrong_characters	Headword	found_rejected_round1	كونسېرۋاتىپلىق = مۇتەئەسسىپ	كونسېرۋاتىپلىق = مۇتەئەسسىپلىك	crosscheck	yes
+D_24586	541_col1.png	wrong_characters	Headword	missed	كونكرېتلاشتۇرۇلا _	كونكرېتلاشتۇرۇل _	crosscheck	no
+D_24600	541_col1.png	wrong_characters	Headword	missed	كونىرىتىلا _	كونىرىتىل _	crosscheck	no
+D_24612	541_col2.png	wrong_characters	Headword	found_rejected_round1	كوپلا	كويلا	crosscheck	yes
+D_24643	542_col1.png	wrong_characters	Headword	missed	كۇرسە _	كۇرسى _	crosscheck	no
+D_24645	542_col1.png	wrong_characters	Headword	missed	كۈركىرا _	كۇركىرا _	crosscheck	no
+D_24645	542_col1.png	wrong_characters	Sub-entries	missed	كۈركىراش	كۇركىراش	manual_audit	no
+D_24645	542_col1.png	wrong_characters	Sub-entries	missed	كۈركىرىماق	كۇركىرىماق	manual_audit	no
+D_24646	542_col1.png	wrong_characters	Headword	missed	كۈركىراش _	كۇركىراش _	crosscheck	no
+D_24646	542_col1.png	wrong_characters	Sub-entries	missed	كۈركىراشماق	كۇركىراشماق	manual_audit	yes
+D_24646	542_col1.png	wrong_characters	Sub-entries	missed	كۈركىرىشىش	كۇركىرىشىش	manual_audit	no
+D_24679	542_col3.png	wrong_characters	Headword	missed	كۇلتىپېر	كۇلتېر	crosscheck	no
+D_24706	543_col1.png	wrong_characters	Sub-entries	missed	كۆپ خانلىق سان	كۆپ خانىلىق سان	crosscheck	yes
+D_24732	544_col1.png	wrong_characters	Headword	missed	كۆپگەك	كۆپكەك	crosscheck	no
+D_24746	544_col2.png	wrong_characters	Headword	found_rejected_round1	كۆپىكىدەرپا	كۆپىكىدەريا	crosscheck	yes
+D_24774	545_col1.png	wrong_characters	Sub-entries	missed	كۆتۈرنىش	كۆتۈرتىش	manual_audit	no
+D_24791	545_col3.png	wrong_characters	Headword	missed	كۆتۈۋەللىك	كۆتۋەللىك	crosscheck	no
+D_24854	547_col1.png	wrong_characters	Sub-entries	missed	كۆرسىتىنشىش	كۆرسىتىشىش	manual_audit	no
+D_24902	548_col1.png	wrong_characters	Sub-entries	missed	كۆز يەتكۈزسىز	كۆز يەتكۈسىز	crosscheck	no
+D_24941	550_col1.png	wrong_characters	Sub-entries	missed	كۆزلەمەك	كۆزلىمەك	crosscheck	no
+D_24945	550_col1.png	wrong_characters	Headword	missed	كۆزلەمە	كۆزلىمە	crosscheck	no
+D_24945	550_col1.png	wrong_characters	Sub-entries	missed	كۆزلەمە قىممەت	كۆزلىمە قىممەت	crosscheck	no
+D_24947	550_col1.png	wrong_characters	Sub-entries	missed	كۆزنەك كەپىنەك	كۆزنەك كېپىنەك	manual_audit	no
+D_24949	550_col1.png	wrong_characters	Headword	missed	كۆزنىچەك	كۆزنىچىك	crosscheck	no
+D_24968	550_col2.png	wrong_characters	Sub-entries	missed	كۆشۈك ھازۋا	كۆشۈك ھارۋا	manual_audit	no
+D_24974	550_col3.png	wrong_characters	Sub-entries	missed	كۆك ئېنھېرگىيە	كۆك ئېنېرگىيە	manual_audit	yes
+D_24974	550_col3.png	wrong_characters	Sub-entries	missed	كۆك كىست	كۆك كىت	manual_audit	yes
+D_24974	550_col3.png	wrong_characters	Sub-entries	missed	كۆك يېسىسىۋىلەك	كۆك يېسسىۋېلەك	manual_audit	yes
+D_24974	550_col3.png	wrong_characters	Sub-entries	missed	كۆك چىمپار بېلىق	كۆك چىپار بېلىق	manual_audit	yes
+D_24975	551_col1.png	wrong_characters	Sub-entries	missed	كۆككە كۆتۈرەك	كۆككە كۆتۈرمەك	crosscheck	yes
+D_24992	551_col3.png	wrong_characters	Headword	missed	كۆكپەت	كۆكپىت	crosscheck	no
+D_24992	551_col3.png	wrong_characters	Sub-entries	missed	كۆكپەت باسماق	كۆكپىت باسماق	manual_audit	no
+D_25019	552_col1.png	wrong_characters	Headword	missed	كۆكسراپ	كۆكسىراپ	crosscheck	no
+D_25058	552_col3.png	wrong_characters	Sub-entries	missed	كۆڭلى چېكىچ	كۆڭلى چىگىچ	crosscheck	no
+D_25058	552_col3.png	wrong_characters	Sub-entries	missed	كۆڭۈل خىر	كۆڭۈل خىرە	crosscheck	no
+D_25058	552_col3.png	wrong_characters	Sub-entries	missed	كۆڭۈل سۈ ئىچمەك	كۆڭۈل سۇ ئىچمەك	crosscheck	no
+D_25058	552_col3.png	wrong_characters	Sub-entries	missed	كۆڭۈل كەنىىك	كۆڭۈل كەتمەك	crosscheck	no
+D_25058	552_col3.png	wrong_characters	Sub-entries	missed	كۆڭۈلگە يارشا	كۆڭۈلگە يارىشا	crosscheck	no
+D_25067	554_col2.png	wrong_characters	Headword	missed	كۆڭۈلش _	كۆڭۈلشى _	crosscheck	no
+D_25067	554_col2.png	wrong_characters	Sub-entries	missed	كۆڭۈلشمەك	كۆڭۈلشىمەك	crosscheck	no
+D_25067	554_col2.png	wrong_characters	Sub-entries	missed	كۆڭۈلشۈش	كۆڭۈلشىش	crosscheck	no
+D_25068	554_col2.png	wrong_characters	Sub-entries	missed	كۆڭلى - كۆكسى كەڭ	كۆڭۈل - كۆكسى كەڭ	crosscheck	no
+D_25081	554_col3.png	wrong_characters	Headword	missed	كۆلۆگەچ	كۆلۈگەچ	crosscheck	no
+D_25105	555_col1.png	wrong_characters	Sub-entries	missed	كۆمۈر قاشتىشى	كۆمۈر قاشتېشى	crosscheck	no
+D_25115	555_col2.png	wrong_characters	Sub-entries	missed	كۆمۈرلۈشۈش	كۆمۈرلىشىش	manual_audit	no
+D_25159	556_col3.png	wrong_characters	Headword	missed	كۆپدۈرگە	كۆيدۈرگە	manual_audit	no
+D_25207	557_col3.png	wrong_characters	Sub-entries	found_rejected_round1	كۈچەيتىمەك	كۈچەيتمەك	manual_audit	yes
+D_25247	558_col2.png	wrong_characters	Sub-entries	missed	كۈرەمەك	كۈرىمەك	crosscheck	no
+D_25260	558_col3.png	wrong_characters	Headword	missed	كۈرە _	كۈرەل _	crosscheck	no
+D_25302	559_col2.png	wrong_characters	Sub-entries	missed	كۈشكۈرتۇشۇش	كۈشكۈرتۈشۈش	manual_audit	no
+D_25318	559_col3.png	wrong_characters	Sub-entries	missed	كۈل خەش	كۈل خىش	crosscheck	no
+D_25352	560_col2.png	wrong_characters	Sub-entries	missed	كۈلۈمسىرەمەك	كۈلۈمسىرىمەك	crosscheck	no
+D_25362	560_col3.png	wrong_characters	Headword	missed	كۈمۈشۆرۈك	كۈمۈشئۆرۈك	crosscheck	no
+D_25363	560_col3.png	wrong_characters	Sub-entries	missed	كۈن نۇرى ئۆلچەگۈچ	كۈن نۇرى ئۆلچىگۈچ	manual_audit	no
+D_25413	561_col3.png	wrong_characters	Headword	missed	كۈنگە	كۈنىگە	crosscheck	no
+D_25485	563_col2.png	wrong_characters	Sub-entries	missed	كېچىكىشۈش	كېچىكىشىش	crosscheck	no
+D_25488	563_col2.png	wrong_characters	Sub-entries	missed	كېچىلەمەك	كېچىلىمەك	crosscheck	no
+D_25498	563_col3.png	wrong_characters	Sub-entries	missed	كېرەلەمەك	كېرەلىمەك	crosscheck	no
+D_25499	563_col3.png	wrong_characters	Sub-entries	missed	كېرەلەشمىش	كېرەلىشىش	manual_audit	no
+D_25517	564_col1.png	wrong_characters	Headword	missed	كېزىگمەك	كېزىكمەك	crosscheck	no
+D_25533	564_col2.png	wrong_characters	Sub-entries	missed	كېسىشمە ئورسېيەت	كېسىشمە ئىرسىيەت	crosscheck	no
+D_25560	565_col1.png	wrong_characters	Sub-entries	missed	كېڭىشىش پرىنسىپى	كېڭىشىش پىرىنسىپى	manual_audit	no
+D_25574	565_col3.png	wrong_characters	Headword	missed	كېڭرۈنمەڭ	كېڭرۈنمەك	crosscheck	yes
+D_25597	566_col1.png	wrong_characters	Headword	missed	كېلىشەلمەگۈ	كېلىشەڭگۈ	crosscheck	no
+D_25619	566_col2.png	wrong_characters	Sub-entries	missed	كېمەيىش	كېمىيىش	crosscheck	no
+D_25639	566_col3.png	wrong_characters	Sub-entries	missed	كېۋەز پەتى	كېۋەز پىتى	crosscheck	yes
+D_25657	567_col1.png	wrong_characters	Sub-entries	missed	كىتاب جاۋۇنى	كىتاب جاۋىنى	crosscheck	no
+D_25709	568_col3.png	wrong_characters	Sub-entries	missed	كىرتىنىش	كىرتىيىش	manual_audit	no
+D_25727	569_col1.png	wrong_characters	Headword	missed	كىرگىن	كىركىن	crosscheck	no
+D_25736	569_col2.png	wrong_characters	Headword	missed	كىرلەشكۈ	كىرلىشەڭگۈ	manual_audit	no
+D_25760	569_col3.png	wrong_characters	Sub-entries	missed	كىرىستال پلاستانكا	كىرىستال پىلاستىنكا	manual_audit	no
+D_25760	569_col3.png	wrong_characters	Sub-entries	missed	كىرىستال گۈرۈپپىسى	كىرىستال گۇرۇپپىسى	manual_audit	no
+D_25760	569_col3.png	wrong_characters	Sub-entries	missed	كىرىستال ھۇجەيرىسى	كىرىستال ھۈجەيرىسى	manual_audit	no
+D_25769	570_col1.png	wrong_characters	Sub-entries	missed	كىرىشمىش	كىرىشىش	manual_audit	no
+D_25776	570_col2.png	wrong_characters	Sub-entries	missed	كىرىشمە ئېرسىيەت	كىرىشمە ئىرسىيەت	crosscheck	no
+D_25798	570_col3.png	wrong_characters	Sub-entries	missed	كىسلاتا ئېھتىياجى	كىسلاتا ئېستېرى	manual_audit	no
+D_25801	571_col1.png	wrong_characters	Headword	missed	كىسلاتاسىزلاندۇرۇلا _	كىسلاتاسىزلاندۇرۇل _	crosscheck	no
+D_25804	571_col1.png	wrong_characters	Headword	missed	كىسلاتالاشتۇرۇلا _	كىسلاتالاشتۇرۇل _	crosscheck	no
+D_25841	571_col3.png	wrong_characters	Sub-entries	missed	كىلاسسىفىكاتسىيەلەمەك	كىلاسسىفىكاتسىيەلىمەك	crosscheck	no
+D_25854	572_col1.png	wrong_characters	Headword	missed	كىلوگېرتس	كىلوگېرتىس	crosscheck	no
+D_25860	572_col1.png	wrong_characters	Headword	missed	كىلولىتر	كىلولىتىر	crosscheck	no
+D_25882	572_col2.png	wrong_characters	Sub-entries	missed	كىلىنىك ئاپادە	كىلىنىك ئىپادە	crosscheck	no
+D_25884	572_col3.png	wrong_characters	Sub-entries	missed	كىلىنىكىلىق ئىرسىيەتشۇناس	كىلىنىكىلىق ئىرسىيەتشۇناسلىق	crosscheck	no
+D_25886	572_col3.png	wrong_characters	Sub-entries	missed	كىم بىلىسۇن	كىم بىلسۇن	crosscheck	no
+D_25933	573_col2.png	wrong_characters	Sub-entries	missed	كىۋارتىسلىق جىنىس	كىۋارتىسلىق جىنس	crosscheck	no
+D_25936	573_col3.png	wrong_characters	Headword	missed	كىۋي	كىۋى	crosscheck	no
+D_26009	576_col1.png	wrong_characters	Sub-entries	missed	گاز يېپىقلىغۇ	گاز يېقىلغۇ	crosscheck	no
+D_26045	577_col1.png	wrong_characters	Headword	missed	گاڭپى (گاڭپىسىم، گاڭپىسىڭ، گاڭپىسى)	گاڭبى (گاڭبىسىم، گاڭبىسىڭ، گاڭبىسى)	manual_audit	no
+D_26055	577_col1.png	wrong_characters	Headword	missed	گاڭلىڭئوت = قورچاققول	گاڭلىقئوت = قورچاققول	crosscheck	no
+D_26056	577_col1.png	wrong_characters	Sub-entries	missed	گال ئاۋازىسى	گال ئاۋارىسى	crosscheck	yes
+D_26061	577_col2.png	wrong_characters	Headword	missed	گالاچ - گۈلۈچ	گالاچ - گۇلۇچ	crosscheck	no
+D_26101	578_col1.png	wrong_characters	Sub-entries	missed	گېپىنىڭ تېگى بار	گېپىنىڭ تىكىنى بار	manual_audit	no
+D_26101	578_col1.png	wrong_characters	Sub-entries	missed	گەپ يىمەك	گەپ يېمەك	manual_audit	no
+D_26102	579_col1.png	wrong_characters	Sub-entries	missed	گەپ - ئاغىزى جايىدا	گەپ - ئاغزى جايىدا	manual_audit	no
+D_26140	580_col1.png	wrong_characters	Sub-entries	missed	گەزلەشمىش	گەزلىشىش	manual_audit	no
+D_26142	580_col1.png	wrong_characters	Sub-entries	missed	گەزلەنىش	گەزلىنىش	crosscheck	no
+D_26218	581_col2.png	wrong_characters	Headword	missed	گۈچۈلدا _	گۇچۇلدا _	crosscheck	no
+D_26218	581_col2.png	wrong_characters	Sub-entries	missed	گۈچۈلداش	گۇچۇلداش	manual_audit	no
+D_26218	581_col2.png	wrong_characters	Sub-entries	missed	گۈچۈلدىماق	گۇچۇلدىماق	manual_audit	no
+D_26219	581_col2.png	wrong_characters	Headword	missed	گۈچۈلدات _	گۇچۇلدات _	crosscheck	no
+D_26219	581_col2.png	wrong_characters	Sub-entries	missed	گۈچۈلداتماق	گۇچۇلداتماق	manual_audit	no
+D_26219	581_col2.png	wrong_characters	Sub-entries	missed	گۈچۈلدىتىش	گۇچۇلدىتىش	manual_audit	no
+D_26220	581_col2.png	wrong_characters	Headword	missed	گۈچۈلدىتىش _	گۇچۇلدىتىش _	crosscheck	no
+D_26220	581_col2.png	wrong_characters	Sub-entries	missed	گۈچۈلدىتىشماق	گۇچۇلدىتىشماق	manual_audit	no
+D_26220	581_col2.png	wrong_characters	Sub-entries	missed	گۈچۈلدىتىشىش	گۇچۇلدىتىشىش	manual_audit	no
+D_26253	582_col1.png	wrong_characters	Headword	missed	گۇڭشى	گۇڭشې	crosscheck	no
+D_26263	582_col1.png	wrong_characters	Sub-entries	missed	گۈڭۈرلاشماق	گۇڭۇرلاشماق	manual_audit	no
+D_26263	582_col1.png	wrong_characters	Sub-entries	missed	گۈڭۈرلىشىش	گۇڭۇرلىشىش	manual_audit	no
+D_26264	582_col2.png	wrong_characters	Headword	missed	گۈڭۈر - مۇڭۇر	گۇڭۇر - مۇڭۇر	manual_audit	no
+D_26265	582_col2.png	wrong_characters	Headword	missed	گۈڭۈلدا _	گۇڭۇلدا _	manual_audit	no
+D_26265	582_col2.png	wrong_characters	Sub-entries	missed	گۈڭۈلداش	گۇڭۇلداش	manual_audit	no
+D_26265	582_col2.png	wrong_characters	Sub-entries	missed	گۈڭۈلدىماق	گۇڭۇلدىماق	manual_audit	no
+D_26266	582_col2.png	wrong_characters	Headword	missed	گۈڭۈلداش _	گۇڭۇلداش _	manual_audit	no
+D_26266	582_col2.png	wrong_characters	Sub-entries	missed	گۈڭۈلداشماق	گۇڭۇلداشماق	manual_audit	no
+D_26266	582_col2.png	wrong_characters	Sub-entries	missed	گۈڭۈلدىشىش	گۇڭۇلدىشىش	manual_audit	no
+D_26291	582_col3.png	wrong_characters	Headword	missed	گۇمبا - گۇمباڭ = گۇمباڭ گۇمباڭ	گۇمبا - گۇمباڭ = گۇمباڭ - گۇمباڭ	crosscheck	no
+D_26320	583_col2.png	wrong_characters	Sub-entries	missed	گۆرىدىن توڭگۈز قوپقۇر	گۆرىدىن توڭگۇز قوپقۇر	crosscheck	no
+D_26336	583_col3.png	wrong_characters	Sub-entries	missed	گۆش كۆتكى	گۆش كۆتىكى	manual_audit	no
+D_26337	583_col3.png	wrong_characters	Sub-entries	missed	گۆشەيىش	گۆشىيىش	crosscheck	no
+D_26366	584_col1.png	wrong_characters	Headword	missed	گۈپۈرلى _	گۈپۈرلە _	manual_audit	no
+D_26367	584_col2.png	wrong_characters	Headword	missed	گۈپۈرلە _	گۈپۈرلەت _	crosscheck	no
+D_26401	585_col1.png	wrong_characters	Headword	missed	گۈڭگۈرتسىزلە _	گۈڭگۈرتسىزلەن _	crosscheck	no
+D_26401	585_col1.png	wrong_characters	Sub-entries	missed	گۈڭگۈرتسىزلەتمەك	گۈڭگۈرتسىزلەنمەك	manual_audit	no
+D_26401	585_col1.png	wrong_characters	Sub-entries	missed	گۈڭگۈرتسىزلەنىش	گۈڭگۈرتسىزلىنىش	manual_audit	no
+D_26415	585_col3.png	wrong_characters	Headword	missed	گۈلبوغۇن = بادەرەنجەبۇيا	گۈلبوغۇن = بادەرەنجىبۇيا	crosscheck	no
+D_26466	586_col2.png	wrong_characters	Sub-entries	missed	گۈللىش	گۈللەش	crosscheck	no
+D_26484	586_col3.png	wrong_characters	Sub-entries	missed	گۈمبۈرلەمەك	گۈمبۈرلىمەك	crosscheck	no
+D_26492	587_col1.png	wrong_characters	Headword	missed	گېتت	گېتىت	crosscheck	no
+D_26564	588_col1.png	wrong_characters	Sub-entries	missed	گېئومېتىرىيەلىك كرىستالوگرافىيە	گېئومېتىرىيەلىك كىرىستاللوگرافىيە	crosscheck	no
+D_26573	588_col2.png	wrong_characters	Headword	missed	گىپنوزلا _	گىپنوزلان _	crosscheck	no
+D_26581	588_col2.png	wrong_characters	Headword	missed	گىپسلا _	گىپىسلا _	manual_audit	no
+D_26581	588_col2.png	wrong_characters	Sub-entries	missed	گىپسلىماق	گىپىسلىماق	manual_audit	no
+D_26582	588_col2.png	wrong_characters	Headword	missed	گىپسلات _	گىپىسلات _	manual_audit	no
+D_26583	588_col2.png	wrong_characters	Headword	missed	گىپسلاش _	گىپىسلاش _	manual_audit	no
+D_26584	588_col2.png	wrong_characters	Headword	missed	گىپسلان _	گىپىسلان _	manual_audit	no
+D_26589	588_col3.png	wrong_characters	Sub-entries	missed	گىجەكلەشمىش	گىجەكلىشىش	manual_audit	no
+D_26614	589_col1.png	wrong_characters	Sub-entries	missed	گىر تېپىشى	گىر تېشى	crosscheck	no
+D_26642	589_col3.png	wrong_characters	Sub-entries	missed	گىرەلەمەك	گىرەلىمەك	crosscheck	no
+D_26657	590_col1.png	wrong_characters	Sub-entries	missed	گىرلەمەك	گىرلىمەك	crosscheck	no
+D_26659	590_col1.png	wrong_characters	Sub-entries	missed	گىرلەشمىش	گىرلىشىش	manual_audit	no
+D_26665	590_col1.png	wrong_characters	Sub-entries	missed	گىرۋەك ئېپىپىكت	گىرۋەك ئېففېكت	manual_audit	no
+D_26666	590_col2.png	wrong_characters	Sub-entries	missed	گىرۋەكلىك چىرباشكا	گىرۋەكلىك چېرېپاشكا	crosscheck	no
+D_26686	590_col2.png	wrong_characters	Sub-entries	missed	گىرىمسەنلىمىش	گىرىمسەنلىشىش	manual_audit	no
+D_26882	594_col3.png	wrong_characters	Headword	missed	لامپا	لامبا	crosscheck	no
+D_26915	595_col1.png	wrong_characters	Sub-entries	missed	لاي پىچەت	لاي پېچەت	crosscheck	no
+D_26965	596_col1.png	wrong_characters	Headword	missed	لەپەڭشە _	لەپەڭشى _	crosscheck	no
+D_27006	597_col1.png	wrong_characters	Headword	missed	لەززەتلىن _	لەززەتلىنىش _	manual_audit	no
+D_27018	597_col1.png	wrong_characters	Sub-entries	missed	لەقۋالاشتۈرۈشۇش	لەقۋالاشتۇرۇشۇش	manual_audit	no
+D_27034	597_col2.png	wrong_characters	Headword	missed	لەڭگىدە	لەڭڭىدە	crosscheck	no
+D_27041	597_col2.png	wrong_characters	Headword	missed	لەلەڭشە _	لەلەڭشى _	crosscheck	no
+D_27051	597_col3.png	wrong_characters	Headword	missed	لەنەتلە _	لەنەتلەن _	crosscheck	no
+D_27131	599_col2.png	wrong_characters	Sub-entries	missed	لوگىكىلىق دسكا	لوگىكىلىق دىسكا	manual_audit	no
+D_27131	599_col2.png	wrong_characters	Sub-entries	missed	لوگىكىلىق سۇبىيېكت	لوگىكىلىق سۇبيېكت	manual_audit	no
+D_27134	599_col2.png	wrong_characters	Headword	missed	لوڭگىدە	لوڭڭىدە	crosscheck	no
+D_27164	600_col1.png	wrong_characters	Headword	missed	لۆمشە _	لۆمشى _	crosscheck	no
+D_27187	600_col2.png	wrong_characters	Headword	missed	لېتۇ	لېتۈ	crosscheck	no
+D_27190	600_col2.png	wrong_characters	Sub-entries	missed	لېدىبور تەڭچىسى	لېدىبور تەنچىسى	crosscheck	no
+D_27205	600_col3.png	wrong_characters	Sub-entries	missed	لېنتىسىمان رېپىكا	لېنتىسىمان رېيكا	crosscheck	no
+D_27211	600_col3.png	wrong_characters	Headword	missed	لېيە _	لېيى _	manual_audit	no
+D_27212	600_col3.png	wrong_characters	Sub-entries	missed	لېيىتىنىش	لېيىتىش	manual_audit	no
+D_27242	601_col1.png	wrong_characters	Sub-entries	missed	لىرىك چەككىنىش	لىرىك چېكىنىش	crosscheck	no
+D_27265	601_col3.png	wrong_characters	Sub-entries	missed	لىغىلداماق	لىغىلدىماق	crosscheck	no
+D_27273	601_col3.png	wrong_characters	Headword	missed	لىقمولىق	لىقمۇلىق	crosscheck	no
+D_27280	602_col1.png	wrong_characters	Headword	missed	لىككەدە	لىككىدە	crosscheck	no
+D_27291	602_col1.png	wrong_characters	Headword	missed	لىڭشە _	لىڭشى _	manual_audit	no
+D_27299	602_col2.png	wrong_characters	Headword	missed	لىڭگىدە	لىڭڭىدە	crosscheck	no
+D_27360	604_col1.png	wrong_characters	Sub-entries	missed	ماتېرىيالىزملىق بىر مەنبە - چىلىك	ماتېرىيالىزملىق بىر مەنبەچىلىك	manual_audit	no
+D_27362	604_col2.png	wrong_characters	Sub-entries	missed	ماتېماتىكا پىسخولوگىيىسى	ماتېماتىكا پىسخولوگىيەسى	manual_audit	no
+D_27407	605_col2.png	wrong_characters	Headword	missed	ماخوۋىڭ	ماخوۋىك	crosscheck	no
+D_27423	605_col2.png	wrong_characters	Sub-entries	missed	ماددارلىنىش	مادارلىنىش	manual_audit	no
+D_27433	605_col3.png	wrong_characters	Sub-entries	missed	ماددىي نوقتا	ماددىي نۇقتا	crosscheck	no
+D_27488	607_col1.png	wrong_characters	Sub-entries	missed	ماز پايىنەك	ماز پاينەك	crosscheck	no
+D_27582	609_col3.png	wrong_characters	Sub-entries	missed	ماگما جىنسى	ماگما جىنس	crosscheck	no
+D_27588	609_col3.png	wrong_characters	Sub-entries	missed	ماگنىت كاندۇۋچىسى	ماگنىت كاندۇكچىسى	crosscheck	no
+D_27604	610_col3.png	wrong_characters	Sub-entries	missed	ماگنىيلىق پېروكسىد	ماگنىيلىق پىروكسېن	crosscheck	no
+D_27638	611_col1.png	wrong_characters	Sub-entries	missed	مال باقۇچى	مال باققۇچى	crosscheck	no
+D_27751	613_col2.png	wrong_characters	Headword	missed	مانىفېست = خىتاپنامە	مانېفىست = خىتاپنامە	crosscheck	no
+D_27804	614_col2.png	wrong_characters	Headword	found_rejected_round1	مايقۇرىت	مايقۇرت	crosscheck	yes
+D_27809	614_col2.png	wrong_characters	Sub-entries	missed	مايلاشىش	مايلىتىش	manual_audit	no
+D_27832	615_col1.png	wrong_characters	Sub-entries	missed	مەبلەغنىڭ ئىككى ياقلىم - لىقلىقى	مەبلەغنىڭ ئىككى ياقلىمىلىقلىقى	manual_audit	no
+D_27929	617_col2.png	wrong_characters	Sub-entries	missed	مەدھىيەلىشمەك	مەدھىيەلەشمەك	crosscheck	no
+D_27930	617_col2.png	wrong_characters	Sub-entries	missed	مەدھىيەلىنمەك	مەدھىيەلەنمەك	crosscheck	no
+D_27972	618_col2.png	wrong_characters	Sub-entries	missed	مەركىزىي جىسمى	مەركىزىي جىسىم	crosscheck	no
+D_27972	618_col2.png	wrong_characters	Sub-entries	missed	مەركىزىي ھۇجەيرە	مەركىزىي ھۈجەيرە	manual_audit	no
+D_27975	618_col2.png	wrong_characters	Sub-entries	missed	مەرگىمۇش زۇدىسى	مەرگىمۇش رۇدىسى	manual_audit	no
+D_28007	619_col1.png	wrong_characters	Headword	missed	مەزلۈمچە = ئايالچە	مەزلۇمچە = ئايالچە	crosscheck	no
+D_28026	619_col1.png	wrong_characters	Headword	missed	مەسە - گالاچ	مەسە - كالاچ	crosscheck	no
+D_28044	619_col3.png	wrong_characters	Headword	missed	مەسخىرىلە _	مەسخىرىلەن _	crosscheck	no
+D_28054	619_col3.png	wrong_characters	Sub-entries	missed	مەسلىھەت چىيى	مەسلىھەت چېيى	crosscheck	no
+D_28091	620_col2.png	wrong_characters	Headword	missed	مەشق (مەشقى)	مەشىق (مەشقى)	crosscheck	no
+D_28125	621_col1.png	wrong_characters	Headword	missed	مەڭدەد _	مەڭدەت _	manual_audit	no
+D_28126	621_col1.png	wrong_characters	Sub-entries	missed	مەڭدەمىش	مەڭدىشىش	manual_audit	no
+D_28133	621_col2.png	wrong_characters	Headword	missed	مەڭگۈ	مەڭكۈ	crosscheck	yes
+D_28148	621_col3.png	wrong_characters	Headword	missed	مەلغۈزە	مەلغۇزە	crosscheck	no
+D_28248	623_col3.png	wrong_characters	Sub-entries	missed	مەنىۋى تۈرمۇش	مەنىۋى تۇرمۇش	manual_audit	no
+D_28417	627_col2.png	wrong_characters	Sub-entries	missed	مولتىش	مولىتىش	manual_audit	no
+D_28436	627_col3.png	wrong_characters	Sub-entries	missed	مولېكۇلا ئىپېكتىرى	مولېكۇلا ئىسپېكتىرى	manual_audit	no
+D_28436	627_col3.png	wrong_characters	Sub-entries	missed	مولېكۇلا كونغورماتسىيەسى	مولېكۇلا كونفورماتسىيەسى	crosscheck	no
+D_28474	628_col3.png	wrong_characters	Headword	missed	موندىلاڭكۆك	موندىلاقكۆك	crosscheck	no
+D_28516	629_col3.png	wrong_characters	Sub-entries	missed	مۇبارەكلەمەك	مۇبارەكلىمەك	crosscheck	no
+D_28553	630_col3.png	wrong_characters	Sub-entries	missed	مۇجەسسەملىشمەك	مۇجەسسەملەشمەك	crosscheck	no
+D_28585	631_col2.png	split_parenthetical	Sub-entries	missed	(مۇددىئايىم، مۇددىئايىڭ، مۇددىئاسى) (تۇرغۇن)		manual_audit	no
+D_28610	632_col1.png	wrong_characters	Sub-entries	missed	مۈرەككەپلىشىش	مۇرەككەپلىشىش	manual_audit	no
+D_28629	632_col2.png	wrong_characters	Sub-entries	missed	مۇز دۇمبەل	مۇز دۈمبەل	crosscheck	no
+D_28651	633_col2.png	wrong_characters	Sub-entries	missed	مۇزىكىلىق دىكلاماتسىيە	مۇزىكىلىق دېكلاماتسىيە	crosscheck	no
+D_28689	634_col2.png	wrong_characters	Sub-entries	missed	مۇستەھكەملەنمەك	مۇستەھكەملىمەك	crosscheck	no
+D_28803	636_col3.png	wrong_characters	Headword	missed	مۇلغۇي = سىراچ	مۇلغۇي = سىراج	crosscheck	no
+D_28811	636_col3.png	wrong_characters	Headword	missed	مۇمىيا (مۇمىيايىم، مۇمىيايىڭ، مۇمىي...)	مۇمىيا (مۇمىيايىم، مۇمىيايىڭ، مۇمىياسى)	crosscheck	no
+D_28872	638_col1.png	wrong_characters	Sub-entries	missed	مۇھاپىزەت قېپى	مۇھاپىزەت قېشى	crosscheck	no
+D_28889	638_col2.png	wrong_characters	Sub-entries	missed	مۇھىت گېئولوگىيەسى	مۇھىت گېئوخىمىيەسى	crosscheck	no
+D_28924	639_col2.png	wrong_characters	Sub-entries	missed	مۆرەمەك	مۆرىمەك	crosscheck	no
+D_28966	640_col2.png	wrong_characters	Headword	missed	مۆنۈرمەك	مۆنۈرىمەك	crosscheck	no
+D_28974	640_col2.png	wrong_characters	Sub-entries	missed	مۆھۈرلەمەك	مۆھۈرلىمەك	crosscheck	no
+D_29029	641_col3.png	wrong_characters	Headword	missed	مۈلكى	مۈلكىي	crosscheck	no
+D_29029	641_col3.png	wrong_characters	Sub-entries	missed	مۈلكى ئەمەلدار	مۈلكىي ئەمەلدار	crosscheck	no
+D_29072	642_col2.png	wrong_characters	Headword	missed	مېخانىكشۇناس (مېخانىكشۇناسى)	مېخانىكىشۇناس (مېخانىكىشۇناسى)	crosscheck	no
+D_29073	642_col2.png	wrong_characters	Sub-entries	missed	مېخانىكىلىق سانغۇچ	مېخانىكىلىق سانىغۇچ	crosscheck	yes
+D_29083	642_col3.png	wrong_characters	Sub-entries	missed	مېرىدىيانلىق فرونت	مېرىدىيانلىق فىرونت	manual_audit	no
+D_29091	643_col1.png	wrong_characters	Sub-entries	missed	مېغىز چوچۇرىسى	مېغىز چۆچۈرىسى	crosscheck	no
+D_29107	643_col2.png	wrong_characters	Sub-entries	missed	مېڭە ئېلېكتر دولقۇنى	مېڭە ئېلېكتىر دولقۇنى	crosscheck	yes
+D_29107	643_col2.png	wrong_characters	Sub-entries	missed	مېڭە يىگىلەش	مېڭە يىگلەش	crosscheck	yes
+D_29112	643_col3.png	wrong_characters	Sub-entries	missed	مېلودىيە ئىلىمى	مېلودىيە ئىلمى	crosscheck	no
+D_29156	644_col2.png	wrong_characters	Sub-entries	missed	مېۋە ئوسسۇزلۇقى	مېۋە ئۇسسۇزلۇقى	crosscheck	yes
+D_29156	644_col2.png	wrong_characters	Sub-entries	missed	مېۋە شىرىنىسى	مېۋە شىرنىسى	crosscheck	yes
+D_29156	644_col2.png	wrong_characters	Sub-entries	missed	مېۋە قېپى	مېۋە قېقى	crosscheck	yes
+D_29156	644_col2.png	wrong_characters	Sub-entries	missed	مېۋە چۆنى	مېۋە چىۋىنى	crosscheck	yes
+D_29163	644_col3.png	wrong_characters	Sub-entries	missed	مېۋىلەنمەك	مېۋىلىمەك	crosscheck	no
+D_29173	644_col3.png	wrong_characters	Headword	missed	مىتەۋەشمەك	مىتەۋىلەشمەك	crosscheck	no
+D_29186	645_col1.png	wrong_characters	Sub-entries	missed	مىجەزى پېتەر	مىجەزى پېتىر	crosscheck	no
+D_29189	645_col1.png	wrong_characters	Headword	missed	مىجە _	مىجى _	manual_audit	no
+D_29189	645_col1.png	wrong_characters	Sub-entries	missed	مىجماق	مىجىماق	manual_audit	no
+D_29246	646_col2.png	wrong_characters	Headword	missed	مىزگۈل	مىزىگۈل	crosscheck	no
+D_29249	646_col2.png	wrong_characters	Sub-entries	missed	مىژىلداشماق	مىژىلدىماق	manual_audit	no
+D_29300	647_col2.png	wrong_characters	Sub-entries	missed	مىشقېرىشىش	مىشقىرىشىش	manual_audit	no
+D_29316	647_col3.png	wrong_characters	Sub-entries	missed	مىكرو كىبۇرى	مىكرو كىيۇرى	crosscheck	no
+D_29316	647_col3.png	wrong_characters	Sub-entries	missed	مىكزو دولقۇن	مىكرو دولقۇن	manual_audit	no
+D_29360	649_col1.png	wrong_characters	Sub-entries	missed	مىلەشتۇرۇش	مىلەشتۈرۈش	manual_audit	no
+D_29363	649_col2.png	wrong_characters	Sub-entries	missed	مىلەنىش	مىلىنىش	crosscheck	no
+D_29395	649_col3.png	wrong_characters	Sub-entries	missed	مىللىي ئۈسلۇب	مىللىي ئۇسلۇب	crosscheck	no
+D_29402	650_col3.png	wrong_characters	Headword	found_rejected_round1	مىللىيلىق	مىلونىتلىق	crosscheck	yes
+D_29508	653_col1.png	wrong_characters	Sub-entries	missed	ناترىي سۇلغات	ناترىي سۇلفات	crosscheck	no
+D_29563	654_col3.png	wrong_characters	Sub-entries	missed	نازلنىش	نازلىنىش	manual_audit	no
+D_29564	654_col3.png	wrong_characters	Sub-entries	missed	نازلىنىشمىش	نازلىنىشىش	manual_audit	no
+D_29644	655_col3.png	wrong_characters	Sub-entries	missed	نامراتلاشتۇرۈلۈش	نامراتلاشتۇرۇلۇش	manual_audit	no
+D_29662	656_col1.png	wrong_characters	Sub-entries	missed	نان تەپىپ يېمەك	نان تېپىپ يېمەك	crosscheck	no
+D_29693	656_col3.png	wrong_characters	Headword	missed	نائىنساب = ئېنسابسىز	نائىنساب = ئىنسابسىز	crosscheck	no
+D_29694	656_col3.png	wrong_characters	Headword	missed	نائىنسابلىق = ئېنسابسىزلىق	نائىنسابلىق = ئىنسابسىزلىق	crosscheck	no
+D_29728	657_col2.png	wrong_characters	Sub-entries	missed	نەپىسلىشتۇرۇش	نەپىسلەشتۈرۈش	manual_audit	no
+D_29798	659_col1.png	wrong_characters	Headword	missed	نەسىھەت (نەسىھىتى)	نەسىھەت (نەسىھەتى)	crosscheck	no
+D_29886	661_col1.png	wrong_characters	Headword	missed	نەيزىلە _	نەيزىلەن _	manual_audit	no
+D_29886	661_col1.png	wrong_characters	Sub-entries	missed	نەيزىلەنمىش	نەيزىلىنىش	manual_audit	no
+D_29909	661_col2.png	wrong_characters	Headword	missed	نوختىباغ = چۈلۋۇر	نوختىباغ = چۇلۋۇر	crosscheck	no
+D_29957	662_col2.png	wrong_characters	Sub-entries	missed	نومۇر قىممىنى	نومۇر قىممىتى	crosscheck	no
+D_30025	664_col1.png	wrong_characters	Headword	missed	نېپىرمەھتەر	نېپېر مېتىر	manual_audit	no
+D_30029	664_col2.png	wrong_characters	Sub-entries	missed	نېپىزلەشمىش	نېپىزلىشىش	manual_audit	no
+D_30035	664_col2.png	wrong_characters	Sub-entries	missed	نېرۋا تەشكى	نېرۋا تەڭشىكى	crosscheck	yes
+D_30037	664_col3.png	wrong_characters	Sub-entries	missed	نېرى - بېرى دېيىشىپ قالما	نېرى - بېرى دېيىشىپ قالماق	crosscheck	no
+D_30041	664_col3.png	wrong_characters	Sub-entries	missed	نېزىقماق	نېزىقىماق	crosscheck	no
+D_30048	664_col3.png	wrong_characters	Sub-entries	missed	نېفىت ئامبارگوسى	نېفىت ئېمبارگوسى	crosscheck	no
+D_30048	664_col3.png	wrong_characters	Sub-entries	missed	نېفىت ئوۋىسى	نېفىت ئۇۋىسى	crosscheck	no
+D_30065	665_col2.png	wrong_characters	Headword	missed	نېمىدىگەن	نېمىدېگەن	crosscheck	no
+D_30127	666_col2.png	wrong_characters	Sub-entries	missed	نىسپىيلىك پرىنسىپى	نىسپىيلىك پىرىنسىپى	manual_audit	no
+D_30135	666_col3.png	wrong_characters	Sub-entries	missed	نىشانلىمىش	نىشانلىشىش	manual_audit	no
+D_30137	666_col3.png	wrong_characters	Sub-entries	missed	نىشانلىق رېفلىكىس	نىشانلىق رېفلېكس	crosscheck	no
+D_30139	667_col1.png	wrong_characters	Headword	missed	قاب (نىقابى)	نىقاب (نىقابى)	crosscheck	no
+D_30140	667_col1.png	wrong_characters	Headword	missed	قابلا _	نىقابلا _	manual_audit	no
+D_30141	667_col1.png	wrong_characters	Headword	missed	قابلات _	نىقابلات _	manual_audit	no
+D_30141	667_col1.png	wrong_characters	Sub-entries	missed	نىقابلتىش	نىقابلىتىش	crosscheck	no
+D_30142	667_col1.png	wrong_characters	Headword	missed	قابلاش _	نىقابلاش _	manual_audit	no
+D_30143	667_col1.png	wrong_characters	Headword	missed	قابلان _	نىقابلان _	manual_audit	no
+D_30143	667_col1.png	wrong_characters	Sub-entries	missed	نىقابلنىش	نىقابلىنىش	crosscheck	no
+D_30144	667_col1.png	wrong_characters	Headword	missed	قابلىق	نىقابلىق	crosscheck	no
+D_30145	667_col1.png	wrong_characters	Headword	missed	قتا _	نىقتا _	manual_audit	no
+D_30146	667_col1.png	wrong_characters	Headword	missed	قتاش _	نىقتاش _	manual_audit	no
+D_30147	667_col1.png	wrong_characters	Headword	missed	قتال _	نىقتال _	manual_audit	no
+D_30148	667_col1.png	wrong_characters	Headword	missed	قسە _	نىقسى _	crosscheck	no
+D_30149	667_col1.png	wrong_characters	Headword	missed	كاھ (نىكاھى)	نىكاھ (نىكاھى)	crosscheck	no
+D_30184	668_col1.png	wrong_characters	Sub-entries	missed	نىۋېلىرلەنمەك	نىۋېلىرلىمەك	crosscheck	no
+D_30185	668_col1.png	wrong_characters	Sub-entries	missed	نۆپېللىق رېپىكا	نىۋېلىرلىق رېيكا	manual_audit	no
+D_30212	669_col2.png	wrong_characters	Headword	missed	ھادىسىشۇناس (ھادىسشۇناسى)	ھادىسىشۇناس (ھادىسىشۇناسى)	crosscheck	no
+D_30257	670_col2.png	wrong_characters	Sub-entries	missed	ھازىرقى زامان ئىممۇنولوگىيە	ھازىرقى زامان ئىممۇنولوگىيەسى	crosscheck	no
+D_30366	673_col2.png	wrong_characters	Sub-entries	missed	ھالقىلىق ئالكىن	ھالقىلىق ئالكېن	crosscheck	yes
+D_30407	674_col2.png	wrong_characters	Headword	missed	ھاۋالسىز	ھاۋالىسىز	crosscheck	no
+D_30412	674_col3.png	wrong_characters	Headword	missed	ھاۋشە _	ھاۋشى _	crosscheck	no
+D_30433	675_col1.png	wrong_characters	Headword	missed	ھايالشە _	ھايالشى _	crosscheck	no
+D_30448	675_col2.png	wrong_characters	Headword	missed	ھايۋانشۇناس (ھايۋاناتشۇناسى)	ھايۋانشۇناس (ھايۋانشۇناسى)	crosscheck	no
+D_30467	675_col3.png	wrong_characters	Headword	missed	ھەپشە _	ھەپشى _	crosscheck	no
+D_30506	676_col3.png	split_parenthetical	Sub-entries	missed	ناسلىقى		manual_audit	no
+D_30506	676_col3.png	wrong_characters	Sub-entries	missed	ھەربىي ئىشلار جەمئىيەتشۇ -	ھەربىي ئىشلار جەمئىيەتشۇناسلىقى	manual_audit	no
+D_30506	676_col3.png	wrong_characters	Sub-entries	missed	ھەربىي مېتېئورۇلوگىيە	ھەربىي مېتېئورولوگىيە	manual_audit	no
+D_30525	677_col2.png	wrong_characters	Sub-entries	missed	ھەرىكەت پسىخولوگىيىسى	ھەرىكەت پىسخولوگىيەسى	manual_audit	no
+D_30525	677_col2.png	wrong_characters	Sub-entries	missed	ھەرىكەتتەسكى پانارتاغ	ھەرىكەتتىكى يانارتاغ	manual_audit	no
+D_30655	680_col3.png	wrong_characters	Sub-entries	missed	ھەمكارلىق گۈرۇپپىسى	ھەمكارلىق گۇرۇپپىسى	manual_audit	no
+D_30750	682_col3.png	wrong_characters	Sub-entries	missed	ھوشسىزلىنىش	ھوشسىزلىنىشىش	manual_audit	no
+D_30813	683_col3.png	wrong_characters	Headword	missed	ھۇقۇيىت _	ھۇقۇيت _	manual_audit	no
+D_30825	683_col3.png	wrong_characters	Sub-entries	missed	ھۇيگېنس پرىنسىپى	ھۇيگېنس پىرىنسىپى	manual_audit	no
+D_30832	684_col1.png	wrong_characters	Sub-entries	missed	ھۆتۈتلەنمەك	ھۆتۈتلىمەك	crosscheck	no
+D_30875	685_col1.png	split_parenthetical	Sub-entries	missed	ناسلىقى		manual_audit	no
+D_30875	685_col1.png	wrong_characters	Sub-entries	missed	ھۆكۈمەتسىزلىك سىياسەتشۇ-	ھۆكۈمەتسىزلىك سىياسەتشۇناسلىقى	manual_audit	no
+D_30905	685_col3.png	wrong_characters	Headword	missed	ھۇ	ھۈ	manual_audit	no
+D_30910	685_col3.png	wrong_characters	Sub-entries	missed	ھۈجەيرە ئودۇمى	ھۈجەيرە ئۇدۇمى	crosscheck	yes
+D_30916	686_col1.png	wrong_characters	Sub-entries	found_rejected_round1	ھۈرپەيتىمەك	ھۈرپەيتمەك	manual_audit	yes
+D_30933	686_col2.png	wrong_characters	Headword	missed	ھېجقىز = ھەزىلەك	ھېجىقىز = ھەزىلەك	crosscheck	no
+D_31093	689_col2.png	wrong_characters	Sub-entries	missed	ھىمالايا چۈپۈرلۇق قويى	ھىمالايا چۇپۇرلۇق قويى	crosscheck	no
+D_31127	690_col2.png	wrong_characters	Sub-entries	missed	ئوبرازلىق تەپەككۈر	ئوبرازلىق تەپەككۇر	manual_audit	no
+D_31127	690_col2.png	wrong_characters	Sub-entries	missed	ئوبرازلىق تەپەككۈرشۇناسلىق	ئوبرازلىق تەپەككۇرشۇناسلىق	manual_audit	no
+D_31182	692_col1.png	wrong_characters	Sub-entries	missed	ئوتتۇرا قەۋەت ئاتمۇسفېرا	ئوتتۇرا قەۋەت ئاتموسفېرا	manual_audit	yes
+D_31182	692_col1.png	wrong_characters	Sub-entries	missed	ئوتتۇرا مۇساپىلىك باشقۇرۇ -	ئوتتۇرا مۇساپىلىك باشقۇرۇلىدىغان بومبا	manual_audit	yes
+D_31182	692_col1.png	wrong_characters	Sub-entries	missed	ئوتتۇرا ياشلىقلار جەمئىيەتتەشۇناسلىقى	ئوتتۇرا ياشلىقلار جەمئىيەتشۇناسلىقى	manual_audit	yes
+D_31240	693_col2.png	wrong_characters	Sub-entries	missed	ئوچۇق ئېمتىھان	ئوچۇق ئىمتىھان	manual_audit	no
+D_31332	695_col3.png	wrong_characters	Sub-entries	missed	ئورمان ئېكولوگىيەسى ئىقتى -	ئورمان ئېكولوگىيەسى ئىقتىسادشۇناسلىقى	manual_audit	yes
+D_31353	696_col2.png	wrong_characters	Sub-entries	missed	ئورنىتىشۇش	ئورنىتىشىش	crosscheck	no
+D_31552	700_col3.png	wrong_characters	Headword	missed	ئوقيا (ئوقۇيايىم، ئوقۇيايىڭ، ئوقياسى)	ئوقيا (ئوقيايىم، ئوقيايىڭ، ئوقياسى)	crosscheck	no
+D_31618	702_col2.png	wrong_characters	Sub-entries	missed	ئوڭدا يېتىپ يىمەك	ئوڭدا يېتىپ يېمەك	manual_audit	no
+D_31648	703_col1.png	wrong_characters	Headword	missed	ئۇلپان	ئولپان	crosscheck	no
+D_31704	704_col1.png	wrong_characters	Sub-entries	missed	ئومۇمىي بۆلۈك	ئومۇمىي بۇلۇڭ	crosscheck	no
+D_31738	705_col2.png	wrong_characters	Sub-entries	missed	ئوي قاسراق قۇرۇقلۇق تاشپا -	ئوي قاسراق قۇرۇقلۇق تاشپاقىسى	manual_audit	no
+D_31738	705_col2.png	split_parenthetical	Sub-entries	missed	قىسى		manual_audit	no
+D_31761	705_col3.png	wrong_characters	Headword	missed	ئويغاڭلىق	ئويغاقلىق	crosscheck	no
+D_31824	707_col2.png	wrong_characters	Headword	missed	ئۇپىلاز _	ئۇپىلان _	manual_audit	no
+D_31914	709_col3.png	wrong_characters	Sub-entries	found_rejected_round1	ئۇچۇقلىانماق	ئۇچۇقلانماق	manual_audit	yes
+D_31978	710_col3.png	wrong_characters	Headword	missed	ئۇرۇپ - سۇقۇپ	ئۇرۇپ - سوقۇپ	crosscheck	no
+D_31989	711_col1.png	wrong_characters	Sub-entries	missed	ئۇرۇقلار كۈمىلىچى	ئۇرۇقلار كۇمىلىچى	crosscheck	no
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۇزۇن بىلەك ئادەمسىمان مايمۇ	ئۇزۇن بىلەك ئادەمسىمان مايمۇن	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۇزۇن شاغ	ئۇزۇن شاخ	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۇزۇن قۇلاق مۇۋقۇش	ئۇزۇن قۇلاق ھۇۋقۇش	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۈزۈن ئۆتمەي	ئۇزۇن ئۆتمەي	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۈزۈن بۇرۇتلۇق كىت	ئۇزۇن بۇرۇتلۇق كىت	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۈزۈن بۇرۇنلۇقلار ئەترىتى	ئۇزۇن بۇرۇنلۇقلار ئەترىتى	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۈزۈن تۇمشۇق تىۋىتلىق كۆ -	ئۇزۇن تۇمشۇق تىۋىتلىق كۆكۈيۈن	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۈزۈن قۇيرۇق كۈسۈتكە	ئۇزۇن قۇيرۇق كۈسۈتكە	crosscheck	yes
+D_32047	712_col2.png	wrong_characters	Sub-entries	missed	ئۈزۈن پىلە	ئۇزۇن پىلە	crosscheck	yes
+D_32058	713_col1.png	wrong_characters	Headword	missed	ئۇزىتىلا _	ئۇزىتىل _	crosscheck	no
+D_32193	716_col1.png	wrong_characters	Headword	missed	ئۈلتىماتوم	ئۇلتىماتوم	crosscheck	no
+D_32206	716_col1.png	wrong_characters	Sub-entries	missed	ئۇلۇغ بەھەلىك	ئۇلۇغ بەھەڭ	crosscheck	no
+D_32343	719_col1.png	wrong_characters	Headword	missed	ئۇيىلە	ئۇيلە	crosscheck	no
+D_32374	720_col2.png	wrong_characters	Headword	missed	ئۆپكە - ھەپسەپ	ئۆپكە - ھېسىپ	crosscheck	no
+D_32400	721_col1.png	wrong_characters	Headword	missed	ئۆتەلا _	ئۆتەل _	crosscheck	no
+D_32512	723_col2.png	wrong_characters	Sub-entries	missed	ئۆركەشلەمەك	ئۆركەشلىمەك	crosscheck	no
+D_32529	723_col3.png	wrong_characters	Sub-entries	missed	ئۆرلەمەك	ئۆرلىمەك	crosscheck	no
+D_32530	723_col3.png	wrong_characters	Sub-entries	missed	ئۆرلتىش	ئۆرلىتىش	manual_audit	no
+D_32530	723_col3.png	wrong_characters	Sub-entries	missed	ئۆرلتىش كۈچى	ئۆرلىتىش كۈچى	crosscheck	no
+D_32531	723_col3.png	wrong_characters	Sub-entries	missed	ئۆرلەشمىش	ئۆرلىشىش	manual_audit	no
+D_32542	723_col3.png	wrong_characters	Sub-entries	missed	ئۆرۈشۇش	ئۆرۈشۈش	crosscheck	no
+D_32561	724_col2.png	wrong_characters	Sub-entries	missed	ئۆز - ئۆزىدىن يېگىلىنىماق	ئۆز - ئۆزىدىن يېڭىلانماق	crosscheck	no
+D_32561	724_col2.png	wrong_characters	Sub-entries	missed	ئۆز يېغىدا ئۆز گۆشىنى قورۇما	ئۆز يېغىدا ئۆز گۆشىنى قورۇماق	crosscheck	no
+D_32561	724_col2.png	wrong_characters	Sub-entries	missed	ئۆزى بىلگەن سەنەمگە دەسسىمە	ئۆزى بىلگەن سەنەمگە دەسسىمەك	crosscheck	no
+D_32561	724_col2.png	wrong_characters	Sub-entries	missed	ئۆزىنى قويىدىغان يەر تاپالماسل	ئۆزىنى قويىدىغان يەر تاپالماسلىق	crosscheck	no
+D_32578	725_col2.png	wrong_characters	Headword	missed	ئۆزگەي	ئۆزكەي	crosscheck	no
+D_32629	726_col3.png	wrong_characters	Headword	missed	ئۆسگىلەڭ	ئۆسكىلەڭ	crosscheck	no
+D_32701	728_col1.png	wrong_characters	Headword	missed	ئۆڭدى	ئۆگدى	crosscheck	no
+D_32747	728_col3.png	wrong_characters	Headword	missed	ئۆڭگەر	ئۆڭكەر	crosscheck	no
+D_32773	729_col1.png	wrong_characters	Sub-entries	missed	ئۆلتۈرۈشۇش	ئۆلتۈرۈشۈش	crosscheck	no
+D_32810	730_col2.png	wrong_characters	Sub-entries	missed	ئۆلۈمگە مەھكۈم	ئۆلۈمگە مەھكۇم	crosscheck	no
+D_32875	731_col3.png	wrong_characters	Headword	missed	ئۆيموئۆي	ئۆيمۇئۆي	crosscheck	no
+D_32881	731_col3.png	wrong_characters	Headword	missed	ئۆيئىشچى	ئۆيئىچى	crosscheck	no
+D_32882	731_col3.png	wrong_characters	Headword	missed	ئۆيئىشچىلىك	ئۆيئىچىلىك	crosscheck	no
+D_32902	732_col2.png	wrong_characters	Sub-entries	missed	ئۈچ بۇرجەك يەلەكەنسىمان قول	ئۈچ بۇرجەك يەلكەنسىمان قۇلۇلە	manual_audit	yes
+D_32902	732_col2.png	wrong_characters	Sub-entries	missed	ئۈچ مۈڭگۈزلۈك دىنازاۋۈر	ئۈچ مۈڭگۈزلۈك دىنازاۋۇر	crosscheck	yes
+D_33024	735_col3.png	wrong_characters	Sub-entries	missed	ئۈششۈك مەلىھەمى	ئۈششۈك مەلھىمى	crosscheck	no
+D_33249	740_col3.png	wrong_characters	Sub-entries	missed	ۋاژىلداماق	ۋاژىلدىماق	crosscheck	no
+D_33257	740_col3.png	wrong_characters	Headword	missed	ۋاستە	ۋاسىتە	crosscheck	no
+D_33257	740_col3.png	wrong_characters	Sub-entries	missed	ۋاستە كېلىش	ۋاسىتە كېلىش	crosscheck	no
+D_33258	740_col3.png	wrong_characters	Headword	missed	ۋاستەپەرەس	ۋاسىتەپەرەس	crosscheck	no
+D_33264	741_col2.png	wrong_characters	Headword	missed	ۋاسدەميان = ۋاسا تاق	ۋاسىدەميان = ۋاسا تاق	crosscheck	no
+D_33267	741_col2.png	wrong_characters	Headword	missed	ۋاشاڭ = پاساك¹	ۋاشاڭ = پاساڭ¹	crosscheck	no
+D_33289	741_col3.png	wrong_characters	Sub-entries	missed	ۋاقتى خوش	ۋاقتى خۇش	crosscheck	yes
+D_33289	741_col3.png	wrong_characters	Sub-entries	missed	ۋاقىت خاتىرلىگۈچى	ۋاقىت خاتىرىلىگۈچى	crosscheck	yes
+D_33289	741_col3.png	wrong_characters	Sub-entries	missed	ۋاقىت چەكى	ۋاقىت چېكى	crosscheck	yes
+D_33312	742_col3.png	wrong_characters	Sub-entries	missed	ۋاكۇئۇم ئېلېكتىر سىغىمچانلىق	ۋاكۇئۇم ئېلېكتىر سىغىمچانلىقى	crosscheck	no
+D_33321	742_col3.png	wrong_characters	Headword	missed	ۋاڭشە _	ۋاڭشى _	crosscheck	no
+D_33350	743_col2.png	wrong_characters	Sub-entries	missed	ۋالېنتلىق ئېلېكترون	ۋالېنتلىق ئېلېكتىرون	crosscheck	no
+D_33430	744_col3.png	wrong_characters	Headword	missed	ۋەسىل (ۋەسىلى)	ۋەسىل (ۋەسلى)	crosscheck	no
+D_33439	744_col3.png	wrong_characters	Sub-entries	missed	ۋەكىللىك كېڭىشى	ۋەكىللىك كىنىشكىشى	manual_audit	no
+D_33479	745_col2.png	wrong_characters	Headword	missed	ۋولفگراف	ۋولىفگراف	crosscheck	no
+D_33638	749_col1.png	wrong_characters	Sub-entries	missed	ئېتىز سىنقى	ئېتىز سىنىقى	manual_audit	no
+D_33639	749_col1.png	wrong_characters	Sub-entries	missed	ئېتىزلىق قىرقىبوغۇمى	ئېتىزلىق قىرىقبوغۇمى	crosscheck	no
+D_33657	749_col2.png	wrong_characters	Headword	missed	ئېتىكلىق	ئېتىكىلىق	crosscheck	no
+D_33680	749_col3.png	wrong_characters	Sub-entries	missed	ئېجىللىنىش	ئېجىللىشىش	manual_audit	no
+D_33692	750_col1.png	wrong_characters	Headword	missed	ئېچىرقى _	ئېچىرقا _	manual_audit	no
+D_33704	750_col2.png	wrong_characters	Headword	missed	ئېچىلىپ - يېپىلىپ	ئېچىلىپ - يېيىلىپ	manual_audit	no
+D_33730	750_col3.png	wrong_characters	Sub-entries	missed	ئېرەكەشمىش	ئېرەكىشىش	manual_audit	no
+D_33738	750_col3.png	wrong_characters	Headword	missed	ئېرەنشە _	ئېرەنشى _	manual_audit	no
+D_33738	750_col3.png	wrong_characters	Sub-entries	missed	ئېرەنشمەك	ئېرەنشىمەك	manual_audit	no
+D_33746	751_col1.png	wrong_characters	Headword	missed	ئېرىگ	ئېرگ	crosscheck	no
+D_33747	751_col1.png	wrong_characters	Headword	missed	ئېرىگە	ئېرگە	crosscheck	no
+D_33748	751_col1.png	wrong_characters	Headword	missed	ئېرىگوتىن	ئېرگوتىن	crosscheck	no
+D_33749	751_col1.png	wrong_characters	Headword	missed	ئېرىنەك	ئېرنەك	crosscheck	no
+D_33808	752_col2.png	wrong_characters	Sub-entries	missed	ئېسەنلەشمىش	ئېسەنلىشىش	manual_audit	no
+D_33817	752_col2.png	wrong_characters	Headword	missed	ئېستېتىكشۇناس (ئېستېتىكشۇناسى)	ئېستېتىكىشۇناس (ئېستېتىكىشۇناسى)	crosscheck	no
+D_33823	752_col2.png	wrong_characters	Headword	missed	ئېسكولۇس	ئېسكۇلۇس	crosscheck	no
+D_33839	752_col3.png	wrong_characters	Sub-entries	missed	ئېشەك ئۈچىسى	ئېشەك ئۇچىسى	crosscheck	no
+D_33860	753_col1.png	wrong_characters	Sub-entries	missed	ئېغىر پېلىموت	ئېغىر پىلىموت	crosscheck	yes
+D_33876	753_col3.png	wrong_characters	Sub-entries	missed	ئېغىز يېلىكى	ئېغىز يەللىكى	crosscheck	no
+D_33889	754_col1.png	wrong_characters	Sub-entries	missed	ئېغىنماق	ئېغىنىماق	crosscheck	no
+D_33898	754_col1.png	wrong_characters	Sub-entries	missed	ئېفىر شاملى	ئېفىر شامىلى	crosscheck	no
+D_33915	754_col3.png	wrong_characters	Headword	missed	ئېگە	ئېكە	crosscheck	no
+D_33926	754_col3.png	wrong_characters	Sub-entries	missed	ئېكران خىپتى	ئېكران خېتى	crosscheck	no
+D_33938	755_col1.png	wrong_characters	Headword	missed	ئېكسپىدىتسىيە	ئېكسپېدىتسىيە	crosscheck	no
+D_33939	755_col1.png	wrong_characters	Headword	missed	ئېكسپىدىتسىيەچى	ئېكسپېدىتسىيەچى	crosscheck	no
+D_33981	755_col3.png	wrong_characters	Headword	missed	ئېگەرلەكلەك	ئېگەرلەكلىك	crosscheck	no
+D_33994	756_col1.png	wrong_characters	Sub-entries	missed	ئېگىز بارىيەر	ئېگىز باريېر	crosscheck	no
+D_33994	756_col1.png	wrong_characters	Sub-entries	missed	ئېگىز تاغ ئاغىمچىسى	ئېگىز تاغ ئاغمىخىنى	manual_audit	no
+D_33997	756_col1.png	wrong_characters	Sub-entries	missed	ئېگىزلەنمەك	ئېگىزلىمەك	crosscheck	no
+D_34000	756_col2.png	wrong_characters	Headword	missed	ئېگىزلەت _	ئېگىزلىتىل _	manual_audit	no
+D_34001	756_col2.png	wrong_characters	Headword	missed	ئېگىزلەك	ئېگىزلىك	manual_audit	no
+D_34001	756_col2.png	wrong_characters	Sub-entries	missed	ئېگىزلەك سازلىقى	ئېگىزلىك سازلىقى	manual_audit	no
+D_34026	756_col3.png	wrong_characters	Headword	missed	ئېڭىشش _	ئېڭىشىش _	crosscheck	no
+D_34026	756_col3.png	wrong_characters	Sub-entries	missed	ئېڭىششىش	ئېڭىشىشىش	crosscheck	no
+D_34026	756_col3.png	wrong_characters	Sub-entries	missed	ئېڭىششىمەك	ئېڭىشىشمەك	crosscheck	no
+D_34046	757_col1.png	wrong_characters	Headword	missed	ئېلونچون	ئېلۇنچۈن	crosscheck	no
+D_34047	757_col1.png	wrong_characters	Headword	missed	ئېلونچونچە	ئېلۇنچۈنچە	crosscheck	no
+D_34048	757_col1.png	wrong_characters	Sub-entries	missed	ئېلېكتىر ئۆلچىمى	ئېلېكتىر ئېغىشى	crosscheck	no
+D_34048	757_col1.png	wrong_characters	Sub-entries	missed	ئېلېكتىر ئېستانسىسى	ئېلېكتىر ئىستانسىسى	crosscheck	no
+D_34048	757_col1.png	wrong_characters	Sub-entries	missed	ئېلېكتىر ئېقىشى	ئېلېكتىر شامىلى	crosscheck	no
+D_34048	757_col1.png	wrong_characters	Sub-entries	missed	ئېلېكتىر شاملى	ئېلېكتىر ۋالېنتى	manual_audit	no
+D_34048	757_col1.png	wrong_characters	Sub-entries	missed	ئېلېكتىر كۈنۈپكىسى	ئېلېكتىر كۇنۇپكىسى	crosscheck	no
+D_34048	757_col1.png	wrong_characters	Sub-entries	missed	ئېلېكتىر ماگنىتلىق رېلى	ئېلېكتىر ماگنىتلىق رېلې	crosscheck	no
+D_34049	757_col3.png	wrong_characters	Sub-entries	missed	ئېلېكتىرلەشمىش	ئېلېكتىرلىشىش	manual_audit	no
+D_34052	757_col3.png	wrong_characters	Sub-entries	missed	ئېلېكتىرلىك دەرىژابىل	ئېلېكتىرلىك دىرىژابىل	crosscheck	no
+D_34083	758_col2.png	wrong_characters	Sub-entries	missed	ئېلېكتىروئىستاتىكىلىق ۋولتېمېتىر	ئېلېكتىروئىستاتىكىلىق ۋولتمېتىر	manual_audit	no
+D_34155	759_col3.png	wrong_characters	Sub-entries	missed	ئېنىقسىزلىق پرىنسىپى	ئېنىقسىزلىق پىرىنسىپى	manual_audit	no
+D_34170	760_col1.png	wrong_characters	Sub-entries	missed	ئېھتىماللىق تەھلىلىسى	ئېھتىماللىق تەڭلىمىسى	crosscheck	no
+D_34197	760_col2.png	wrong_characters	Sub-entries	missed	ئېيتقىنەك كەلسۇن	ئېيتقىنىڭ كەلسۇن	crosscheck	no
+D_34204	760_col3.png	wrong_characters	Headword	missed	ئېيتىشش	ئېيتىشىش	crosscheck	no
+D_34206	760_col3.png	wrong_characters	Headword	missed	ئېيىنشتىيىن	ئېينىشتىيىن	crosscheck	no
+D_34206	760_col3.png	wrong_characters	Sub-entries	missed	ئېيىنشتىيىن تەڭلىمىسى	ئېينىشتىيىن تەڭلىمىسى	crosscheck	no
+D_34210	760_col3.png	wrong_characters	Headword	missed	ئېيىقتۆزۈمى	ئېيىقئۈزۈمى	crosscheck	no
+D_34231	761_col2.png	wrong_characters	Sub-entries	missed	ئىپادىلەشمىش	ئىپادىلىشىش	manual_audit	no
+D_34286	762_col3.png	wrong_characters	Sub-entries	missed	ئىتتەرىش	ئىتتىرىش	crosscheck	no
+D_34286	762_col3.png	wrong_characters	Sub-entries	missed	ئىتتەرىش كۈچى	ئىتتىرىش كۈچى	crosscheck	no
+D_34286	762_col3.png	wrong_characters	Sub-entries	missed	ئىتتەرىپ كۆتۈرۈش	ئىتتىرىپ كۆتۈرۈش	crosscheck	no
+D_34288	762_col3.png	wrong_characters	Headword	missed	ئىتتىش _	ئىتتى _	crosscheck	no
+D_34299	763_col1.png	wrong_characters	Headword	missed	ئىتتىت	ئىتتىت _	crosscheck	no
+D_34300	763_col1.png	wrong_characters	Headword	missed	ئىتتىرىش	ئىتتىرىش _	crosscheck	no
+D_34301	763_col1.png	wrong_characters	Headword	missed	ئىتتىرىل	ئىتتىرىل _	crosscheck	no
+D_34305	763_col1.png	wrong_characters	Headword	missed	ئىتتىكلەش	ئىتتىكلەش _	crosscheck	no
+D_34328	763_col2.png	wrong_characters	Sub-entries	missed	ئىجادىي تەپەككۈر	ئىجادىي تەپەككۇر	manual_audit	no
+D_34340	764_col1.png	wrong_characters	Sub-entries	missed	ئىجتىمائىي تەپەككۈرشۇناسلىق	ئىجتىمائىي تەپەككۇرشۇناسلىق	crosscheck	yes
+D_34341	764_col2.png	wrong_characters	Sub-entries	missed	ئىجتىمائىيلەشمىش	ئىجتىمائىيلىشىش	manual_audit	no
+D_34355	764_col3.png	wrong_characters	Sub-entries	missed	ئىچ قىلىپ	ئىچ قېلىپ	crosscheck	yes
+D_34355	764_col3.png	wrong_characters	Sub-entries	missed	ئىچ كۆيۈ ئوغۇل	ئىچ كۈيۈ ئوغۇل	manual_audit	yes
+D_34355	764_col3.png	wrong_characters	Sub-entries	missed	ئىچ پىخ	ئىچ بىخ	manual_audit	no
+D_34355	764_col3.png	wrong_characters	Sub-entries	missed	ئىچىدىن توڭگۈز قوپماق	ئىچىدىن توڭگۇز قوپماق	manual_audit	yes
+D_34370	765_col3.png	wrong_characters	Sub-entries	missed	ئىچكى ئىشلار مىنىستىرلىمە	ئىچكى ئىشلار مىنىستىرلىقى	manual_audit	no
+D_34370	765_col3.png	wrong_characters	Sub-entries	missed	ئىچكى بۆلۈك	ئىچكى بۇلۇڭ	manual_audit	no
+D_34370	765_col3.png	wrong_characters	Sub-entries	missed	ئىچكى زەخمىلىنىش	ئىچكى زەخىملىنىش	crosscheck	no
+D_34370	765_col3.png	wrong_characters	Sub-entries	missed	ئىچكى فىلىكسىيە	ئىچكى فىلېكسىيە	manual_audit	no
+D_34370	765_col3.png	wrong_characters	Sub-entries	missed	ئىچكى لىمغا	ئىچكى لىمفا	manual_audit	no
+D_34370	765_col3.png	wrong_characters	Sub-entries	missed	ئىچكى مالمانچىلىق	ئىچكى مالىمانچىلىق	manual_audit	no
+D_34384	766_col3.png	wrong_characters	Sub-entries	missed	ئىچ - ئىچىدىن خۇشال بولم	ئىچ - ئىچىدىن خۇشال بولماق	crosscheck	no
+D_34512	769_col2.png	wrong_characters	Sub-entries	missed	ئىرقىي ئايرىمچىلىق	ئىرقىي ئايرىمىچىلىق	crosscheck	no
+D_34527	769_col3.png	wrong_characters	Sub-entries	missed	ئىز پۈلى	ئىز پۇلى	manual_audit	no
+D_34554	770_col2.png	wrong_characters	Sub-entries	missed	ئىزدەمەك	ئىزدىمەك	crosscheck	no
+D_34560	770_col2.png	wrong_characters	Headword	missed	ئىزدەك	ئىزدەڭ	crosscheck	no
+D_34569	770_col3.png	wrong_characters	Sub-entries	missed	ئىززەتلەمەك	ئىززەتلىمەك	crosscheck	no
+D_34570	770_col3.png	wrong_characters	Sub-entries	missed	ئىززەتلەشمىش	ئىززەتلىشىش	manual_audit	no
+D_34585	770_col3.png	wrong_characters	Sub-entries	missed	ئىزمىلەمەك	ئىزمىلىمەك	crosscheck	no
+D_34604	771_col1.png	wrong_characters	Sub-entries	missed	ئىزولياتسىيەلەنمەك	ئىزولياتسىيەلىمەك	crosscheck	no
+D_34632	771_col3.png	wrong_characters	Headword	missed	ئىسپورا (ئىسپورىسى)	ئىسپورا (ئىسپوراسى)	crosscheck	no
+D_34670	772_col2.png	wrong_characters	Headword	missed	ئىستراتېگىيەشۇناس (ئىستراتېگىيە ـ شۇناسى)	ئىستراتېگىيەشۇناس (ئىستراتېگىيەشۇناسى)	crosscheck	no
+D_34699	772_col3.png	wrong_characters	Sub-entries	missed	ئىستېمال پىسخولوگىيىسى	ئىستېمال پىسخولوگىيەسى	manual_audit	no
+D_34699	772_col3.png	wrong_characters	Sub-entries	missed	ئىستېمال ۋاستىلىرى	ئىستېمال ۋاسىتىلىرى	crosscheck	no
+D_34708	773_col1.png	wrong_characters	Headword	missed	ئىستىرىپتومىتسىن	ئىستىرېپتومىتسىن	crosscheck	no
+D_34723	773_col2.png	wrong_characters	Headword	missed	ئىستىنچا	ئىستىنجا	crosscheck	no
+D_34747	773_col3.png	wrong_characters	Sub-entries	missed	ئىسسىق ئويون	ئىسسىق ئىيون	crosscheck	no
+D_34747	773_col3.png	wrong_characters	Sub-entries	missed	ئىسسىق لېنىيە	ئىسسىق لىنىيە	crosscheck	no
+D_34813	775_col3.png	wrong_characters	Headword	missed	ئىسمېنەزەم	ئىسمىئەزەم	crosscheck	no
+D_34821	775_col3.png	split_parenthetical	Sub-entries	missed	(ئىسىمى)		manual_audit	no
+D_34834	776_col1.png	wrong_characters	Sub-entries	missed	ئىش تېپىشى	ئىش تېشى	manual_audit	yes
+D_34834	776_col1.png	wrong_characters	Sub-entries	missed	ئىشتىن سىرىقى	ئىشتىن سىرتقى	manual_audit	yes
+D_34834	776_col1.png	wrong_characters	Sub-entries	missed	ئىشقا ئۇرۇنلاشماق	ئىشقا ئورۇنلاشماق	manual_audit	yes
+D_34834	776_col1.png	wrong_characters	Sub-entries	missed	ئىشكىنى قىل	ئىشىڭنى قىل	crosscheck	yes
+D_34837	776_col3.png	wrong_characters	Sub-entries	missed	ئىشارەتلەنمەك	ئىشارەتلىمەك	crosscheck	no
+D_34895	777_col3.png	wrong_characters	Headword	missed	ئىششە _	ئىششى _	crosscheck	no
+D_34897	777_col3.png	wrong_characters	Sub-entries	missed	ئىششىق چۆنى	ئىششىق چىۋىنى	crosscheck	no
+D_34907	777_col3.png	wrong_characters	Sub-entries	missed	ئىشقارلىق تۈز	ئىشقارلىق تۇز	crosscheck	no
+D_34907	777_col3.png	wrong_characters	Sub-entries	missed	ئىشقارلىق جىنىس	ئىشقارلىق جىنس	crosscheck	no
+D_34924	778_col2.png	wrong_characters	Sub-entries	missed	ئىشلەپچىقىرىش تېمپى	ئىشلەپچىقىرىش تىپى	crosscheck	yes
+D_34924	778_col2.png	wrong_characters	Sub-entries	missed	ئىشلەپچىقىرىش ۋاستىلىرى	ئىشلەپچىقىرىش ۋاسىتىلىرى	crosscheck	yes
+D_34925	778_col2.png	wrong_characters	Sub-entries	missed	ئىشلىتمەك	ئىشلەتمەك	crosscheck	no
+D_34930	778_col3.png	wrong_characters	Sub-entries	missed	ئىشلەنمىش	ئىشلىنىش	manual_audit	no
+D_34943	778_col3.png	wrong_characters	Sub-entries	missed	ئىشىك قاتتى	ئىشىك قانىتى	crosscheck	no
+D_34977	779_col2.png	wrong_characters	Sub-entries	missed	ئىقتىسادىي ئۈچۈر	ئىقتىسادىي ئۇچۇر	crosscheck	no
+D_34977	779_col2.png	wrong_characters	Sub-entries	missed	ئىقتىسادىي بىرلىشمە	ئىقتىسادىي بىرلەشمە	manual_audit	no
+D_35006	780_col3.png	wrong_characters	Sub-entries	missed	ئىككىلەمچى ئۇزۇن سوزۇق	ئىككىلەمچى ئۇزۇن سوزۇق تاۋۇش	manual_audit	no
+D_35006	780_col3.png	wrong_characters	Sub-entries	missed	ئىككىلەمچى كۆچۈش	ئىككىلەمچى كۈچىنىش	manual_audit	no
+D_35011	781_col1.png	wrong_characters	Sub-entries	missed	ئىككىنچى ئېنتېرناتسىيونال	ئىككىنچى ئىنتېرناتسىيونال	crosscheck	no
+D_35011	781_col1.png	wrong_characters	Sub-entries	missed	ئىككىنچى تۈرلۈك قىلىپ	ئىككىنچى تۈرلۈك قىلىپ ئېيتقاندا	manual_audit	no
+D_35011	781_col1.png	wrong_characters	Sub-entries	missed	ئىككىنچى جو	ئىككىنچى جۇ	crosscheck	no
+D_35011	781_col1.png	wrong_characters	Sub-entries	missed	ئىككىنچى دەرىجىلىك تەڭ - سىزلىك	ئىككىنچى دەرىجىلىك تەڭسىزلىك	manual_audit	no
+D_35027	781_col3.png	wrong_characters	Headword	missed	ئىگە - چاقسىز	ئىگە - چاقىسىز	crosscheck	no
+D_35058	782_col1.png	wrong_characters	Sub-entries	missed	ئىڭەلەمەك	ئىڭەلىمەك	crosscheck	no
+D_35066	782_col2.png	wrong_characters	Headword	missed	ئىلا _	ئىل _	crosscheck	no
+D_35066	782_col2.png	wrong_characters	Sub-entries	missed	ئىلاش	ئىلىش	crosscheck	no
+D_35066	782_col2.png	wrong_characters	Sub-entries	missed	ئىلاماق	ئىلماق	crosscheck	no
+D_35083	782_col3.png	wrong_characters	Sub-entries	missed	ئىلەشمىش	ئىلىشىش	manual_audit	no
+D_35103	783_col1.png	split_parenthetical	Sub-entries	missed	ئىلتىجايىم، ئىلتىجايى		manual_audit	no
+D_35152	783_col3.png	wrong_characters	Sub-entries	missed	ئىللىق فرونت	ئىللىق فىرونت	manual_audit	no
+D_35156	784_col1.png	wrong_characters	Sub-entries	missed	ئىلمەك كولۇچ	ئىلمەك كۇلۇچ	crosscheck	no
+D_35170	784_col2.png	wrong_characters	Headword	missed	ئىلە _	ئىلى _	crosscheck	no
+D_35171	784_col2.png	wrong_characters	Headword	missed	ئىلەت _	ئىلىت _	crosscheck	no
+D_35173	784_col3.png	wrong_characters	Headword	missed	ئىلىتىلا _	ئىلىتىل _	crosscheck	no
+D_35232	785_col3.png	wrong_characters	Sub-entries	missed	ئىمتىھان بەلگىسى	ئىمتىھان بېلىتى	crosscheck	no
+D_35242	785_col3.png	wrong_characters	Sub-entries	missed	ئىمزالاماق	ئىمزالىماق	crosscheck	no
+D_35244	786_col1.png	wrong_characters	Sub-entries	missed	ئىمزالىنىش	ئىمزالىشىش	manual_audit	no
+D_35254	786_col1.png	wrong_characters	Headword	missed	ئىملا (ئىملىيىم، ئىملايىڭ، ئىملاسى)	ئىملا (ئىملايىم، ئىملايىڭ، ئىملاسى)	crosscheck	no
+D_35261	786_col2.png	split_parenthetical	Sub-entries	missed	بىيولوگىيەسى		manual_audit	no
+D_35262	786_col2.png	split_parenthetical	Sub-entries	missed	پاتولوگىيەسى		manual_audit	no
+D_35263	786_col2.png	split_parenthetical	Sub-entries	missed	خىمىيەسى		manual_audit	no
+D_35266	786_col2.png	wrong_characters	Headword	missed	ئىممۇنوگېنېتىكا = ئىممۇنىتېت ئىرسىيەتتەشۇناسلىقى	ئىممۇنوگېنېتىكا = ئىممۇنىتېت ئىرسىيەتشۇناسلىقى	crosscheck	no
+D_35266	786_col2.png	split_parenthetical	Sub-entries	missed	ئىرسىيەتتەشۇناسلىقى		manual_audit	no
+D_35269	786_col2.png	wrong_characters	Sub-entries	missed	ئىممۇنىتېت ئىرسىيەتتەشۇناسلىقى	ئىممۇنىتېت ئىرسىيەتشۇناسلىقى	crosscheck	yes
+D_35269	786_col2.png	other	Sub-entries	found_rejected_round1	ئىممۇنىتېت تاشقى كېسەللىكلەر	ئىممۇنىتېت تاشقى كېسەللىكلەر بۆلۈمى	manual_audit	yes
+D_35269	786_col2.png	split_parenthetical	Sub-entries	missed	بۆلۈمى		manual_audit	no
+D_35272	786_col3.png	wrong_characters	Sub-entries	missed	ئىممۇنىتېتلىق ئېقىش	ئىممۇنىتېتلىق ئېغىش	crosscheck	no
+D_35328	787_col3.png	wrong_characters	Headword	missed	ئىنتىلا _	ئىنتىل _	crosscheck	no
+D_35343	788_col1.png	wrong_characters	Headword	missed	ئىنجىقلاش	ئىنجىقلاش _	crosscheck	no
+D_35370	788_col2.png	wrong_characters	Sub-entries	missed	ئىندۇكسىيەلىك كاشلا	ئىندۇكسىيەلىك كاشىلا	crosscheck	no
+D_35398	789_col1.png	split_parenthetical	Sub-entries	missed	ئىنساشۇناسى		manual_audit	no
+D_35412	789_col2.png	wrong_characters	Headword	missed	ئىنشا (ئىنشايىم، ئىنشايىك، ئىنشاسى)	ئىنشا (ئىنشايىم، ئىنشايىڭ، ئىنشاسى)	crosscheck	no
+D_35420	789_col2.png	wrong_characters	Sub-entries	missed	ئىنقىلابىيلاشتۇرۇش	ئىنقىلابىيلىشىش	manual_audit	no
+D_35437	790_col1.png	wrong_characters	Sub-entries	missed	ئىنېرتسىيە كۆپەيتىلمىسى	ئىنېرتسىيە كۆپەيتمىسى	crosscheck	no
+D_35463	790_col3.png	wrong_characters	Sub-entries	missed	ئىيونلىشىش ئېنېرگىيىسى	ئىيونلىشىش ئېنېرگىيەسى	manual_audit	no
+D_35470	790_col3.png	wrong_characters	Headword	missed	ئىيول	ئىيۇل	crosscheck	no
+D_35482	791_col1.png	wrong_characters	Sub-entries	missed	يېپىش	يېيىش	manual_audit	no
+D_35560	793_col2.png	wrong_characters	Sub-entries	missed	ياخشىلاماق	ياخشىلىماق	crosscheck	no
+D_35578	793_col3.png	wrong_characters	Sub-entries	missed	يادروسىزلنىش	يادروسىزلىنىش	manual_audit	no
+D_35639	795_col1.png	wrong_characters	Headword	missed	يارسىغاغ	يارسغاغ	crosscheck	no
+D_35692	796_col1.png	wrong_characters	Headword	missed	يارىيېلىم	ياريېلىم	crosscheck	no
+D_35759	797_col2.png	wrong_characters	Headword	missed	ياسنىش _	ياسىنىش _	manual_audit	no
+D_35771	797_col3.png	wrong_characters	Sub-entries	missed	ياشانغانلار تەبابىتى	ياشانغانلار تېبابىتى	crosscheck	yes
+D_35826	799_col1.png	wrong_characters	Sub-entries	missed	ياغلىق يېسىۋىلەك	ياغلىق يېسسىۋېلەك	crosscheck	no
+D_35868	800_col1.png	wrong_characters	Sub-entries	missed	ياقىلىنىش	ياقىلىشىش	manual_audit	no
+D_35942	801_col3.png	wrong_characters	Headword	missed	يالجە _	يالجى _	crosscheck	no
+D_35950	801_col3.png	wrong_characters	Sub-entries	missed	يالغان جەنتىيانا	يالغان جېنتىيانا	crosscheck	no
+D_35950	801_col3.png	wrong_characters	Sub-entries	missed	يالغان مۆھ	يالغان مېۋە	crosscheck	no
+D_35969	802_col2.png	wrong_characters	Headword	missed	يالگۇ	يالڭۇ	crosscheck	no
+D_35970	802_col2.png	wrong_characters	Headword	missed	يالگۇق	يالڭۇق	crosscheck	no
+D_35971	802_col2.png	wrong_characters	Headword	missed	يالگۇماق	يالڭۇماق	crosscheck	no
+D_36032	803_col3.png	wrong_characters	Headword	missed	يامبۇسمان	يامبۇسىمان	crosscheck	no
+D_36032	803_col3.png	wrong_characters	Sub-entries	missed	يامبۇسمان مېۋىلىك ئېرەن	يامبۇسىمان مېۋىلىك ئېرەن	crosscheck	no
+D_36032	803_col3.png	wrong_characters	Sub-entries	missed	يامبۇسمان مېۋە	يامبۇسىمان مېۋە	crosscheck	no
+D_36052	804_col1.png	wrong_characters	Sub-entries	missed	يامداش	يامىداش	manual_audit	no
+D_36080	805_col2.png	wrong_characters	Headword	missed	يانجە _	يانجى _	crosscheck	no
+D_36092	805_col3.png	wrong_characters	Sub-entries	missed	يانداشماق	ياندىماق	manual_audit	no
+D_36095	805_col3.png	wrong_characters	Sub-entries	missed	يانداشيش	ياندىشىش	manual_audit	no
+D_36125	806_col1.png	wrong_characters	Sub-entries	missed	ياۋا لال	ياۋا لالە	crosscheck	no
+D_36125	806_col1.png	wrong_characters	Sub-entries	missed	ياۋا چىپچەك	ياۋا چېچەك	crosscheck	no
+D_36176	807_col3.png	wrong_characters	Sub-entries	missed	يايلىتىش	يايلىتىشىش	manual_audit	no
+D_36177	808_col1.png	wrong_characters	Headword	missed	يايلىتىلا _	يايلىتىل _	crosscheck	no
+D_36204	808_col2.png	wrong_characters	Sub-entries	missed	يەر ئۇشنىسى	يەر ئۆشنىسى	crosscheck	yes
+D_36204	808_col2.png	wrong_characters	Sub-entries	missed	يەر توگى	يەر توكى	manual_audit	yes
+D_36216	809_col1.png	wrong_characters	Sub-entries	missed	يەرلىك نەسل	يەرلىك نەسىل	crosscheck	no
+D_36255	810_col2.png	wrong_characters	Headword	missed	يەكۈنلە _	يەكۈنلەن _	crosscheck	no
+D_36264	810_col2.png	wrong_characters	Sub-entries	missed	يەڭگۈشلەمەك	يەڭگۈشلىمەك	crosscheck	no
+D_36268	810_col2.png	wrong_characters	Headword	missed	يەڭگە _	يەڭگى _	crosscheck	no
+D_36281	811_col1.png	wrong_characters	Headword	missed	يەللەڭ	يەلەك	crosscheck	no
+D_36296	811_col2.png	wrong_characters	Headword	missed	يەلگۈ	يەلكۇ	crosscheck	no
+D_36297	811_col2.png	wrong_characters	Headword	missed	يەلگىلىك	يەلكىلىك	crosscheck	no
+D_36298	811_col2.png	wrong_characters	Headword	missed	يەلگىن	يەلكىن	crosscheck	no
+D_36328	811_col3.png	wrong_characters	Sub-entries	missed	يەلىنىش	يەملىنىش	manual_audit	no
+D_36335	812_col1.png	wrong_characters	Headword	missed	يەنمۇ	يەنىمۇ	crosscheck	no
+D_36425	814_col1.png	wrong_characters	Sub-entries	missed	يوقنىك ئورنىدا	يوقنىڭ ئورنىدا	crosscheck	no
+D_36452	815_col1.png	wrong_characters	Sub-entries	missed	يولماق	يولىماق	crosscheck	no
+D_36553	816_col3.png	wrong_characters	Sub-entries	missed	يۇقۇمسىزلنىش	يۇقۇمسىزلىنىش	manual_audit	no
+D_36560	817_col1.png	wrong_characters	Sub-entries	missed	يۇقىرى ئۆسۇم	يۇقىرى ئۆسۈم	manual_audit	no
+D_36569	817_col2.png	wrong_characters	Sub-entries	missed	يۇڭدىقىش	يۇڭدىتىش	manual_audit	no
+D_36730	821_col1.png	wrong_characters	Headword	missed	يۆمەلا _	يۆمەل _	crosscheck	no
+D_36731	821_col1.png	wrong_characters	Headword	missed	يۆنەلا _	يۆنەل _	crosscheck	no
+D_36750	821_col3.png	wrong_characters	Sub-entries	missed	يۈرەك ئورنىغا چۈشەك	يۈرەك ئورنىغا چۈشمەك	crosscheck	yes
+D_36854	825_col1.png	wrong_characters	Sub-entries	missed	يۈگۈرۈش يولى-	يۈگۈرۈش يولى	crosscheck	no
+D_36869	825_col2.png	wrong_characters	Headword	missed	يېپەكلىمەك	يېپەڭلىمەك	crosscheck	no
+D_36880	825_col3.png	wrong_characters	Headword	missed	يېپىشق	يېپىشىق	crosscheck	no
+D_36883	826_col1.png	wrong_characters	Headword	missed	يېپىلا _	يېپىل _	crosscheck	no
+D_36896	826_col2.png	wrong_characters	Sub-entries	missed	يېتەكلەمەك	يېتەكلىمەك	crosscheck	no
+D_36902	826_col2.png	wrong_characters	Headword	missed	يېتوك	يېتۈك	crosscheck	no
+D_36913	826_col3.png	wrong_characters	Sub-entries	missed	يېتىشمەسلىك ئىقتىسادىشۇناسلىقى	يېتىشمەسلىك ئىقتىسادشۇناسلىقى	crosscheck	no
+D_36926	827_col1.png	wrong_characters	Sub-entries	missed	يېتىمسىرەمەك	يېتىمسىرىمەك	crosscheck	no
+D_36940	827_col2.png	wrong_characters	Sub-entries	missed	يېرىم ھوششىزلىق	يېرىم ھوشسىزلىق	manual_audit	no
+D_36948	828_col1.png	wrong_characters	Sub-entries	missed	يېزا ئىگىلىك ئىقتىسادشۇ - ناسلىقى	يېزا ئىگىلىك ئىقتىسادشۇناسلىقى	manual_audit	yes
+D_36948	828_col1.png	wrong_characters	Sub-entries	missed	يېزا ئىگىلىك ماشىنا - سايما - لىرى	يېزا ئىگىلىك ماشىنا - سايمانلىرى	manual_audit	yes
+D_36948	828_col1.png	wrong_characters	Sub-entries	missed	يېزا ئىگىلىكىنى ئىپلىكتىرلەش - تۇرۇش	يېزا ئىگىلىكىنى ئېلېكتىرلەشتۇرۇش	manual_audit	yes
+D_36964	828_col3.png	wrong_characters	Headword	missed	يېزىلا _	يېزىل _	crosscheck	no
+D_36966	828_col3.png	wrong_characters	Sub-entries	missed	يېسسى تۇمشۇق قارا باش قوتار	يېسسى تۇمشۇق قارا باش قوتان	manual_audit	yes
+D_36981	829_col1.png	wrong_characters	Sub-entries	missed	يېشىل پالپۇز	يېشىل يالپۇز	crosscheck	no
+D_36989	829_col2.png	wrong_characters	Headword	missed	يېشىندۇر _	يېشىندۈر _	crosscheck	no
+D_36989	829_col2.png	wrong_characters	Sub-entries	missed	يېشىندۇرمەك	يېشىندۈرمەك	crosscheck	no
+D_36989	829_col2.png	wrong_characters	Sub-entries	missed	يېشىندۇرۇش	يېشىندۈرۈش	crosscheck	no
+D_36990	829_col2.png	wrong_characters	Headword	missed	يېشىندۇرۇل _	يېشىندۈرۈل _	crosscheck	no
+D_36990	829_col2.png	wrong_characters	Sub-entries	missed	يېشىندۇرۇلمەك	يېشىندۈرۈلمەك	crosscheck	no
+D_36990	829_col2.png	wrong_characters	Sub-entries	missed	يېشىندۇرۇلۇش	يېشىندۈرۈلۈش	crosscheck	no
+D_36991	829_col2.png	wrong_characters	Headword	missed	يېشىننىش _	يېشىنىش _	crosscheck	no
+D_36991	829_col2.png	wrong_characters	Sub-entries	missed	يېشىننىشمەك	يېشىنىشمەك	crosscheck	no
+D_36991	829_col2.png	wrong_characters	Sub-entries	missed	يېشىننىشىش	يېشىنىشىش	crosscheck	no
+D_36993	829_col2.png	wrong_characters	Sub-entries	missed	يېغىرغا تۈز سەپمەك	يېغىرىغا تۇز سەپمەك	crosscheck	no
+D_36993	829_col2.png	wrong_characters	Sub-entries	missed	يېغىرغا تەگمەك	يېغىرىغا تەگمەك	crosscheck	no
+D_36993	829_col2.png	wrong_characters	Sub-entries	missed	يېغىرنى ئاچماق	يېغىرىنى ئاچماق	crosscheck	no
+D_36993	829_col2.png	wrong_characters	Sub-entries	missed	يېغىرنى تاتىلىماق	يېغىرىنى تاتىلىماق	crosscheck	no
+D_36993	829_col2.png	wrong_characters	Sub-entries	missed	يېغىرنى ياپماق	يېغىرىنى ياپماق	crosscheck	no
+D_36996	829_col3.png	wrong_characters	Headword	missed	يېغلىق	يېغىلىق	crosscheck	no
+D_37002	829_col3.png	wrong_characters	Headword	missed	يېقىلا _	يېقىل _	crosscheck	no
+D_37033	830_col2.png	wrong_characters	Sub-entries	missed	يېڭى كانتىزىم	يېڭى كانتىزم	manual_audit	no
+D_37033	830_col2.png	wrong_characters	Sub-entries	missed	يېڭى مېخانىزىم	يېڭى مېخانىزم	crosscheck	no
+D_37033	830_col2.png	wrong_characters	Sub-entries	missed	يېڭى ھاياتلىق نەزەرىيىسى	يېڭى ھاياتلىق نەزەرىيەسى	manual_audit	no
+D_37038	830_col3.png	wrong_characters	Sub-entries	missed	يېڭىلىمەك	يېڭىلمەك	crosscheck	no
+D_37085	831_col3.png	wrong_characters	Sub-entries	missed	يېنىك بەتون	يېنىك بېتون	crosscheck	yes
+D_37085	831_col3.png	wrong_characters	Sub-entries	missed	يېنىك مۇتال	يېنىك مېتال	crosscheck	yes
+D_37085	831_col3.png	wrong_characters	Sub-entries	missed	يېنىك نىفىت	يېنىك نېفىت	manual_audit	yes
+D_37114	832_col3.png	wrong_characters	Headword	missed	يىپەز	يىپبەز	crosscheck	no
+D_37164	834_col1.png	wrong_characters	Sub-entries	missed	يىرىكلەشمىش	يىرىكلىشىش	manual_audit	no
+D_37218	835_col1.png	wrong_characters	Sub-entries	missed	يىغىلىشۇش	يىغىلىشىش	crosscheck	no
+D_37233	835_col2.png	wrong_characters	Headword	missed	يىقت _	يىقىت _	manual_audit	no
+D_37247	835_col3.png	wrong_characters	Sub-entries	missed	يىگلەمەك	يىگلىمەك	crosscheck	no
+D_37285	836_col2.png	wrong_characters	Sub-entries	missed	يىلتىز بېخى	يىلتىز بىخى	crosscheck	no
+D_37289	836_col3.png	wrong_characters	Sub-entries	missed	يىلتىزلىق بۆۋانە	يىلتىزلىق بۇۋانە	crosscheck	no
+D_37426	606_col1.png	wrong_characters	Headword	missed	ماددىيلاش ـ	ماددىيلاش _	manual_audit	no
+D_37441	667_col1.png	wrong_characters	Headword	missed	قابسىز	نىقابسىز	crosscheck	no
+D_37443	682_col1.png	wrong_characters	Headword	missed	ھودگىن	ھودكىن	crosscheck	no
+D_37443	682_col1.png	wrong_characters	Sub-entries	missed	ھودگىن كېسەللىكى	ھودكىن كېسەللىكى	crosscheck	no
+D_37475	038_col1.png	missing_headword	Headword	missed		ئالۋانكەش = ئالۋانچى	manual_audit	no
+D_37477	040_col1.png	missing_headword	Headword	missed		ئامماننىيە	manual_audit	no
+D_37481	069_col1.png	missing_headword	Headword	missed		باببىت	manual_audit	no
+D_37483	093_col1.png	missing_headword	Headword	missed		بويتاسما	manual_audit	no
+D_37484	093_col1.png	missing_headword	Headword	missed		بويتاق	manual_audit	no
+D_37485	093_col1.png	missing_headword	Headword	missed		بويتاقچىلىق	manual_audit	no
+D_37486	093_col1.png	missing_headword	Headword	missed		بويتاقلىق	manual_audit	no
+D_37499	241_col2.png	missing_headword	Headword	missed		جارتتىدە	manual_audit	no
+D_37500	241_col2.png	missing_headword	Headword	missed		جارت - جارت	manual_audit	no
+D_37501	241_col2.png	missing_headword	Headword	missed		جارت - جۇرت	manual_audit	no
+D_37503	247_col3.png	missing_headword	Headword	missed		جەبىر - زۇلۇملۇق	manual_audit	no
+D_37506	289_col2.png	missing_headword	Headword	missed		چىقۇقئوتى	manual_audit	no
+D_37509	356_col3.png	missing_headword	Headword	missed		زېمىندارلىق	manual_audit	no
+D_37510	365_col1.png	missing_headword	Headword	missed		سازلىقشۇناسلىق	manual_audit	no
+D_37511	550_col2.png	missing_headword	Headword	missed		كۆشۈكلۈك	manual_audit	no
+D_37512	597_col2.png	missing_headword	Headword	missed		لەڭگەرچۆپ	manual_audit	no
+D_37513	597_col2.png	missing_headword	Headword	missed		لەڭگەرچى	manual_audit	no
+D_37514	635_col1.png	missing_headword	Headword	missed		مۇشك - ئەنبەر	manual_audit	no
+D_37515	635_col1.png	missing_headword	Headword	missed		مۇغەمبەرلەرچە	manual_audit	no
+D_37516	635_col1.png	missing_headword	Headword	missed		مۇغەمبەرلىك	manual_audit	no
+D_37531	788_col3.png	missing_headword	Headword	missed		ئىندېن	manual_audit	no
