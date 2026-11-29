@@ -41,7 +41,7 @@ why a few sub-entry rows have a `parent_id` that does not appear in this file.
 
 It will grow. The 2009 imla dictionary has no etymology column, so its
 transliterations cannot be found systematically — only by cross-reference
-against the 2011 dictionary or one at a time during the ongoing audit. Its 312
+against the 2011 dictionary or one at a time during the audit. Its 312
 removals are the least complete of the three works.
 
 Entries can also move the other way. A removal is a judgment about whether a
