@@ -44,6 +44,7 @@ could not see.
 
 ### Added
 - `audit/gemini_recall.tsv` — every error the model missed in the 2009 dictionary (1,628 rows), now that every entry has been checked by hand. The README benchmark section gains a recall table: the model found 61.4% of the real spelling errors (2,470 of 4,021), 95.3% of the text in the wrong column and 58.0% of the skipped headwords. Method, exclusions and a reproduction snippet in `audit/README.md`.
+- `audit/gheyret_crosscheck.tsv` — the 2009 list cross-checked against Gheyret's independent digitization ([gheyret/imlalughet](https://github.com/gheyret/imlalughet)): 1,357 differences, each resolved against the scan. 743 OCR errors corrected (269 in rows already marked verified), 162 misprints corrected, 320 errors in the other list, 117 genuine variants kept as printed, 15 alignment artefacts. Ten of these resolutions were revised in 1.4.0.
 
 ### Changed (audit data)
 - `audit/gheyret_crosscheck.tsv` — revised after the full audit. Ten resolutions changed: `D_11468` and `D_19202` his_wrong → his_normalized; `D_23197` print_error → variant (both forms are printed headwords); `D_26974` ours_wrong → era_form; `D_25748` ours_wrong → print_error; `D_20862` and `D_28918` ours_wrong → misaligned; `D_22124`, `D_33321` and `D_18615` his_wrong → ours_wrong. Totals are now 742 ours_wrong, 315 his_wrong, 162 print_error, 92 his_normalized, 20 variant, 9 era_form, 17 misaligned. `published_form` follows the audited list, and a working note published by mistake on `D_29112` was removed.
