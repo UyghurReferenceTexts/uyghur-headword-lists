@@ -159,7 +159,7 @@ for c in ("split_parenthetical", "wrong_characters", "missing_headword"):
 
 Headwords and sub-entries that are misspelled in the printed book itself, not by OCR. Each was
 confirmed against the scan during the audit. The published lists use
-`correct_form`. 167 rows in the 2009 dictionary are sub-entries; the note
+`correct_form`. 165 rows in the 2009 dictionary are sub-entries; the note
 column says so.
 
 | column | meaning |
