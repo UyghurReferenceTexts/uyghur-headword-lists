@@ -1,20 +1,22 @@
 # Audit data
 
-The raw data behind the OCR audit benchmark in the root README, and the record
-of the cross-check against an independent digitization of the 2009 dictionary.
+The raw data behind the OCR audit benchmark in the root README, the record
+of the cross-check against an independent digitization of the 2009 dictionary,
+and the spellings on which the 2009 and 2011 dictionaries disagree.
 Every figure in those sections can be recomputed from these files.
 
 | file | rows | contents |
 |---|---:|---|
 | `gemini_audit.tsv` | 16,149 | every correction proposed during the audit, with the native speaker's verdict |
-| `print_errors.tsv` | 238 | misprints in the printed dictionaries themselves |
+| `print_errors.tsv` | 242 | misprints in the printed dictionaries themselves |
 | `gheyret_crosscheck.tsv` | 1,357 | the 2009 dictionary compared with an independent digitization, each difference resolved against the scan |
 | `gemini_recall.tsv` | 1,628 | 2009 dictionary: every error the model missed, for the recall figures |
+| `spelling_2009_vs_2011.tsv` | 200 | words the 2009 and 2011 dictionaries both print correctly, but spell differently |
 
 `gemini_audit.tsv` and `print_errors.tsv` are generated from the dictionary
 workbooks by `export_audit.py` and are not edited by hand.
-`gheyret_crosscheck.tsv` and `gemini_recall.tsv` are exported by hand from
-review workbooks; no script regenerates them.
+`gheyret_crosscheck.tsv`, `gemini_recall.tsv` and `spelling_2009_vs_2011.tsv`
+are exported by hand from review workbooks; no script regenerates them.
 
 ## How the audit worked
 
@@ -157,7 +159,7 @@ for c in ("split_parenthetical", "wrong_characters", "missing_headword"):
 
 Headwords and sub-entries that are misspelled in the printed book itself, not by OCR. Each was
 confirmed against the scan during the audit. The published lists use
-`correct_form`. 165 rows in the 2009 dictionary are sub-entries; the note
+`correct_form`. 167 rows in the 2009 dictionary are sub-entries; the note
 column says so.
 
 | column | meaning |
@@ -169,8 +171,8 @@ column says so.
 | `source_page` | the scanned column image |
 | `note` | reviewer's note, where one was made |
 
-These 238 rows are in the 2009 dictionary (190), the 1990s dictionary (43),
-2011 volume 1 (1), and 2011 volume 2 (4). The 1990s rows are in volume 1 (23),
+These 242 rows are in the 2009 dictionary (192), the 1990s dictionary (43),
+2011 volume 1 (3), and 2011 volume 2 (4). The 1990s rows are in volume 1 (23),
 volume 3 (4), volume 4 (5), volume 5 (2), and volume 6 (9). 1990s volume 2
 has none.
 
@@ -193,11 +195,13 @@ The comparison was made on 2026-10-25 and applied on 2026-10-29 (v1.3.4).
 `row_id`, `source_page` and `status_v1_at_check` describe the list as it stood
 then; `published_form` is the spelling in the current list.
 
-**Revised once, in v1.4.0.** The full manual audit of the 2009 list, finished
-in November 2026, re-read every entry against the scan and overturned ten of
-the original resolutions. Each of those rows ends its `note` with "Resolution
-changed from … in v1.4.0"; the list is in `CHANGELOG.md`. The file will change
-again only if a later audit round finds another error in it.
+**Revised in v1.4.0 and v1.4.1.** The full manual audit of the 2009 list,
+finished in November 2026, re-read every entry against the scan and overturned
+ten of the original resolutions. The comparison of the 2011 dictionary with
+2009 (v1.4.1) overturned two more. Each of those rows ends its `note` with
+"Resolution changed from … in v1.4.0" or "… in v1.4.1"; the list is in
+`CHANGELOG.md`. The file changes only when a later audit finds another error
+in it.
 
 | column               | meaning                                                      |
 | -------------------- | ------------------------------------------------------------ |
@@ -214,8 +218,8 @@ again only if a later audit round finds another error in it.
 | code             | meaning                                                      | entries |
 | ---------------- | ------------------------------------------------------------ | ------: |
 | `ours_wrong`     | OCR misread the page; corrected (in two rows both spellings were wrong: `note` says so, `published_form` has the scan form) |     742 |
-| `his_wrong`      | the scan supports our spelling; Gheyret's list has an error  |     315 |
-| `print_error`    | the printed book is wrong; corrected and listed in `print_errors.tsv` |     162 |
+| `his_wrong`      | the scan supports our spelling; Gheyret's list has an error  |     313 |
+| `print_error`    | the printed book is wrong; corrected and listed in `print_errors.tsv` |     164 |
 | `his_normalized` | Gheyret follows a spelling rule or another dictionary; the print is kept |      92 |
 | `variant`        | both spellings are headwords in the 2011 or 1990s dictionary |      20 |
 | `era_form`       | a deliberate older spelling; 2011 differs ("2011 form: …" in `note`) |       9 |
@@ -233,7 +237,9 @@ again only if a later audit round finds another error in it.
   list (v1.4.0) covered those too.
 - A comparison is only as good as its review. The manual audit found ten
   resolutions here that were wrong: two pairing errors, three rows coded the
-  wrong way round, and five whose code did not fit the evidence.
+  wrong way round, and five whose code did not fit the evidence. Comparing
+  the 2011 dictionary found two more: a misprint the 2009 book repeats in two
+  entries (ئاليومىن for ئاليۇمىن), first taken for an error in Gheyret's list.
 - 121 differences (0.15% of all entries) are real spelling disagreements, not
   errors. They are documented rather than forced into one form: the print is
   kept, and the other form is in `note` so that
@@ -252,6 +258,50 @@ spelling reform has the same categories:
 | French       | événement / évènement  | the 1990 revision allowed the second                      | `his_normalized` |
 | Dutch        | pannekoek / pannenkoek | 1995 reform                                               | `era_form`       |
 
+## `spelling_2009_vs_2011.tsv`
+
+The 2009 imla dictionary and the 2011 explanatory dictionary come from the same
+standard, two years apart, yet they sometimes spell the same word differently.
+During the audit of the 2011 dictionary, each 2011 headword was compared with
+the same word in the fully audited 2009 list. This file lists the pairs where
+**both books print their own form exactly as given here**: the difference is
+in the books, not in our transcription.
+
+These are not counted as misprints. A form goes to `print_errors.tsv` only when
+the book contradicts itself (in its own definitions, sub-entries or other
+headwords). Where two books disagree, either may be following a later decision,
+a different editor, or an accepted variant, as with colour / color. Both lists
+keep their printed form; this file records the disagreement so that no one has
+to pick one silently.
+
+| column | meaning |
+|---|---|
+| `row_id_2011`, `form_2011`, `source_page_2011` | the entry in the 2011 list, as printed |
+| `row_id_2009`, `form_2009`, `source_page_2009` | the same word in the 2009 list, as printed |
+| `difference` | what changes from the 2009 form to the 2011 form, e.g. `ۇ → و`, `ى dropped`, `two words in 2009, one in 2011` |
+| `code` | `undecided`, or `variant` / `era_form` as in `gheyret_crosscheck.tsv` |
+| `note` | evidence, where there is any beyond the two prints |
+
+Forms are given without cross-references (`← …`), homonym numbers and the
+2009 possessive in parentheses, and with spaces around hyphens.
+
+**Most pairs are still `undecided` (199 of 200).** Deciding *why* two books
+differ needs more evidence than the scan: the 2009 spelling rules, the 1990s
+dictionary, usage elsewhere. Recording the pair comes first; the code is filled
+in as that evidence is checked, and each change is listed in `CHANGELOG.md`.
+
+The differences fall into a few recurring kinds (2011 form first): one word or two (قاپاقكاللا /
+قاپاق كاللا), an extra ى in a consonant cluster (ئامپلىتۇدا / ئامپىلىتۇدا), و or
+ۇ in a loanword (پىليونكا / پىليۇنكا), ى or ې in a loanword (تونىل / تونېل),
+final ب or پ in an Arabic-origin word (بىتاب / بىتاپ). Where a kind recurs
+across many words it is likely an editorial decision rather than chance, and a
+rule for
+[uyghur-normalizer](https://github.com/UyghurReferenceTexts/uyghur-normalizer)
+rather than a word list.
+
+The 9 `era_form` rows of `gheyret_crosscheck.tsv` are the same kind of
+2009-versus-2011 difference, found earlier from the 2009 side.
+
 ## This is a snapshot
 
 `row_id` and `image` refer to the lists as they stood at audit time. Rows the
@@ -264,4 +314,5 @@ The scanned images themselves are not published; filenames are given so that
 anyone with access to the printed volumes can find the column in question.
 
 `gheyret_crosscheck.tsv` is not regenerated by any script. It was revised by
-hand once, in v1.4.0 (see above).
+hand in v1.4.0 and v1.4.1 (see above). `spelling_2009_vs_2011.tsv` will be
+revised as its codes are decided.

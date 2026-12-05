@@ -4,7 +4,7 @@ D_00302	headword	verified	007_col1.png	ئاچبېقىن	ئاچبىقىن	print_e
 D_00499	headword	verified	012_col1.png	ئاراتۈرۈك	ئاراتۈرك	his_wrong	ئاراتۈرۈك	
 D_00744	headword	verified	016_col3.png	ئارىلاشتۇرۇش	ئارىلاشتۇرۇش _	ours_wrong	ئارىلاشتۇرۇش _	
 D_00961	headword	verified	022_col2.png	ئاسماق - تاسماق	ئاسماق-ئاسماق	his_wrong	ئاسماق - تاسماق	
-D_01642	headword	verified	039_col1.png	ئاليومىن	ئاليۇمىن	his_wrong	ئاليومىن	
+D_01642	headword	verified	039_col1.png	ئاليومىن	ئاليۇمىن	print_error	ئاليۇمىن	print_error: scan shows ئاليومىن, but 2009's own sub-entry has ئاليۇمىن قەغەز (D_01642). 2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Resolution changed from his_wrong in v1.4.1.
 D_02193	headword	verified	051_col3.png	ئەتۋركە	ئەتۋىركە	ours_wrong	ئەتۋىركە	
 D_02286	headword	verified	053_col3.png	ئەدەپ - ئىنساپ	ئەدەپ-ئىنساب	his_wrong	ئەدەپ - ئىنساپ	
 D_02306	headword	verified	054_col1.png	ئەر²	ئەر÷	his_wrong	ئەر²	
@@ -131,7 +131,7 @@ D_15354	headword	verified	331_col3.png	دېمۇدۇلياتور	دېمودۇلي
 D_15365	headword	verified	332_col1.png	دېمىفىزا	دېمىغىزا	print_error	دېمىغىزا	print_error: scan shows دېمىفىزا; print form found nowhere; 2011 headword (D01-16297 h) and 1990s headword (D90-3-01725 h) have Gheyret's form.
 D_15446	headword	verified	333_col3.png	دىزېنتېرىيە	دىزىنتېرىيە	ours_wrong	دىزىنتېرىيە	
 D_15466	headword	verified	334_col1.png	دىففراكسىيە	دىفراكسىيە	print_error	دىفراكسىيە	print_error: scan shows دىففراكسىيە. 2009 prints دىففراكسىيە throughout entry D_15466 (headword and all five sub-entries on the scan), but writes دىفراكسىيەسى with one ف elsewhere (D_05478, D_22250, D_33929) and has the neighbouring headword دىفراكتومېتىر (D_15465). 2011 (D01-16405 h) and 1990s (D90-6-05461 d, D90-6-06626 d) have دىفراكسىيە.
-D_15935	headword	verified	343_col3.png	رو = ئاليومىن	رو = ئاليۇمىن	his_wrong	رو = ئاليومىن	
+D_15935	headword	verified	343_col3.png	رو = ئاليومىن	رو = ئاليۇمىن	print_error	رو = ئاليۇمىن	print_error: scan shows رو = ئاليومىن, the same misprint as the headword D_01642; 2009's own sub-entry has ئاليۇمىن قەغەز (D_01642). 2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Resolution changed from his_wrong in v1.4.1.
 D_37376	headword	verified	345_col1.png	روياپ	رويال	his_wrong	روياپ	
 D_16167	headword	verified	348_col1.png	رىقابەتلەشتۈرۈش	رىقابەتلەشتۈرۈش _	ours_wrong	رىقابەتلەشتۈرۈش _	
 D_16168	headword	verified	348_col1.png	رىقابەتلەشتۈرۈل	رىقابەتلەشتۈرۈل _	ours_wrong	رىقابەتلەشتۈرۈل _	
@@ -347,7 +347,7 @@ D_26873	headword	unverified	594_col2.png	لالو	لالۇ	print_error	لالۇ	
 D_26881	headword	unverified	594_col3.png	لاماركىزم	لامارگىزم	his_wrong	لاماركىزم	
 D_26882	headword	unverified	594_col3.png	لامپا	لامبا	ours_wrong	لامبا	
 D_26965	headword	unverified	596_col1.png	لەپەڭشە _	لەپەڭشى _	ours_wrong	لەپەڭشى _	
-D_26974	headword	unverified	596_col2.png	لەپشىرىن	لەپشېرىن	era_form	لەپشىرىن	era_form: scan shows لەپشىرىن, exactly as the 1990s headword D90-4-09830 (dialect word). Kept as printed. Rule-based 2011 form: لەپشېرىن (2011 has no entry; its شېرىن D01-20749 says the first syllable takes ې). Resolution changed from ours_wrong in v1.4.0, after the full manual audit.
+D_26974	headword	unverified	596_col2.png	لەپشىرىن	لەپشېرىن	era_form	لەپشىرىن	era_form: scan shows لەپشىرىن, exactly as the 1990s headword D90-4-09830 (dialect word). Kept as printed. 2011 prints لەپشىېرىن (D02-18856), with ى followed by ې, which Uyghur spelling does not allow; its شېرىن (D01-20749) suggests the intended 2011 form is لەپشېرىن. Resolution changed from ours_wrong in v1.4.0, after the full manual audit; note updated in v1.4.1 (2011 entry found). See audit/spelling_2009_vs_2011.tsv.
 D_27034	headword	unverified	597_col2.png	لەڭگىدە	لەڭڭىدە	ours_wrong	لەڭڭىدە	
 D_27041	headword	unverified	597_col2.png	لەلەڭشە _	لەلەڭشى _	ours_wrong	لەلەڭشى _	
 D_27051	headword	unverified	597_col3.png	لەنەتلە _	لەنەتلەن _	ours_wrong	لەنەتلەن _	
