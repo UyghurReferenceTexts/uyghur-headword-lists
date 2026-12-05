@@ -14,7 +14,7 @@ published in its original spelling, not normalized to this standard.
 | | |
 |---|---|
 | headwords | 37,963 |
-| sub-entries | 43,317 |
+| sub-entries | 43,316 |
 | verified against scans | 37,963 |
 | excluded as Chinese transliterations | 312 |
 <!-- stats:end -->
