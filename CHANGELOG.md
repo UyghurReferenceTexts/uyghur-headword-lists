@@ -37,7 +37,7 @@ are kept as printed and the pair is recorded.
 - `izahliq_lughet_2011_v2` — 105 entries corrected, 5 headwords added, 2 removed, 747 newly verified.
 
 ### Corrected by hand
-* `imla_lughiti_2009` — 1 OCR misspellings corrected by hand (0 headwords, 1 sub-entry); 2 misprints of the printed book corrected (listed in `audit/print_errors.tsv`); 1 entry removed.
+* `imla_lughiti_2009` — 1 OCR misspellings corrected by hand (a sub-entry); 2 misprints of the printed book corrected (listed in `audit/print_errors.tsv`); 1 entry removed.
 
 ### Added
 
