@@ -20,6 +20,34 @@ that row was deleted, not renumbered.
 
 ## [Unreleased]
 
+## [1.4.1] — 2026-12-05
+
+226 entries corrected, 40 headwords added, 6 removed, 2,274 newly verified.
+
+The manual audit of the 2011 explanatory dictionary has begun. As a first pass,
+every 2011 headword was compared with the same word in the fully audited 2009
+list, in both volumes. Where they differed, the scan decided: OCR errors in the
+2011 list were corrected, and misprints of the 2011 book are listed in
+`audit/print_errors.tsv`. Where both books print their own form correctly, both
+are kept as printed and the pair is recorded.
+
+### Changed
+- `imla_lughiti_2009` — 2 entries corrected, 1 sub-entries removed.
+- `izahliq_lughet_2011_v1` — 119 entries corrected, 35 headwords added, 4 removed, 1,527 newly verified.
+- `izahliq_lughet_2011_v2` — 105 entries corrected, 5 headwords added, 2 removed, 747 newly verified.
+
+### Corrected by hand
+* `imla_lughiti_2009` — 1 OCR misspellings corrected by hand (0 headwords, 1 sub-entries); 2 misprints of the printed book corrected (listed in `audit/print_errors.tsv`); 1 entries removed.
+
+### Added
+
+- `audit/spelling_2009_vs_2011.tsv` — 200 words that the 2009 and 2011 dictionaries both print correctly but spell differently (184 found as both matching their scans, 15 that differ only in spacing or a hyphen, such as قاپاقنوچى / قاپاق نوچى, and 1 pending). Not counted as misprints: a form is a misprint only when the book contradicts itself. Most are coded `undecided` for now; see `audit/README.md`.
+
+### Changed (audit data)
+
+- `audit/gheyret_crosscheck.tsv` — `D_01642` and `D_15935` his_wrong → print_error: 2009 prints ئاليومىن, but its own sub-entry has ئاليۇمىن قەغەز. Found through the 2011 comparison. The note on `D_26974` now records the 2011 entry `D02-18856`. Totals: 742 ours_wrong, 313 his_wrong, 164 print_error, 92 his_normalized, 20 variant, 9 era_form, 17 misaligned.
+- `audit/print_errors.tsv` — 2009: `D_01642` and `D_15935` added. 2011 v1: `D01-00297` removed (2011 prints ئاچبىقىن correctly; the misprint is 2009's, already listed under `D_00302`), and `D01-00633`, `D01-20616`, `D01-21213` added.
+
 ## [1.4.0] — 2026-11-28
 
 136 entries corrected, 20 headwords added, 3 removed, 33,988 newly verified.

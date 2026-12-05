@@ -4,7 +4,7 @@ Open, machine-readable headword lists extracted from three printed Uyghur
 dictionaries, released as plain TSV under CC BY 4.0.
 
 <!-- stats:headline -->
-**131,748 written forms** and **48,146 sub-entry phrases**, each traceable to
+**131,782 written forms** and **48,145 sub-entry phrases**, each traceable to
 the scanned column it came from.
 <!-- stats:end -->
 
@@ -61,8 +61,11 @@ them, a `_subentries.tsv`.
 **Orthography differs by source.** The 2009 imla dictionary and the 2011
 explanatory dictionary follow the 2009 orthographic standard. The six 1990s
 volumes predate it and are published in their original spelling, not
-normalized, so the same word can appear in two spellings across works. Filter
-by directory if you need one standard only. To bring the 1990s spellings, or
+normalized, so the same word can appear in two spellings across works. Even
+the 2009 and 2011 dictionaries sometimes disagree; both are published as
+printed, and the pairs are listed in
+[`audit/spelling_2009_vs_2011.tsv`](audit/README.md). Filter by directory if
+you need one standard only. To bring the 1990s spellings, or
 other Uyghur text, into the 2009 standard, use
 [uyghur-normalizer](https://github.com/UyghurReferenceTexts/uyghur-normalizer).
 
@@ -107,10 +110,10 @@ orthography, not of senses.
 <!-- stats:coverage -->
 | work | headwords | sub-entries | verified | excluded |
 |---|---|---|---|---|
-| [Imla Lughiti 2009](data/imla_lughiti_2009/) | 37,963 | 43,317 | 37,963 | 312 |
+| [Imla Lughiti 2009](data/imla_lughiti_2009/) | 37,963 | 43,316 | 37,963 | 312 |
 | [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 53,792 | 4,829 | 10,849 | 443 |
-| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 39,993 | 0 | 8,390 | 350 |
-| **total** | **131,748** | **48,146** | **57,202** | **1,105** |
+| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 40,027 | 0 | 10,698 | 350 |
+| **total** | **131,782** | **48,145** | **59,510** | **1,105** |
 <!-- stats:end -->
 
 Counts are **after** the exclusions described above; the *excluded* column shows
@@ -153,7 +156,7 @@ the most correct data.
 - *blank* — the entry was added after round 1 had already passed that page.
 
 <!-- stats:verified -->
-Currently **57,202 of 131,748 forms (43.4%) are verified**.
+Currently **59,510 of 131,782 forms (45.2%) are verified**.
 <!-- stats:end -->
 
  When round 2 begins, a
@@ -166,15 +169,15 @@ its last non-empty `status_vN` column.**
 The 2009 list was compared with Gheyret's independent digitization of the
 same dictionary ([gheyret/imlalughet](https://github.com/gheyret/imlalughet)).
 Of 80,864 entries, 1,357 (1.7%) differed; each was resolved against the scan.
-742 were our OCR errors (now corrected), 315 were errors in the other list,
-162 were misprints in the book itself (corrected, see
+742 were our OCR errors (now corrected), 313 were errors in the other list,
+164 were misprints in the book itself (corrected, see
 [`audit/print_errors.tsv`](audit/print_errors.tsv)), 121 are genuine spelling
 variants kept as printed, and 17 were alignment artefacts. 269 of our errors
 were in rows already marked `verified`: a single human pass misses things,
 which is why a second, independent source is worth having. Errors that both
 digitizations share cannot show up in such a comparison; the full manual audit
-of the 2009 list (v1.4.0) covered those, and also corrected ten of the
-cross-check's own resolutions. Details in [`audit/README.md`](audit/README.md).
+of the 2009 list (v1.4.0) covered those, and it and the 2011 comparison
+(v1.4.1) corrected twelve of the cross-check's own resolutions. Details in [`audit/README.md`](audit/README.md).
 
 ### Known limitations
 
