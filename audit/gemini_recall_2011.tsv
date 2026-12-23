@@ -1,0 +1,694 @@
+dictionary	row_id	source_page	class	field	outcome	before	after	found_by	gemini_flagged
+izahliq_lughet_2011_v1	D01-01317	046_1R.png	wrong_characters	Headword	missed	ئالا - قورار	ئالا - قۇرار	manual_audit	no
+izahliq_lughet_2011_v1	D01-01347	047_1R.png	wrong_characters	Headword	missed	ئالايلوق	ئالايلۇق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-01348	047_1R.png	wrong_characters	Headword	accepted_overturned	ئالايلى ← ئالايىلوق	ئالايلى ← ئالايلوق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-01457	050_1R.png	wrong_characters	Headword	missed	ئالغو - بەرگۈ	ئالغۇ - بەرگۈ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-01477	051_1R.png	wrong_characters	Headword	found_rejected_round1	ئالڭىرات	ئالگىرات	manual_audit	yes
+izahliq_lughet_2011_v1	D01-01933	065_2L.png	wrong_characters	Headword	missed	ئايرىمچىلىق	ئايرىمىچىلىق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-02323	079_1R.png	wrong_characters	Headword	missed	ئەرسەرتمەك	ئەرسىرەتمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-02324	079_1R.png	wrong_characters	Headword	missed	ئەرسەرشمەك	ئەرسىرەشمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-02412	082_2L.png	wrong_characters	Headword	missed	ئەزەم	ئەزىم	comparison_2009	no
+izahliq_lughet_2011_v1	D01-02676	091_2L.png	wrong_characters	Headword	missed	ئەلەس-بولەس	ئەلەس-بۈلەس	manual_audit	no
+izahliq_lughet_2011_v1	D01-02721	093_1R.png	wrong_characters	Headword	accepted_overturned	ئەللەيشەمەك	ئەللەيلەشمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-02721	093_1R.png	wrong_characters	Headword	missed	ئەللەيلەشمەك	ئەللەشمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-02750	094_1R.png	wrong_characters	Headword	accepted_overturned	ئەل - ئۇلۇس	ئەل - ئولۇس	manual_audit	yes
+izahliq_lughet_2011_v1	D01-02812	095_2L.png	wrong_characters	Headword	missed	ئەمسور	ئەمسۈر	manual_audit	no
+izahliq_lughet_2011_v1	D01-02816	095_2L.png	wrong_characters	Headword	missed	ئەمگەك ۋاستىلىرى	ئەمگەك ۋاسىتىلىرى	manual_audit	no
+izahliq_lughet_2011_v1	D01-02872	097_2L.png	wrong_characters	Headword	missed	ئەنجان	ئەنجان پاختىكى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-03086	105_1R.png	wrong_characters	Headword	missed	باتستراتسىن	باتسىتراتسىن	manual_audit	no
+izahliq_lughet_2011_v1	D01-03232	109_1R.png	wrong_characters	Headword	missed	بازار چاققانلىق	بازار چاققاننىڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-03307	112_2L.png	wrong_characters	Headword	missed	باسق	باسىق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-03339	113_2L.png	wrong_characters	Headword	missed	باش ئون	باش ئۇن	manual_audit	no
+izahliq_lughet_2011_v1	D01-03363	114_2L.png	wrong_characters	Headword	missed	باشاقسمان گۈل رېتى	باشاقسىمان گۈل رېتى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-03381	115_1R.png	wrong_characters	Headword	missed	باشتۇغلۇق	باشتۇڭلۇق	manual_audit	no
+izahliq_lughet_2011_v1	D01-03484	118_2L.png	wrong_order	Headword	found_rejected_round1	باغۋارانلاشماق	باغۋارانلاشتۇرماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-03486	118_2L.png	wrong_order	Headword	found_rejected_round1	باغۋارانلاشتۇرماق	باغۋارانلاشماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-03495	118_2L.png	wrong_characters	Headword	missed	باغىرتىق	باغىرتاق	manual_audit	no
+izahliq_lughet_2011_v1	D01-03541	120_2L.png	truncated_arrow_equals	Headword	missed	باڭلىق	باڭلىق ← قاداقلىق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-03553	120_2L.png	wrong_characters	Headword	missed	بالچاقا	بالىچاقا	manual_audit	no
+izahliq_lughet_2011_v1	D01-03554	121_1R.png	wrong_characters	Headword	missed	بالىچاقسىز	بالىچاقىسىز	manual_audit	no
+izahliq_lughet_2011_v1	D01-03555	121_1R.png	wrong_characters	Headword	missed	بالىچاقلىق	بالىچاقىلىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-03631	123_1R.png	wrong_characters	Headword	missed	بالىلتىلماق	بالىلىتىلماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-03686	125_1R.png	missing_headword	Headword	found_rejected_round1		بايا	manual_audit	yes
+izahliq_lughet_2011_v1	D01-03760	127_2L.png	wrong_characters	Headword	accepted_overturned	بەتجەڭگۇل	بەجىگۈل	manual_audit	yes
+izahliq_lughet_2011_v1	D01-03760	127_2L.png	wrong_characters	Headword	missed	بەجىگۈل	بەجىنگۈل	manual_audit	yes
+izahliq_lughet_2011_v1	D01-03763	127_2L.png	wrong_characters	Headword	accepted_overturned	بەتخەجلەك	بەتچىلىك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-03763	127_2L.png	wrong_characters	Headword	missed	بەتچىلىك	بەتخەجلىك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-04057	137_1R.png	wrong_characters	Headword	missed	بوتۇڭچاق	بوتۇنچاق	manual_audit	no
+izahliq_lughet_2011_v1	D01-04058	137_1R.png	wrong_characters	Headword	missed	بوتولكا	بوتۇلكا	comparison_2009	no
+izahliq_lughet_2011_v1	D01-04059	137_1R.png	wrong_characters	Headword	missed	بوتولكىلىق	بوتۇلكىلىق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-04123	138_2L.png	wrong_characters	Headword	missed	بورقىياق	بورىقىياق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-04193	141_1R.png	wrong_characters	Headword	missed	بوغايماق	بوغبايماق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-04255	143_1R.png	wrong_characters	Headword	missed	بوكلام	بوكىلام	manual_audit	no
+izahliq_lughet_2011_v1	D01-04317	145_1R.png	wrong_characters	Headword	missed	بولۇرماق	بولۇرىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-04334	145_2L.png	wrong_characters	Headword	missed	بولماق	بولىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-04440	148_2L.png	wrong_characters	Headword	accepted_overturned	بۇجەك	بۈجەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-04476	149_2L.png	wrong_characters	Headword	missed	بۇرجۈن	بۇرجۇن	comparison_2009	no
+izahliq_lughet_2011_v1	D01-04578	152_2L.png	wrong_characters	Headword	missed	بۇس تارتىقۇچ	بۇس تارتقۇچ	manual_audit	no
+izahliq_lughet_2011_v1	D01-04675	155_2L.png	wrong_characters	Headword	missed	بۇمازى	بۇمازې	manual_audit	no
+izahliq_lughet_2011_v1	D01-04733	157_1R.png	wrong_characters	Headword	missed	بۆرتە	بۆرتە ئات	manual_audit	no
+izahliq_lughet_2011_v1	D01-04738	157_1R.png	wrong_characters	Headword	missed	بۆرىسويىمىسى	بۆرىسويمىسى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-04762	158_1R.png	wrong_characters	Headword	missed	بۆكەيىمەك	بۆكەيمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-04949	163_2L.png	wrong_characters	Headword	missed	بېقىمتۇل	بېقمىتۇل	manual_audit	no
+izahliq_lughet_2011_v1	D01-04968	164_1R.png	wrong_characters	Headword	missed	بېككېرەل	بېككىرىل	manual_audit	no
+izahliq_lughet_2011_v1	D01-04975	164_1R.png	wrong_characters	Headword	found_rejected_round1	بېكىتىلمەك	بېكىشمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-05072	166_2L.png	wrong_characters	Headword	missed	بىجەك	بىجىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-05073	167_1R.png	wrong_characters	Headword	missed	بىجەك	بىجىك كىرمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-05074	167_1R.png	wrong_characters	Headword	missed	بىجەك	بىجىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-05136	168_2L.png	wrong_characters	Headword	missed	بىر چىشلىم	بىر چىشلەم	manual_audit	no
+izahliq_lughet_2011_v1	D01-05137	168_2L.png	wrong_characters	Headword	missed	بىر چىمىدىم	بىر چىمدىم	manual_audit	no
+izahliq_lughet_2011_v1	D01-05158	169_1R.png	wrong_characters	Headword	missed	بىرە-يېرىم	بىرەر-يېرىم	comparison_2009	no
+izahliq_lughet_2011_v1	D01-05225	171_1R.png	wrong_characters	Headword	missed	بروم	بىروم	manual_audit	no
+izahliq_lughet_2011_v1	D01-05227	171_2L.png	wrong_characters	Headword	missed	بىرونى	بىرونې	comparison_2009	no
+izahliq_lughet_2011_v1	D01-05267	172_2L.png	wrong_characters	Headword	missed	بىزنىك	بىزىك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-05306	173_2L.png	wrong_characters	Headword	accepted_overturned	بىقىنى چىقماق	بىقىنى چاقماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-05418	177_1R.png	wrong_characters	Headword	missed	بىنەمىلىك	بىنەملىك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-05424	177_1R.png	truncated_arrow_equals	Headword	missed	بىنومۇس	بىنومۇس ← نومۇسسىز	manual_audit	no
+izahliq_lughet_2011_v1	D01-05426	177_1R.png	truncated_arrow_equals	Headword	missed	بىنۇقسان	بىنۇقسان ← نۇقسانسىز	manual_audit	no
+izahliq_lughet_2011_v1	D01-05437	177_2L.png	wrong_characters	Headword	missed	بىھۇدەلىك	بىھۇدىلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-05671	184_2L.png	wrong_characters	Headword	found_rejected_round1	پاراۋانلاشتۇرۇشماق	پاراۋانلاشتۇرماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-05672	184_2L.png	wrong_characters	Headword	found_rejected_round1	پاراۋانلاشتۇرماق	پاراۋانلاشتۇرۇشماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-05735	187_1R.png	wrong_characters	Headword	missed	پارسى	پارسىي	comparison_2009	no
+izahliq_lughet_2011_v1	D01-05845	190_1R.png	wrong_characters	Headword	missed	پاشئوت	پاشىئوت	comparison_2009	no
+izahliq_lughet_2011_v1	D01-05848	190_2L.png	wrong_characters	Headword	missed	پاقابەشكى	پاقابەشىگى	manual_audit	no
+izahliq_lughet_2011_v1	D01-05993	194_2L.png	wrong_characters	Headword	missed	پالپوشتەك	پالىپۇشتەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-05994	194_2L.png	wrong_characters	Headword	missed	پاللىداتماق	پالىلداتماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-06021	195_2L.png	wrong_characters	Headword	missed	پانتۈركىزمچىلىق	پانتۈركىزمچىلىك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-06104	198_1R.png	wrong_characters	Headword	missed	پايسوق	پايسۇق	manual_audit	no
+izahliq_lughet_2011_v1	D01-06291	204_2L.png	wrong_characters	Headword	missed	پەستەھەت	پەستەۋەت	comparison_2009	no
+izahliq_lughet_2011_v1	D01-06302	204_2L.png	wrong_characters	Headword	missed	پەسلەمەك	پەسلىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-06408	208_1R.png	wrong_characters	Headword	missed	پەنجاك	پەنچاڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-06409	208_1R.png	wrong_characters	Headword	missed	پەنجى	پەنچى	manual_audit	no
+izahliq_lughet_2011_v1	D01-06445	209_2L.png	wrong_characters	Headword	missed	پەيچەمبى	پەيجەمبى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-06481	210_2L.png	wrong_characters	Headword	missed	پوپوچ	پوپۇچ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-06491	211_1R.png	wrong_characters	Headword	missed	پوتېنسيومېتىر	پوتېنسىيومېتىر	comparison_2009	no
+izahliq_lughet_2011_v1	D01-06492	211_1R.png	wrong_characters	Headword	missed	پوتېنسيال	پوتېنسىيال	comparison_2009	no
+izahliq_lughet_2011_v1	D01-06513	211_2L.png	wrong_characters	Headword	missed	پودوال	پودۋال	manual_audit	no
+izahliq_lughet_2011_v1	D01-06647	215_2L.png	wrong_characters	Headword	missed	پولداق - سولداق	پولداڭ - سولداڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-06772	219_1R.png	wrong_characters	Headword	missed	پۈدەستە	پۇدەستە	manual_audit	no
+izahliq_lughet_2011_v1	D01-06844	221_2L.png	wrong_characters	Headword	missed	پۇشتاك	پۇشتاڭ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-06888	222_2L.png	wrong_characters	Headword	missed	پۇلتايماق	پۇلتايتماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-06900	223_1R.png	wrong_characters	Headword	missed	يۇمىي	پۇمىي	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-06933	224_1R.png	wrong_characters	Headword	missed	پۈتۈجەمەك	پۈتۈجىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-07003	226_1R.png	wrong_characters	Headword	found_rejected_round1	پۈگەت	پۈگە	manual_audit	yes
+izahliq_lughet_2011_v1	D01-07111	229_1R.png	wrong_characters	Headword	missed	پېپى	پىپى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07112	229_1R.png	wrong_characters	Headword	missed	پېپى	پىپى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07119	229_2L.png	wrong_characters	Headword	missed	پىتپىتە	پىتىپتە	manual_audit	no
+izahliq_lughet_2011_v1	D01-07152	230_1R.png	wrong_characters	Headword	missed	پىتىنگە	پىتىگە	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07240	233_2L.png	wrong_characters	Headword	accepted_overturned	پىرقىۋازلىق	پىرقەۋازلىق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-07242	233_2L.png	wrong_characters	Headword	found_rejected_round1	پىرلاك	پىرلاڭ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-07335	236_2L.png	wrong_characters	Headword	missed	پىسر	پىسىر	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07336	236_2L.png	wrong_characters	Headword	missed	پىسر	پىسىر	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07337	236_2L.png	wrong_characters	Headword	missed	پىسر - پىسر	پىسىر - پىسىر	manual_audit	no
+izahliq_lughet_2011_v1	D01-07338	236_2L.png	wrong_characters	Headword	missed	پىسرلاشماق	پىسىرلاشماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-07339	236_2L.png	wrong_characters	Headword	missed	پىسرلىماق	پىسىرلىماق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07398	239_1R.png	wrong_characters	Headword	missed	پىڭگىدە	پىڭڭىدە	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07406	239_2L.png	wrong_characters	Headword	missed	پىلازمىت	پىلازمېت	manual_audit	no
+izahliq_lughet_2011_v1	D01-07457	241_1R.png	wrong_characters	Headword	missed	پىلپاختا	پىلىپاختا	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07460	241_1R.png	wrong_characters	Headword	missed	پىلچى	پىلىچى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07461	241_1R.png	wrong_characters	Headword	missed	پىلچىلىك	پىلىچىلىك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07462	241_1R.png	wrong_characters	Headword	missed	پىلخانا	پىلىخانا	manual_audit	no
+izahliq_lughet_2011_v1	D01-07463	241_1R.png	wrong_characters	Headword	missed	پىلكار	پىلىكار	manual_audit	no
+izahliq_lughet_2011_v1	D01-07491	242_1R.png	wrong_characters	Headword	missed	پىننەلىك	پىننىلىك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07570	245_1R.png	wrong_characters	Headword	missed	تاپىلما	تاپىلىما	manual_audit	no
+izahliq_lughet_2011_v1	D01-07613	246_1R.png	wrong_characters	Headword	missed	تاجگۈل	تاجىگۈل	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07726	249_2L.png	wrong_characters	Headword	missed	تارتىمسىزلىق	تارتىمىسىزلىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-07765	250_2L.png	wrong_characters	Headword	missed	تارلاك	تارلاڭ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07895	255_1R.png	wrong_characters	Headword	missed	تاشغداماق	تاشىغداماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-07896	255_1R.png	wrong_characters	Headword	missed	تاشلىخ	تاشىلىخ	manual_audit	no
+izahliq_lughet_2011_v1	D01-07931	256_1R.png	wrong_characters	Headword	missed	تاغل	تاغىل	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07932	256_1R.png	wrong_characters	Headword	missed	تاغل	تاغىل	comparison_2009	no
+izahliq_lughet_2011_v1	D01-07971	257_1R.png	wrong_characters	Headword	accepted_overturned	تاقۇ	تاقو	manual_audit	yes
+izahliq_lughet_2011_v1	D01-08012	258_1R.png	wrong_characters	Headword	missed	تاكاسلىنماق	تاكاسلىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-08023	258_1R.png	wrong_characters	Headword	found_rejected_round1	تاكتاكچى	تاكتاك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-08104	260_1R.png	wrong_characters	Headword	missed	تالىق	تالالىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-08245	264_1R.png	wrong_characters	Headword	missed	تانكئاتار	تانكىئاتار	comparison_2009	no
+izahliq_lughet_2011_v1	D01-08270	264_2L.png	wrong_characters	Headword	accepted_overturned	تاۋىقىغا توپا چۈشمەك	تاۋىققا توپا چۈشمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-08434	269_1R.png	wrong_characters	Headword	missed	تەپلە	تەپىلە	manual_audit	no
+izahliq_lughet_2011_v1	D01-08447	269_2L.png	wrong_characters	Headword	missed	تەتۈر تاناسۇپ	تەتۈر تاناسىپ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-08470	270_1R.png	wrong_characters	Headword	found_rejected_round1	تەخەيلىمەك	تەخەيلەتمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-08580	273_1R.png	wrong_characters	Headword	accepted_overturned	تەرجىمىچىلىك	تەرجىمچىلىك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-08581	273_1R.png	wrong_characters	Headword	missed	تەرجىمەھال	تەرجىمىھال	comparison_2009	no
+izahliq_lughet_2011_v1	D01-08946	283_1R.png	wrong_characters	Headword	missed	تەڭگىموخ	تەڭگىمۇخ	manual_audit	no
+izahliq_lughet_2011_v1	D01-08963	283_2L.png	wrong_characters	Headword	missed	تەڭنەلىك	تەڭنىلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-09001	284_2L.png	wrong_characters	Headword	missed	تەلمۈرتۈرمەك	تەلمۈرتمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-09004	284_2L.png	wrong_characters	Headword	missed	تەلۆ	تەلۋە	manual_audit	no
+izahliq_lughet_2011_v1	D01-09148	289_1R.png	wrong_characters	Headword	missed	تەۋەررۇك	تەۋەررۈك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-09204	291_1R.png	wrong_characters	Headword	missed	توپا تەھرەت	توپا تەرەت	manual_audit	no
+izahliq_lughet_2011_v1	D01-09219	291_2L.png	wrong_characters	Headword	missed	توپچىلماق	توپچىلىماق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-09253	292_2L.png	wrong_characters	Headword	missed	توپىلتىلماق	توپىلىتىلماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-09338	295_2L.png	wrong_characters	Headword	missed	تورۇڭگىدە	تورۇڭڭىدە	comparison_2009	no
+izahliq_lughet_2011_v1	D01-09361	296_2L.png	wrong_characters	Headword	missed	توسانجوق	توسانجۇق	manual_audit	no
+izahliq_lughet_2011_v1	D01-09387	297_2L.png	wrong_characters	Headword	missed	توشقانقۇمۇشى	توشقانقومۇشى	manual_audit	no
+izahliq_lughet_2011_v1	D01-09481	301_1R.png	wrong_characters	Headword	missed	توقۇرتاق	توقۇرقاق	manual_audit	no
+izahliq_lughet_2011_v1	D01-09626	307_1R.png	wrong_characters	Headword	accepted_overturned	تومبۇك	تومبۆك	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-09678	309_2L.png	wrong_characters	Headword	missed	توي - تۆمان	توي - تۇمان	manual_audit	no
+izahliq_lughet_2011_v1	D01-09996	322_2L.png	wrong_characters	Headword	missed	تۈمشى	تۇمشى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-10090	325_1R.png	wrong_characters	Headword	missed	تۆرەمەك	تۆرىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10195	328_2L.png	wrong_characters	Headword	missed	تۆۋەنيىنى	تۆۋەينى	manual_audit	no
+izahliq_lughet_2011_v1	D01-10233	330_1R.png	wrong_characters	Headword	missed	تۆجۈپىلىك	تۈجۈپىلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10234	330_1R.png	wrong_characters	Headword	missed	تۆجۈپىلىمەك	تۈجۈپىلىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10452	337_2L.png	wrong_characters	Headword	accepted_overturned	تۈمۈلىمەك	تومۈلىمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-10479	338_2L.png	wrong_characters	Headword	missed	تۇيپۇ	تۈيپۇ	manual_audit	no
+izahliq_lughet_2011_v1	D01-10506	339_2L.png	wrong_characters	Headword	missed	تېپىلاك	تېپىلاڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-10532	340_2L.png	wrong_characters	Headword	missed	تېتىلماق	تېتىلمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10608	343_1R.png	wrong_characters	Headword	missed	تېرىكشمەك	تېرىكىشمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10622	343_2L.png	wrong_characters	Headword	missed	تېزەكلەك	تېزەكلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10623	343_2L.png	wrong_characters	Headword	missed	تېزەكلەمەك	تېزەكلىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10739	348_1R.png	wrong_characters	Headword	missed	تېئورىما	تېئورېما	comparison_2009	no
+izahliq_lughet_2011_v1	D01-10798	350_1R.png	wrong_characters	Headword	found_rejected_round1	ئىتىملاتماق	تىتمىلاتماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-10881	352_2L.png	wrong_characters	Headword	missed	تىرناق ئاستىدىن كىر ئىزدەمەك	تىرناق ئاستىدىن كىر ئىزدىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-10901	353_1R.png	wrong_characters	Headword	missed	تىرباران	تىرىباران	manual_audit	no
+izahliq_lughet_2011_v1	D01-10935	354_2L.png	wrong_characters	Headword	missed	تىرىگلىماق	تىرىڭلىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-10942	354_2L.png	wrong_characters	Headword	missed	تىرىلدۈرۈشچىلىك	تىرىلدۈرمىچىلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-11034	358_1R.png	wrong_characters	Headword	missed	تىككەن - تەرگەن ← تېرىلغان - تىككەن	تىككەن - تەرگەن ← تېرىغان - تىككەن	manual_audit	no
+izahliq_lughet_2011_v1	D01-11160	362_1R.png	wrong_characters	Headword	missed	تىمساق	تىمسىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-11164	362_1R.png	wrong_characters	Headword	missed	تىمسىقىلىماق	تىمىسقىلىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-11288	366_2L.png	wrong_order	Headword	found_rejected_round1	جاراڭسىزلاشتۇرۇلماق	جاراڭسىزلاشتۇرماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-11289	366_2L.png	wrong_order	Headword	found_rejected_round1	جاراڭسىزلاشتۇرماق	جاراڭسىزلاشتۇرۇلماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-11530	372_2L.png	wrong_characters	Headword	missed	جانجان	جانىجان	comparison_2009	no
+izahliq_lughet_2011_v1	D01-11577	374_1R.png	wrong_characters	Headword	missed	جاۋاھەر	جاۋاھىر	manual_audit	no
+izahliq_lughet_2011_v1	D01-11627	376_1R.png	wrong_characters	Headword	missed	جەرەتە	جەرتە	manual_audit	no
+izahliq_lughet_2011_v1	D01-11760	379_2L.png	wrong_characters	Headword	accepted_overturned	جوزا	جوزا - بەندەڭ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-11760	379_2L.png	wrong_characters	Headword	missed	جوزا - بەندەڭ	جوزا - بەندىڭ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-11776	380_1R.png	wrong_characters	Headword	missed	جوگسا	جوڭسا	comparison_2009	no
+izahliq_lughet_2011_v1	D01-11814	381_1R.png	wrong_characters	Headword	missed	جۇت - شۆرىغان	جۇت - شىۋىرغان	manual_audit	no
+izahliq_lughet_2011_v1	D01-11939	384_2L.png	wrong_characters	Headword	missed	جۆنتۆمەك	جۆنتۈمەك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-11976	385_2L.png	wrong_characters	Headword	missed	جۈدەمەك	جۈدىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-11984	386_1R.png	wrong_characters	Headword	missed	جۈزەنەك	جۈزنەك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-12132	390_1R.png	wrong_characters	Headword	missed	جىگدە	جىگدە - جىغان	manual_audit	no
+izahliq_lughet_2011_v1	D01-12151	390_2L.png	wrong_characters	Headword	missed	جىڭگىلماچ	جىڭگىلىماچ	manual_audit	no
+izahliq_lughet_2011_v1	D01-12222	392_2L.png	wrong_characters	Headword	missed	جىن تاماقسى	جىن تاماكىسى	manual_audit	no
+izahliq_lughet_2011_v1	D01-12235	392_2L.png	wrong_characters	Headword	missed	جىنەتەك	جىنتەك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-12253	393_2L.png	wrong_characters	Headword	missed	جىنياگىيۇسى	جىنياڭيۇسى	manual_audit	no
+izahliq_lughet_2011_v1	D01-12512	400_2L.png	wrong_characters	Headword	missed	چاسۋەك	چاسىۋەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-12546	401_2L.png	wrong_characters	Headword	missed	چاغۇرچاي	چاغىرچاي	manual_audit	no
+izahliq_lughet_2011_v1	D01-12641	404_1R.png	wrong_characters	Headword	accepted_overturned	چاپتوماتلاشتۇرماق	چاكىنىالاشتۇرماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-12641	404_1R.png	wrong_characters	Headword	missed	چاكىنىالاشتۇرماق	چاكىنىلاشتۇرماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-12653	404_2L.png	truncated_arrow_equals	Headword	missed	چاڭ-توزان سۈمۈرگۈچ	چاڭ-توزان سۈمۈرگۈچ ← توزان سۈمۈرگۈچ	manual_audit	no
+izahliq_lughet_2011_v1	D01-12659	405_1R.png	wrong_characters	Headword	missed	چاڭچىلچى ← چاڭچىلىكەش	چاڭچىلىچى ← چاڭچىلىكەش	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-12725	406_2L.png	wrong_characters	Headword	missed	چالمىچاق	چالمىچاڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-12730	406_2L.png	wrong_characters	Headword	missed	چاللىق	چالىلىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-12798	408_2L.png	wrong_characters	Headword	missed	چايجەر	چايجىر	manual_audit	no
+izahliq_lughet_2011_v1	D01-12860	410_1R.png	wrong_characters	Headword	missed	چەچەكە	چەچكە	manual_audit	no
+izahliq_lughet_2011_v1	D01-12957	412_1R.png	wrong_characters	Headword	missed	چەندەگچى	چەندەكچى	manual_audit	no
+izahliq_lughet_2011_v1	D01-13288	421_1R.png	wrong_characters	Headword	found_rejected_round1	چۆچۈتۈنمەك	چۆچۈتمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-13412	424_2L.png	wrong_characters	Headword	missed	چۈشەكلەشمەك	چۈشەكەشمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-13416	424_2L.png	wrong_characters	Headword	missed	چۈشەكمەك	چۈشەكىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-13451	426_2L.png	wrong_characters	Headword	missed	چۈشمەك	چۈشىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-13452	426_2L.png	wrong_characters	Headword	missed	چۈشمەك	چۈشىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-13480	427_2L.png	wrong_characters	Headword	missed	چۆمكىمەك	چۈمكىمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-13518	429_1R.png	wrong_characters	Headword	missed	چېچەك	چېچەك - چوكان	manual_audit	no
+izahliq_lughet_2011_v1	D01-13533	429_2L.png	wrong_characters	Headword	missed	چېچىرغۇر	چېچىرىغۇر	comparison_2009	no
+izahliq_lughet_2011_v1	D01-13663	433_2L.png	wrong_characters	Headword	found_rejected_round1	چېۋە	چېۋا	manual_audit	yes
+izahliq_lughet_2011_v1	D01-13668	433_2L.png	wrong_characters	Headword	accepted_overturned	چېۋەرگاي	چېۋەرقاي	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-13668	433_2L.png	wrong_characters	Headword	missed	چېۋەرقاي	چېۋىرقاي	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-13694	434_2L.png	wrong_characters	Headword	missed	چەت	چىت	manual_audit	no
+izahliq_lughet_2011_v1	D01-13695	434_2L.png	wrong_characters	Headword	missed	چەت	چىت	manual_audit	no
+izahliq_lughet_2011_v1	D01-13696	434_2L.png	wrong_characters	Headword	missed	چەت	چىت	manual_audit	no
+izahliq_lughet_2011_v1	D01-13705	434_2L.png	wrong_characters	Headword	missed	چىتلىق	چىتىڭ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-13778	436_2L.png	wrong_characters	Headword	missed	چىرتكۈچ	چىرىتكۈچ	manual_audit	no
+izahliq_lughet_2011_v1	D01-13793	437_1R.png	wrong_characters	Headword	accepted_overturned	چىرىڭ	چىرىك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-13812	437_2L.png	wrong_characters	Headword	missed	چىش چىغنى	چىش چىغىنى	manual_audit	no
+izahliq_lughet_2011_v1	D01-13817	437_2L.png	wrong_characters	Headword	missed	چىشنى بىلەمەك	چىشىنى بىلىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-13818	437_2L.png	wrong_characters	Headword	missed	چىشنىڭ ئېقىنى كۆرسەتمەك	چىشىنىڭ ئېقىنى كۆرسەتمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-13833	438_1R.png	wrong_characters	Headword	missed	چىشلەگلىك	چىشلەكلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-13863	439_1R.png	wrong_characters	Headword	missed	چىقاڭدىماق	چىقاغدىماق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-13933	442_2L.png	wrong_characters	Headword	missed	چىڭداق	چىڭراق	manual_audit	no
+izahliq_lughet_2011_v1	D01-13934	442_2L.png	wrong_characters	Headword	missed	چىڭداق بولقا	چىڭراق بولقا	manual_audit	no
+izahliq_lughet_2011_v1	D01-14013	445_2L.png	wrong_characters	Headword	missed	چىمەلەتەك	چىمەلتەك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-14192	452_1R.png	wrong_characters	Headword	found_rejected_round1	خارت-خۇرت	خارت-خارت	manual_audit	yes
+izahliq_lughet_2011_v1	D01-14238	453_2L.png	wrong_characters	Headword	missed	خاك	خاڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-14239	453_2L.png	wrong_characters	Headword	missed	خاك	خاڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-14240	453_2L.png	wrong_characters	Headword	missed	خاكچى	خاڭچى	manual_audit	no
+izahliq_lughet_2011_v1	D01-14338	457_2L.png	wrong_characters	Headword	missed	خانىلېيلون	خانلەيلۇن	manual_audit	no
+izahliq_lughet_2011_v1	D01-14357	458_1R.png	wrong_characters	Headword	missed	خاۋاتەر	خاۋاتىر	manual_audit	no
+izahliq_lughet_2011_v1	D01-14358	458_1R.png	wrong_characters	Headword	missed	خاۋاتەرلاندۇرماق	خاۋاتىرلاندۇرماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-14365	458_2L.png	wrong_characters	Headword	missed	خاۋۇس	خاۋىس	manual_audit	no
+izahliq_lughet_2011_v1	D01-14423	460_1R.png	wrong_characters	Headword	missed	خەددەك	خەددەڭ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-14424	460_1R.png	wrong_characters	Headword	missed	خەدەك	خەرەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-14468	462_1R.png	wrong_characters	Headword	missed	خەلقئالەم	خەلقىئالەم	comparison_2009	no
+izahliq_lughet_2011_v1	D01-14524	463_2L.png	wrong_characters	Headword	missed	خەۋپەلەنمەك	خەۋپلەنمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-14585	465_2L.png	wrong_characters	Headword	missed	خوخلىق	خوخىلىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-14678	468_2L.png	wrong_characters	Headword	accepted_overturned	خوجاجەر	خواجەر	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-14678	468_2L.png	wrong_characters	Headword	missed	خواجەر	خۇاجەر	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-14827	473_2L.png	wrong_characters	Headword	missed	خۇمدان	خۇمدان دەزى	manual_audit	no
+izahliq_lughet_2011_v1	D01-14856	474_1R.png	wrong_characters	Headword	missed	خۇۋېينى	خۇۋەينى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-14875	475_1R.png	wrong_characters	Headword	missed	خېجى	خېجې	comparison_2009	no
+izahliq_lughet_2011_v1	D01-15059	482_1R.png	wrong_characters	Headword	missed	دېپىغا ئوسسۇل ئوينىماق	دېپىغا ئۇسسۇل ئوينىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-15210	487_1R.png	wrong_characters	Headword	missed	داغدۇرماق	داغدىرىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-15244	488_1R.png	wrong_characters	Headword	missed	داگور	داگۇر	manual_audit	no
+izahliq_lughet_2011_v1	D01-15475	496_1R.png	wrong_characters	Headword	missed	دەردەسەر	دەردىسەر	comparison_2009	no
+izahliq_lughet_2011_v1	D01-15476	496_1R.png	wrong_characters	Headword	missed	دەردەسەرلىك	دەردىسەرلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-15596	500_2L.png	wrong_characters	Headword	missed	دەشتۈسەھرا	دەشتۇسەھرا	comparison_2009	no
+izahliq_lughet_2011_v1	D01-15611	501_1R.png	wrong_characters	Headword	missed	دەك	دەڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-15853	509_2L.png	wrong_characters	Headword	found_rejected_round1	دوقۇلداتماق	دوكۇلداتماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-15854	509_2L.png	wrong_characters	Headword	found_rejected_round1	دوقۇلداشماق	دوكۇلداشماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-16088	517_2L.png	truncated_arrow_equals	Headword	missed	دۆلەتمەن	دۆلەتمەن ← دۆلەتلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-16130	518_2L.png	wrong_characters	Headword	missed	دۈرگۈن	دۈركۈن	manual_audit	no
+izahliq_lughet_2011_v1	D01-16135	518_2L.png	wrong_characters	Headword	missed	دۈرۈككەدە	دۈرۈككىدە	comparison_2009	no
+izahliq_lughet_2011_v1	D01-16253	522_2L.png	wrong_characters	Headword	missed	دېگىنمەك	دېكىنمەك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-16349	526_1R.png	wrong_characters	Headword	missed	دىداك	دىداڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-16898	546_2L.png	truncated_arrow_equals	Headword	missed	روتا	روتا ← ليەن	manual_audit	no
+izahliq_lughet_2011_v1	D01-16921	547_1R.png	wrong_characters	Headword	accepted_overturned	روزىدېستۋا ← روزىدېستۋو بايرىمى	روژدېستۋا ← روژدېستۋو بايرىمى	manual_audit	yes
+izahliq_lughet_2011_v1	D01-16921	547_1R.png	wrong_characters	Headword	missed	روژدېستۋا ← روژدېستۋو بايرىمى	روژدېستۋا ← روژدېستۋا بايرىمى	manual_audit	yes
+izahliq_lughet_2011_v1	D01-16922	547_1R.png	wrong_characters	Headword	accepted_overturned	روزىدېستۋو بايرىمى	روژدېستۋو بايرىمى	manual_audit	yes
+izahliq_lughet_2011_v1	D01-16922	547_1R.png	wrong_characters	Headword	missed	روژدېستۋو بايرىمى	روژدېستۋا بايرىمى	manual_audit	yes
+izahliq_lughet_2011_v1	D01-16946	548_1R.png	wrong_characters	Headword	missed	رومانتىكلىق	رومانتىكىلىق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-17035	551_1R.png	wrong_characters	Headword	missed	رېئاكسيون	رېئاكسىيون	manual_audit	no
+izahliq_lughet_2011_v1	D01-17055	551_2L.png	wrong_characters	Headword	missed	رېتسىپلىق	رېتسېپلىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-17121	554_1R.png	wrong_characters	Headword	found_rejected_round1	رىتىمدارلىق	رىتىمچانلىق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-17192	556_2L.png	wrong_characters	Headword	found_rejected_round1	رىياكارلىق	رىياكارانە	manual_audit	yes
+izahliq_lughet_2011_v1	D01-17238	558_1R.png	wrong_characters	Headword	missed	زاغىرچى	زاغرىچى	manual_audit	no
+izahliq_lughet_2011_v1	D01-17347	561_2L.png	wrong_characters	Headword	missed	زەدوئال	زەدىۋال	manual_audit	no
+izahliq_lughet_2011_v1	D01-17348	561_2L.png	wrong_characters	Headword	missed	زەدوئاللىق	زەدىۋاللىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-17382	562_2L.png	wrong_characters	Headword	missed	زەردۆز	زەردۇز	manual_audit	no
+izahliq_lughet_2011_v1	D01-17420	564_1R.png	wrong_characters	Headword	missed	زەنجىر ئۆزەر	زەنجىر ئۈزەر	comparison_2009	no
+izahliq_lughet_2011_v1	D01-17436	565_1R.png	wrong_characters	Headword	missed	زەھەر - زەقوم	زەھەر - زەقۇم	comparison_2009	no
+izahliq_lughet_2011_v1	D01-17523	568_2L.png	wrong_characters	Headword	missed	زۇلپەكەش	زۇلپكەش	comparison_2009	no
+izahliq_lughet_2011_v1	D01-17529	568_2L.png	wrong_characters	Headword	missed	زۇلەھجە	زۇلھەججە	manual_audit	no
+izahliq_lughet_2011_v1	D01-17867	581_2L.png	wrong_characters	Headword	missed	سارسماق	سارسىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-17873	581_2L.png	wrong_characters	Headword	missed	سارغىيشماق	سارغىيىشماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-17913	583_1R.png	wrong_characters	Headword	missed	ساغرو	ساغرۇ	manual_audit	no
+izahliq_lughet_2011_v1	D01-17914	583_1R.png	wrong_characters	Headword	missed	ساغروغى	ساغرۇغى	manual_audit	no
+izahliq_lughet_2011_v1	D01-17981	585_2L.png	wrong_characters	Headword	missed	ساگرام	ساڭرام	comparison_2009	no
+izahliq_lughet_2011_v1	D01-18049	587_2L.png	wrong_characters	Headword	missed	سالجاماق	سالجىماق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-18077	589_2L.png	wrong_characters	Headword	missed	سالماچۇق	سالمىچۇق	manual_audit	no
+izahliq_lughet_2011_v1	D01-18078	589_2L.png	wrong_characters	Headword	missed	سالماچى	سالمىچى	manual_audit	no
+izahliq_lughet_2011_v1	D01-18103	590_1R.png	wrong_characters	Headword	accepted_overturned	سامانلىقتا يىگەنە ئاختۇرغاندا	سامانلىقتا يىڭنە ئاختۇرغاندا	manual_audit	yes
+izahliq_lughet_2011_v1	D01-18103	590_1R.png	wrong_characters	Headword	missed	سامانلىقتا يىڭنە ئاختۇرغاندا	سامانلىقتا يىڭنە ئاختۇرغاندەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-18111	590_2L.png	wrong_characters	Headword	missed	سامبوسا	سامبۇسا	comparison_2009	no
+izahliq_lughet_2011_v1	D01-18175	593_1R.png	truncated_arrow_equals	Headword	missed	سان - ساپا	سان - ساپا ← سان - سۈپەت	manual_audit	no
+izahliq_lughet_2011_v1	D01-18184	593_2L.png	wrong_characters	Headword	missed	سانسىزلانغان	سانسىزلىغان	manual_audit	no
+izahliq_lughet_2011_v1	D01-18188	593_2L.png	wrong_characters	Headword	missed	سانغۇچ	سانىغۇچ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-18346	598_2L.png	wrong_characters	Headword	missed	سەپلىنمەك	سەپلەنمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-18441	602_1R.png	wrong_characters	Headword	missed	سەركەچۆپ	سەركىچۆپ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-18468	603_1R.png	wrong_characters	Headword	missed	سەرمەك	سەرىمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-18521	604_2L.png	wrong_characters	Headword	missed	سەگەنجۈك	سەگەنچۈك	manual_audit	no
+izahliq_lughet_2011_v1	D01-18522	604_2L.png	wrong_characters	Headword	missed	سەگەنجۈكلۈك	سەگەنچۈكلۈك	manual_audit	no
+izahliq_lughet_2011_v1	D01-18607	607_1R.png	wrong_characters	Headword	missed	سەنىكيا	سەنكيا	manual_audit	no
+izahliq_lughet_2011_v1	D01-18857	615_1R.png	wrong_characters	Headword	missed	سوقما چالغۇ	سوقما چالغۇ ئەسۋابلىرى	manual_audit	no
+izahliq_lughet_2011_v1	D01-18883	616_1R.png	wrong_order	Headword	found_rejected_round1	سوكۇلدىماق	سوكۇلداشماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-18884	616_1R.png	wrong_characters	Headword	found_rejected_round1	سوڭۇلداشماق	سوكۇلدىماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-18981	619_1R.png	wrong_characters	Headword	missed	سويوم	سويۇم	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19013	620_2L.png	wrong_characters	Headword	missed	سۇپلىق	سۇپىلىق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19029	621_1R.png	wrong_characters	Headword	missed	سۇرقىدماق	سۇرقىدىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-19286	630_1R.png	wrong_characters	Headword	missed	سۆڭگە	سۆنىگە	manual_audit	no
+izahliq_lughet_2011_v1	D01-19448	635_1R.png	wrong_characters	Headword	missed	سۇلھى	سۈلھى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19469	636_1R.png	wrong_characters	Headword	missed	سۈڭگۈ	سۈنگۈ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19490	636_2L.png	wrong_characters	Headword	missed	سېپتىسېمىيە	سېپىتسېمىيە	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19602	640_2L.png	wrong_characters	Headword	missed	سېلسىيە ئىشكالىسى	سېلسىيە ئىشىكالىسى	manual_audit	no
+izahliq_lughet_2011_v1	D01-19630	642_1R.png	wrong_characters	Headword	missed	سېمانتىكلىق	سېمانتىكىلىق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19670	643_1R.png	wrong_characters	Headword	missed	سپا	سىپا	manual_audit	no
+izahliq_lughet_2011_v1	D01-19700	644_1R.png	wrong_characters	Headword	missed	سىرىك	سىرىڭ چۈشۈپ كېتەمدۇ؟	manual_audit	no
+izahliq_lughet_2011_v1	D01-19726	645_1R.png	wrong_characters	Headword	missed	سىرغانچوق	سىرغانچۇق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19735	645_2L.png	wrong_characters	Headword	missed	سركا	سىركا	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19814	648_2L.png	wrong_characters	Headword	missed	سىقىملىشماق	سىقىملاشماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-19822	648_2L.png	wrong_characters	Headword	missed	سىكنەمەك	سىكىنمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-19823	648_2L.png	wrong_characters	Headword	missed	سگان	سىگان	comparison_2009	no
+izahliq_lughet_2011_v1	D01-19948	653_2L.png	wrong_characters	Headword	missed	سنت	سىنت	manual_audit	yes
+izahliq_lughet_2011_v1	D01-19972	654_1R.png	wrong_characters	Headword	missed	سىنونىم ← مەنداش سۆز	سىنونىم ← مەنىداش سۆز	manual_audit	yes
+izahliq_lughet_2011_v1	D01-19982	654_2L.png	wrong_characters	Headword	accepted_overturned	سۇچى ← ئوچقۇنلاتقۇچ	سىۋىچ ← ئوچقۇنلاتقۇچ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-19982	654_2L.png	wrong_characters	Headword	missed	سىۋىچ ← ئوچقۇنلاتقۇچ	سىۋىچ ← ئۇچقۇنلاتقۇچ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-20059	657_2L.png	wrong_characters	Headword	missed	سىيۇرفىك	سيۇرفىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-20111	659_2L.png	wrong_characters	Headword	missed	شاخسانغوج	شاخسانىغۇچ	manual_audit	no
+izahliq_lughet_2011_v1	D01-20204	662_2L.png	wrong_characters	Headword	found_rejected_round1	شاق - شۇق	شاق - شاق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-20206	662_2L.png	wrong_characters	Headword	missed	شاققەدە	شاققىدە	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20218	663_1R.png	wrong_characters	Headword	missed	شاكىالات	شاكىلات	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-20316	666_2L.png	wrong_characters	Headword	missed	شامالغا ئېگەشمەك	شامالغا ئەگەشمەك	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20385	669_1R.png	wrong_characters	Headword	missed	شايىبا	شايبا	manual_audit	no
+izahliq_lughet_2011_v1	D01-20387	669_1R.png	wrong_characters	Headword	missed	شايىلماق	شايلىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-20418	670_2L.png	wrong_characters	Headword	missed	شەخسي	شەخسىي	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20539	675_2L.png	wrong_characters	Headword	missed	شەيتان ئارىلىشماق	شەيتان ئارىلاشماق	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20615	678_1R.png	wrong_characters	Headword	missed	شورغۇچ	شورىغۇچ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20627	678_2L.png	wrong_characters	Headword	missed	شوللىق	شولىلىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-20641	679_1R.png	wrong_characters	Headword	missed	شوينى	شويى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20659	680_1R.png	wrong_characters	Headword	accepted_overturned	شۇڭ	شۆڭ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-20771	684_2L.png	wrong_characters	Headword	missed	شېگمۇ	شېڭمۇ	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20784	685_2L.png	wrong_characters	Headword	missed	شىلىت	شىبلىت	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20817	686_2L.png	wrong_characters	Headword	missed	شتارى	شىتارى	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20819	686_2L.png	wrong_characters	Headword	missed	شتۇەن	شىتۇەن	comparison_2009	no
+izahliq_lughet_2011_v1	D01-20820	686_2L.png	wrong_characters	Headword	missed	شىتىپسېل	شىتېپسېل	manual_audit	no
+izahliq_lughet_2011_v1	D01-20877	689_1R.png	wrong_characters	Headword	missed	شش	شىش	manual_audit	no
+izahliq_lughet_2011_v1	D01-20878	689_1R.png	wrong_characters	Headword	missed	ششخال	شىشىخال	manual_audit	no
+izahliq_lughet_2011_v1	D01-21024	694_1R.png	wrong_characters	Headword	missed	غاچىللىماق	غاچىلدىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-21071	695_2L.png	wrong_characters	Headword	missed	غازتاپان	غازتاپان ئېرەن	manual_audit	no
+izahliq_lughet_2011_v1	D01-21151	698_1R.png	wrong_characters	Headword	missed	غايىلماق	غايلىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-21166	698_2L.png	wrong_characters	Headword	missed	غەچەي	غەچچەي	comparison_2009	no
+izahliq_lughet_2011_v1	D01-21194	699_1R.png	wrong_characters	Headword	missed	غەزۆھ	غەزۋە	manual_audit	no
+izahliq_lughet_2011_v1	D01-21282	702_1R.png	wrong_characters	Headword	missed	غوپىدە	غوپپىدە	manual_audit	no
+izahliq_lughet_2011_v1	D01-21320	703_1R.png	wrong_characters	Headword	missed	غورىلماق	غورىلىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-21461	707_2L.png	wrong_characters	Headword	missed	غى	غې	manual_audit	no
+izahliq_lughet_2011_v1	D01-21533	709_2L.png	wrong_characters	Headword	found_rejected_round1	غىدىق	غىدىڭ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21596	711_2L.png	wrong_characters	Headword	missed	غىلاپ	غىلاپ بەندىسى	manual_audit	no
+izahliq_lughet_2011_v1	D01-21720	125_1R.png	missing_headword	Headword	found_rejected_round1		باي دادا	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21726	132_1R.png	missing_headword	Headword	found_rejected_round1		بەز مارىغان مۈشۈكتەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21727	132_1R.png	missing_headword	Headword	found_rejected_round1		بەز يېگەن مۈشۈكتەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21728	132_2L.png	missing_headword	Headword	found_rejected_round1		بەزى - بەزىدە	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21729	132_2L.png	missing_headword	Headword	found_rejected_round1		بەزىبىر	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21730	132_2L.png	missing_headword	Headword	found_rejected_round1		بەزىدە	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21732	133_1R.png	missing_headword	Headword	found_rejected_round1		بەس- مۇنازىرە	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21733	133_1R.png	missing_headword	Headword	found_rejected_round1		بەشىنچى	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21734	136_1R.png	missing_headword	Headword	found_rejected_round1		بەھۇزۇر	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21745	152_1R.png	missing_headword	Headword	found_rejected_round1		بۇزماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21758	421_1R.png	missing_headword	Headword	found_rejected_round1		چۆچۈتۈشمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21759	485_1R.png	missing_headword	Headword	found_rejected_round1		دارامەتسىز	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21769	158_2L.png	missing_headword	Headword	found_rejected_round1		بۆلەكتىن	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21770	159_1R.png	missing_headword	Headword	found_rejected_round1		بۆلگۈچ	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21797	199_2L.png	missing_headword	Headword	found_rejected_round1		پەتىلەشمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21830	222_1R.png	missing_headword	Headword	found_rejected_round1		پۇشۇق	comparison_2009	yes
+izahliq_lughet_2011_v1	D01-21831	222_1R.png	missing_headword	Headword	found_rejected_round1		پۇشۇقماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21846	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپىنى تۆشۈك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21847	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپىنى تېشىلگۈدەك بولماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21848	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپىنىدىن كىرىپ مېڭىسىدىن چىقماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21849	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپىنىغا دەسسەپ يۈرمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21850	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپىنى قىزىماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21851	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپىنىنىڭ كىرىنى شۈممەك ← تاپىنىنى يالىماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21854	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپىنى يەرگە تەگمەي	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21855	244_1R.png	missing_headword	Headword	found_rejected_round1		تاپانتوزاق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21949	357_1R.png	missing_headword	Headword	found_rejected_round1		تىقتۇرماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-21994	407_2L.png	missing_headword	Headword	found_rejected_round1		چانماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22049	498_2L.png	missing_headword	Headword	found_rejected_round1		دەريا بويىغا ئاپىرىپ، سۇغارماي ياندۇرۇپ كەلمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22050	498_2L.png	missing_headword	Headword	found_rejected_round1		دەريادىن بىرتامچە	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22051	498_2L.png	missing_headword	Headword	found_rejected_round1		دەريا - دەريا	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22077	527_2L.png	missing_headword	Headword	found_rejected_round1		دىففېرېنسىيال - ئىنتېگرال	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22149	650_2L.png	missing_headword	Headword	found_rejected_round1		سىلكىشلىمەك	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22151	653_1R.png	missing_headword	Headword	found_rejected_round1		سىن سالماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22195	092_1R.png	missing_headword	Headword	missed		ئەلەڭ-ئەلەڭ	manual_audit	no
+izahliq_lughet_2011_v1	D01-22209	114_2L.png	missing_headword	Headword	missed		بېشىنى يېمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22226	059_1R.png	missing_headword	Headword	missed		ئانچىنچى	manual_audit	no
+izahliq_lughet_2011_v1	D01-22227	130_2L.png	missing_headword	Headword	missed		بەرپاچىلىق مائارىپى	manual_audit	no
+izahliq_lughet_2011_v1	D01-22228	133_1R.png	missing_headword	Headword	missed		بەشىنچى تەزىم چېيى	manual_audit	no
+izahliq_lughet_2011_v1	D01-22230	196_2L.png	missing_headword	Headword	missed		پانىيلىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22231	210_2L.png	missing_headword	Headword	missed		پەيمانلىماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22233	236_1R.png	missing_headword	Headword	missed		پىژ-پىژ قىلىپ كۆيمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22234	239_1R.png	missing_headword	Headword	missed		پىكىرلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22235	253_1R.png	missing_headword	Headword	missed		تاش چىشلىۋالغاندەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22236	253_1R.png	missing_headword	Headword	missed		تاشنى تاياققا تاڭماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22237	253_1R.png	missing_headword	Headword	missed		تاش يەپ قۇم چىقىرىدىغان	manual_audit	no
+izahliq_lughet_2011_v1	D01-22238	261_2L.png	missing_headword	Headword	missed		تام تەشتى ← تام تېشەر	manual_audit	no
+izahliq_lughet_2011_v1	D01-22239	291_2L.png	missing_headword	Headword	missed		توپىسىنى تۇرپانغا ئۇچۇرماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22240	294_2L.png	missing_headword	Headword	missed		تورغا چىقماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22241	301_1R.png	missing_headword	Headword	found_rejected_round1		توقلانماق	manual_audit	yes
+izahliq_lughet_2011_v1	D01-22242	339_2L.png	missing_headword	Headword	missed		تېپىلمايدىغان	manual_audit	no
+izahliq_lughet_2011_v1	D01-22243	359_2L.png	missing_headword	Headword	missed		تىلغا ئالغۇچىلىكى يوق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22246	418_1R.png	missing_headword	Headword	missed		چۇخچىلاتماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22247	442_2L.png	missing_headword	Headword	missed		چىگىندان	manual_audit	no
+izahliq_lughet_2011_v1	D01-22248	454_1R.png	missing_headword	Headword	missed		خاڭگا يىللىق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22249	465_2L.png	missing_headword	Headword	missed		خوجا بېكە	manual_audit	no
+izahliq_lughet_2011_v1	D01-22250	477_1R.png	missing_headword	Headword	missed		خىراجەتلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22251	549_2L.png	missing_headword	Headword	missed		روياپقا چىقماق	manual_audit	no
+izahliq_lughet_2011_v1	D01-22266	570_1R.png	missing_headword	Headword	missed		زېمىن سىرتى ھوقۇقى	manual_audit	no
+izahliq_lughet_2011_v1	D01-22267	574_1R.png	missing_headword	Headword	missed		زىننەتلەشمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22268	574_1R.png	missing_headword	Headword	missed		زىننەتلەنمەك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22269	597_1R.png	missing_headword	Headword	missed		سايىۋەنلىك	manual_audit	no
+izahliq_lughet_2011_v1	D01-22270	629_1R.png	missing_headword	Headword	missed		سۆكتۈرۈلمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-00192	721_2L.png	wrong_characters	Headword	missed	فىنەك	فىنىك	manual_audit	no
+izahliq_lughet_2011_v2	D02-00193	721_2L.png	wrong_characters	Headword	missed	فىنەك ئەلىپبەسى	فىنىك ئېلىپبەسى	manual_audit	no
+izahliq_lughet_2011_v2	D02-00320	727_2L.png	wrong_characters	Headword	missed	قاتلام	قاتلام - قاتلام	manual_audit	no
+izahliq_lughet_2011_v2	D02-00502	735_2L.png	wrong_characters	Headword	missed	قارس - قورس	قارس - قۇرس	comparison_2009	no
+izahliq_lughet_2011_v2	D02-00503	735_2L.png	wrong_characters	Headword	missed	قارسلىداتماق	قارسىلداتماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-00580	738_2L.png	wrong_characters	Headword	missed	قارىقوش	قارىقۇش	comparison_2009	no
+izahliq_lughet_2011_v2	D02-00623	740_2L.png	wrong_characters	Headword	missed	قارىياق	قارىياڭاق	manual_audit	no
+izahliq_lughet_2011_v2	D02-00624	740_2L.png	wrong_characters	Headword	missed	قارىچىلاپ	قارىيچىلاپ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-00625	740_2L.png	wrong_characters	Headword	missed	قارىخانا	قارىيخانا	comparison_2009	no
+izahliq_lughet_2011_v2	D02-00670	742_1R.png	wrong_characters	Headword	found_rejected_round1	قاس - قۇس	قاس - قاس	manual_audit	yes
+izahliq_lughet_2011_v2	D02-00687	742_2L.png	wrong_characters	Headword	missed	قاسماق	قاسىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-00688	742_2L.png	wrong_characters	Headword	missed	قاسماق	قاسىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-00738	744_1R.png	wrong_characters	Headword	missed	قاغا- قوزغۇن	قاغا - قۇزغۇن	comparison_2009	no
+izahliq_lughet_2011_v2	D02-00785	745_2L.png	wrong_characters	Headword	missed	قاقشاماق	قاقشىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-00885	749_2L.png	wrong_characters	Headword	missed	قالون	قالۇن	comparison_2009	no
+izahliq_lughet_2011_v2	D02-01182	761_1R.png	wrong_characters	Headword	missed	قەبرەچىلىك	قەبرىچىلىك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-01236	763_1R.png	wrong_characters	Headword	missed	قەدر	قەدىر	comparison_2009	no
+izahliq_lughet_2011_v2	D02-01237	763_1R.png	wrong_characters	Headword	missed	قەدر كېچىسى	قەدىر كېچىسى	comparison_2009	no
+izahliq_lughet_2011_v2	D02-01382	767_2L.png	wrong_characters	Headword	missed	قەيىت	قەيت	comparison_2009	no
+izahliq_lughet_2011_v2	D02-01676	777_2L.png	wrong_characters	Headword	missed	قوڭيوغان	قوڭىيوغان	manual_audit	no
+izahliq_lughet_2011_v2	D02-01733	779_2L.png	wrong_characters	Headword	missed	قوللاتغۇزماق ← قوللاتماق	قوللاتقۇزماق ← قوللاتماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-01748	779_2L.png	wrong_characters	Headword	missed	قولچە	قولىچە	manual_audit	no
+izahliq_lughet_2011_v2	D02-01749	779_2L.png	wrong_characters	Headword	missed	قولدا	قولىدا	manual_audit	no
+izahliq_lughet_2011_v2	D02-01833	783_1R.png	wrong_characters	Headword	missed	قويۇقتاش ← پولۆ	قويۇقئاش ← پولۇ	manual_audit	no
+izahliq_lughet_2011_v2	D02-01834	783_1R.png	wrong_characters	Headword	missed	قويۇق - سويۇق	قويۇق - سۇيۇق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-02019	789_1R.png	wrong_characters	Headword	missed	قۇرۇماق	قۇرىماق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-02417	801_2L.png	wrong_characters	Headword	missed	قىرسىلدىماق	قىرسلىماق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-02529	805_1R.png	wrong_characters	Headword	missed	قىزىقشماق	قىزىقىشماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-02599	807_2L.png	wrong_characters	Headword	missed	قىسسەخان	قىسسىخان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-02600	807_2L.png	wrong_characters	Headword	missed	قىسسەخانلىق	قىسسىخانلىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-02643	809_1R.png	wrong_characters	Headword	found_rejected_round1	قىسم	قىسىم	manual_audit	yes
+izahliq_lughet_2011_v2	D02-02686	810_2L.png	wrong_characters	Headword	missed	قىڭغىر - سېڭغىر	قىڭغىر - سىڭغىر	comparison_2009	no
+izahliq_lughet_2011_v2	D02-02690	810_2L.png	wrong_characters	Headword	missed	قىڭغىيشىشماق	قىڭغىيىشماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-02958	820_1R.png	wrong_characters	Headword	missed	كاتىيوشا	كاتيۇشا	manual_audit	no
+izahliq_lughet_2011_v2	D02-03020	822_2L.png	wrong_characters	Headword	missed	كارتىلدىشماق	كارتىلداشماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-03058	823_2L.png	wrong_characters	Headword	missed	كاز	كاژ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03102	825_1R.png	wrong_characters	Headword	missed	كاسلىق	كاسىلىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03104	825_1R.png	wrong_characters	Headword	missed	كاسمىق	كاسىمىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03159	827_1R.png	wrong_characters	Headword	missed	كالامتىپس	كالامىتېس	manual_audit	no
+izahliq_lughet_2011_v2	D02-03167	827_1R.png	wrong_characters	Headword	missed	كالپۇكنى چىشلىمەك	كالپۇكىنى چىشلىمەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03242	829_2L.png	wrong_characters	Headword	missed	كالكومشار	كالىكومشار	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03243	829_2L.png	wrong_characters	Headword	missed	كالكومشارلىق	كالىكومشارلىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03268	830_2L.png	wrong_characters	Headword	missed	كاملا	كامىلا	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03370	834_1R.png	wrong_characters	Headword	missed	كەپسىزلىشمەك	كەپسىزلەشمەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03408	835_2L.png	wrong_characters	Headword	missed	كەترا	كەتىرا	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03410	835_2L.png	wrong_characters	Headword	missed	كەتمەك	كەتىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-03471	837_2L.png	wrong_characters	Headword	missed	كەسەك	كەسكەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03472	838_1R.png	wrong_characters	Headword	missed	كەسكەچى ← خەتنىچى	كەسكەكچى ← خەتنىچى	manual_audit	no
+izahliq_lughet_2011_v2	D02-03508	839_2L.png	wrong_characters	Headword	missed	كەشنى قولتۇقلىماق	كەشىنى قولتۇقلىماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03511	839_2L.png	wrong_characters	Headword	missed	كەشنى قېقىپ	كەشىنى قېقىپ	manual_audit	no
+izahliq_lughet_2011_v2	D02-03561	841_2L.png	wrong_characters	Headword	missed	كەلگۈسىشۇناسلىق	كەلگۈسشۇناسلىق	manual_audit	no
+izahliq_lughet_2011_v2	D02-03626	845_1R.png	wrong_characters	Headword	missed	كەنجەھەر	كەنجەر	manual_audit	no
+izahliq_lughet_2011_v2	D02-03650	846_1R.png	wrong_characters	Headword	missed	كەينى	كەين	comparison_2009	yes
+izahliq_lughet_2011_v2	D02-03689	847_2L.png	wrong_characters	Headword	missed	كوداك	كوداڭ	manual_audit	no
+izahliq_lughet_2011_v2	D02-03699	847_2L.png	wrong_characters	Headword	missed	كوراج	كوراچ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03888	854_2L.png	wrong_characters	Headword	missed	كونتېنېنت	كونتېنېت	manual_audit	no
+izahliq_lughet_2011_v2	D02-03889	854_2L.png	wrong_characters	Headword	missed	كونتېنېنتال	كونتېنېتال	manual_audit	no
+izahliq_lughet_2011_v2	D02-03943	856_1R.png	wrong_characters	Headword	missed	كۇپايەلەنمەك	كۇپايىلەنمەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-03992	857_2L.png	wrong_characters	Headword	missed	كۇسۇلدىشماق	كۇسۇلداشماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-04022	858_2L.png	wrong_characters	Headword	missed	كۈلى	كۇلى	manual_audit	no
+izahliq_lughet_2011_v2	D02-04101	861_1R.png	wrong_characters	Headword	missed	كۆتۈر كۆدە-كۆرپەڭنى ← كۆتۈر قاسقىنىڭنى	كۆتۈر كۈدە-كۆرپەڭنى ← كۆتۈر قاسقىنىڭنى	manual_audit	no
+izahliq_lughet_2011_v2	D02-04125	862_1R.png	wrong_characters	Headword	missed	كۆتۆھلىك	كۆتۋەللىك	manual_audit	no
+izahliq_lughet_2011_v2	D02-04264	867_1R.png	wrong_characters	Headword	missed	كۆزلىرىنى ئوينىتماق	كۆزلىرىنى ئويناتماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-04341	869_2L.png	wrong_characters	Headword	missed	كۆشگۈچىلەر	كۆشىگۈچىلەر	comparison_2009	no
+izahliq_lughet_2011_v2	D02-04386	871_1R.png	wrong_characters	Headword	missed	كۆكسولتان	كۆكسۇلتان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-04414	872_1R.png	wrong_characters	Headword	found_rejected_round1	كۆكۇمتۇل	كۆكۈمتۇل	manual_audit	yes
+izahliq_lughet_2011_v2	D02-04431	872_2L.png	wrong_characters	Headword	missed	كۆڭلەكچەن	كۆڭلەكچان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-04577	876_1R.png	wrong_characters	Headword	missed	كۆپ	كۈپ	manual_audit	no
+izahliq_lughet_2011_v2	D02-04593	876_2L.png	wrong_characters	Headword	missed	كۈجەدان	كۈجىدان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-04627	878_1R.png	wrong_characters	Headword	accepted_overturned	كۈچىمەك	كۈچەنمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-04715	880_2L.png	wrong_characters	Headword	missed	كۈمۈشۆرۈك	كۈمۈشئۆرۈك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-04728	881_1R.png	wrong_characters	Headword	missed	كۈنچىچەك	كۈنچېچەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-04813	883_2L.png	wrong_characters	Headword	missed	كېپەتەرلىك	كېتەرلىك	manual_audit	no
+izahliq_lughet_2011_v2	D02-04957	888_2L.png	wrong_characters	Headword	missed	كېمەچى	كېمىچى	comparison_2009	no
+izahliq_lughet_2011_v2	D02-04958	888_2L.png	wrong_characters	Headword	missed	كېمەچىلىك	كېمىچىلىك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-05008	890_2L.png	wrong_characters	Headword	missed	كىتسمان	كىتسىمان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-05032	891_2L.png	missing_headword	Headword	found_rejected_round1		كىراخماللاتماق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-05079	892_2L.png	wrong_characters	Headword	missed	كىرلەشكۈ	كىرلىشەڭگۈ	manual_audit	no
+izahliq_lughet_2011_v2	D02-05135	895_1R.png	wrong_characters	Headword	missed	كىسپېنوتىم	كىسېنوتىم	manual_audit	no
+izahliq_lughet_2011_v2	D02-05136	895_1R.png	wrong_characters	Headword	missed	كىسپېنون	كىسېنون	manual_audit	no
+izahliq_lughet_2011_v2	D02-05474	906_2L.png	wrong_characters	Headword	missed	گەگتەمەل	گەگىتمەل	manual_audit	no
+izahliq_lughet_2011_v2	D02-05506	907_1R.png	wrong_characters	Headword	missed	گوسسامپىنوس	گوسسامپىنۇس	manual_audit	no
+izahliq_lughet_2011_v2	D02-05816	916_2L.png	wrong_characters	Headword	missed	گۈلشۆۋاق	گۈلشىۋاق	manual_audit	no
+izahliq_lughet_2011_v2	D02-05901	919_1R.png	wrong_characters	Headword	missed	گېكتولىتر	گېكتولىتىر	comparison_2009	no
+izahliq_lughet_2011_v2	D02-05966	922_1R.png	wrong_characters	Headword	missed	گىجەكلىشمەك	گىجەكلەشمەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-06131	927_1R.png	wrong_characters	Headword	missed	گىمناستكا	گىمناستىكا	comparison_2009	no
+izahliq_lughet_2011_v2	D02-06309	934_1R.png	wrong_characters	Headword	missed	لايداك	لايداڭ	manual_audit	no
+izahliq_lughet_2011_v2	D02-06317	934_2L.png	wrong_characters	Headword	missed	لايقالاندۇرماق	لايقىلاندۇرماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-06318	934_2L.png	wrong_characters	Headword	missed	لايقالانماق	لايقىلانماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-06404	936_2L.png	wrong_characters	Headword	accepted_overturned	لەشكەربى	لەشكەرىي	manual_audit	yes
+izahliq_lughet_2011_v2	D02-06404	936_2L.png	wrong_characters	Headword	missed	لەشكەرىي	لەشكىرىي	manual_audit	yes
+izahliq_lughet_2011_v2	D02-06441	938_1R.png	wrong_characters	Headword	missed	لەلىشۇ	لەلىشۆ	manual_audit	no
+izahliq_lughet_2011_v2	D02-06447	938_1R.png	wrong_characters	Headword	missed	لەمشەرمەك	لەمشىرمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-06505	940_1R.png	wrong_characters	Headword	missed	لوژۇك	لوزۇڭ	manual_audit	no
+izahliq_lughet_2011_v2	D02-06545	941_1R.png	wrong_characters	Headword	missed	لولاك	لولاڭ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-06546	941_1R.png	wrong_characters	Headword	missed	لولاك	لولاڭ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-06568	941_2L.png	wrong_characters	Headword	missed	لۇنخور	لۇنخۇر	comparison_2009	no
+izahliq_lughet_2011_v2	D02-06586	942_1R.png	wrong_characters	Headword	missed	لى	لې	manual_audit	no
+izahliq_lughet_2011_v2	D02-06590	942_1R.png	wrong_characters	Headword	missed	لېپىز	لېپەز	comparison_2009	no
+izahliq_lughet_2011_v2	D02-06759	948_2L.png	wrong_characters	Headword	missed	ماتاقچۆن	ماتاقچىۋىن	manual_audit	no
+izahliq_lughet_2011_v2	D02-06830	951_1R.png	wrong_characters	Headword	missed	ماچىگۈچو	ماچىگۇچو	manual_audit	no
+izahliq_lughet_2011_v2	D02-06971	955_2L.png	wrong_characters	Headword	missed	ماشىرا	ماشپىرا	manual_audit	no
+izahliq_lughet_2011_v2	D02-07101	960_1R.png	wrong_characters	Headword	missed	ماڭقىسى چۆۋۈلمەك	ماڭقىسى چۇۋۇلماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-07164	962_2L.png	wrong_characters	Headword	missed	مامرانچىن	مامىرانچىن	comparison_2009	no
+izahliq_lughet_2011_v2	D02-07167	963_1R.png	wrong_characters	Headword	missed	مانا ئەمىسە	مانا ئەمىسە دەپ	manual_audit	no
+izahliq_lughet_2011_v2	D02-07168	963_1R.png	wrong_characters	Headword	missed	مانا مەن	مانا مەن دەپ	manual_audit	no
+izahliq_lughet_2011_v2	D02-07216	964_2L.png	wrong_characters	Headword	missed	مانماق	مانىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-07217	964_2L.png	wrong_characters	Headword	missed	مانھوت	مانىھوت	comparison_2009	no
+izahliq_lughet_2011_v2	D02-07433	971_2L.png	wrong_characters	Headword	missed	مەدەھىيە	مەدھىيە	comparison_2009	no
+izahliq_lughet_2011_v2	D02-07483	973_1R.png	wrong_characters	Headword	missed	مەرگاپ	مەركاپ	manual_audit	no
+izahliq_lughet_2011_v2	D02-07592	977_2L.png	wrong_characters	Headword	missed	مەسخىرەچى	مەسخىرىچى	manual_audit	no
+izahliq_lughet_2011_v2	D02-07658	980_1R.png	wrong_characters	Headword	missed	مەشلەك	مەشلىك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-07728	982_1R.png	wrong_characters	Headword	missed	مەڭگۈ	مەڭكۇ	manual_audit	yes
+izahliq_lughet_2011_v2	D02-07769	983_2L.png	wrong_characters	Headword	missed	مەمھەم	مەممەم	comparison_2009	no
+izahliq_lughet_2011_v2	D02-07871	987_1R.png	wrong_characters	Headword	missed	مەنىۋى مەدەنىيەت	مەنىۋى مەدەنىيلىك	manual_audit	no
+izahliq_lughet_2011_v2	D02-08071	994_1R.png	wrong_characters	Headword	missed	موكىسمان	موكىسىمان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-08333	1002_2L.png	wrong_characters	Headword	missed	مۇرغىلەشمەك	مۇرغىلەكلەشمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-08629	1013_2L.png	wrong_characters	Headword	missed	مۇنتەزىم	مۇنتىزىم	comparison_2009	no
+izahliq_lughet_2011_v2	D02-08630	1013_2L.png	wrong_characters	Headword	missed	مۇنتەزىملاشتۇرۇلماق	مۇنتىزىملاشتۇرۇلماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-08631	1013_2L.png	wrong_characters	Headword	missed	مۇنتەزىملاشماق	مۇنتىزىملاشماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-08632	1013_2L.png	wrong_characters	Headword	missed	مۇنتەزىملىق	مۇنتىزىملىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-08660	1014_1R.png	wrong_characters	Headword	missed	مۇنۇكوم	مۇنۇكۇم	manual_audit	no
+izahliq_lughet_2011_v2	D02-08834	1020_1R.png	wrong_characters	Headword	missed	مۈگۈرۈ	مۈكۈرۈ	manual_audit	no
+izahliq_lughet_2011_v2	D02-08850	1020_1R.png	wrong_characters	Headword	missed	مۈلكى	مۈلكىي	comparison_2009	no
+izahliq_lughet_2011_v2	D02-08944	1023_2L.png	wrong_characters	Headword	missed	مېگاوم	مېگائوم	comparison_2009	no
+izahliq_lughet_2011_v2	D02-09122	1029_2L.png	wrong_characters	Headword	missed	مىزەممەتى	مىزەممىتى	manual_audit	no
+izahliq_lughet_2011_v2	D02-09127	1029_2L.png	wrong_characters	Headword	found_rejected_round1	مىزگان	مىژگان	manual_audit	yes
+izahliq_lughet_2011_v2	D02-09193	1032_1R.png	wrong_characters	Headword	missed	مىشىلدىشماق	مىشىلداشماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-09268	1034_2L.png	wrong_characters	Headword	missed	مىگەن	مىڭگەن	comparison_2009	no
+izahliq_lughet_2011_v2	D02-09528	1043_1R.png	wrong_characters	Headword	missed	ناشپەكەر	ناشېكەر	manual_audit	no
+izahliq_lughet_2011_v2	D02-09566	1044_1R.png	wrong_characters	Headword	accepted_overturned	نامى ئۇلۇغ، سۇپرىسى قۇرۇق ← ئېتى ئۇلۇغ سوپرىسى قۇرۇق	نامى ئۇلۇغ، سۈپرىسى قۇرۇق ← ئېتى ئۇلۇغ، سۇپرىسى قۇرۇق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-09624	1046_1R.png	wrong_characters	Headword	missed	نامى	نامىي	comparison_2009	no
+izahliq_lughet_2011_v2	D02-09733	1050_1R.png	wrong_characters	Headword	missed	نەپسى تاقىللىماق	نەپسى تاقىلدىماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-09790	1051_2L.png	wrong_characters	Headword	missed	نەزەردىن چۈشمەك	نەزىرىدىن چۈشمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-09846	1054_1R.png	wrong_characters	Headword	missed	نەسىللىنىش	نەسىللەنمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-09968	1057_2L.png	wrong_characters	Headword	missed	نوپاسماق	نوپباسماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-10132	1064_1R.png	wrong_characters	Headword	missed	نى	نې	manual_audit	no
+izahliq_lughet_2011_v2	D02-10166	1065_2L.png	wrong_characters	Headword	missed	نېپچاق	نېغىچاق	manual_audit	no
+izahliq_lughet_2011_v2	D02-10167	1065_2L.png	wrong_characters	Headword	missed	نېفىت	نېفېلىن	manual_audit	yes
+izahliq_lughet_2011_v2	D02-10308	1070_2L.png	wrong_characters	Headword	missed	نىقابلىنماق	نىقابلىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-10751	1086_2L.png	wrong_characters	Headword	missed	ھە - پە	ھە - پە دېيىشمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-10768	1087_1R.png	wrong_characters	Headword	missed	ھەپىرەڭ	ھەپشىمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-10793	1088_1R.png	wrong_characters	Headword	missed	ھەددى - ھېسابى	ھەددى - ھېساب	comparison_2009	no
+izahliq_lughet_2011_v2	D02-10867	1091_1R.png	wrong_characters	Headword	missed	ھەرىلىنمەك	ھەرىلەنمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-10971	1095_1R.png	wrong_characters	Headword	missed	ھەقىقەتچىللىك	ھەقىقەتچىللىق	manual_audit	no
+izahliq_lughet_2011_v2	D02-11009	1096_2L.png	wrong_characters	Headword	missed	ھەمقەدىر	ھەمتەقدىر	manual_audit	no
+izahliq_lughet_2011_v2	D02-11015	1096_2L.png	wrong_characters	Headword	missed	ھەمدەستىخان	ھەمداستىخان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-11054	1098_1R.png	wrong_characters	Headword	missed	ھەممىنى بىر تاياققا ھەيدىمەك	ھەممىنى بىر تاياقتا ھەيدىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-11065	1098_2L.png	wrong_characters	Headword	missed	ھەنۋا	ھەننىۋا	manual_audit	no
+izahliq_lughet_2011_v2	D02-11123	1100_2L.png	wrong_characters	Headword	missed	ھوت بۇرجى	ھوت بۇرچى	manual_audit	no
+izahliq_lughet_2011_v2	D02-11351	1108_2L.png	wrong_characters	Headword	accepted_overturned	ھۈپلىتىپ قويماق	ھۆپلەتمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-11351	1108_2L.png	wrong_characters	Headword	missed	ھۆپلەتمەك	ھۈپلەتمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-11848	1127_2L.png	wrong_characters	Headword	missed	ئوردو ← ئوردو تىلى	ئوردۇ ← ئوردۇ تىلى	comparison_2009	no
+izahliq_lughet_2011_v2	D02-11849	1127_2L.png	wrong_characters	Headword	missed	ئوردو تىلى	ئوردۇ تىلى	manual_audit	no
+izahliq_lughet_2011_v2	D02-11976	1132_2L.png	wrong_characters	Headword	missed	ئوسمى	ئوسمىي	manual_audit	no
+izahliq_lughet_2011_v2	D02-12003	1133_2L.png	wrong_characters	Headword	found_rejected_round1	ئوشۇقلوق	ئوشۇقلۇق	comparison_2009	yes
+izahliq_lughet_2011_v2	D02-12008	1134_1R.png	wrong_characters	Headword	missed	ئوغرى باغ	ئوغرى باغ تاسما	manual_audit	no
+izahliq_lughet_2011_v2	D02-12107	1137_1R.png	wrong_characters	Headword	missed	ئوقىلان	ئوقيىلان	manual_audit	no
+izahliq_lughet_2011_v2	D02-12267	1143_1R.png	wrong_characters	Headword	missed	ئون ئىككى مۇچەل	ئون ئىككى مۈچەل	comparison_2009	no
+izahliq_lughet_2011_v2	D02-12764	1163_1R.png	wrong_characters	Headword	found_rejected_round1	ئۇقاق	ئۇقار	manual_audit	yes
+izahliq_lughet_2011_v2	D02-12802	1164_2L.png	wrong_characters	Headword	missed	ئۇلنى چىڭدىماق	ئۇلىنى چىڭدىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-12803	1164_2L.png	wrong_characters	Headword	missed	ئۇلنى قۇرماق	ئۇلىنى قۇرماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-12804	1164_2L.png	wrong_characters	Headword	missed	ئۇلنى كولىماق	ئۇلىنى كولىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-12870	1167_1R.png	wrong_characters	Headword	missed	ئۇمۇۋالنىك	ئۇمىۋالنىك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-12903	1168_1R.png	wrong_characters	Headword	missed	ئۇنماق	ئۇنىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-12930	1169_1R.png	wrong_characters	Headword	missed	ئۇۋالىچىلىق	ئۇۋالچىلىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-13067	1174_1R.png	wrong_characters	Headword	missed	ئۆتەلەنمەك	ئۆتەلمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-13129	1177_1R.png	wrong_characters	Headword	missed	ئۆتەنە	ئۆتىنە	manual_audit	no
+izahliq_lughet_2011_v2	D02-13345	1186_1R.png	wrong_characters	Headword	missed	ئۆشەشمەك	ئۆشەمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-13406	1188_2L.png	missing_headword	Headword	found_rejected_round1		ئۆڭتۈرتمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-13504	1191_2L.png	wrong_characters	Headword	missed	ئۆمەچكىلىمەك	ئۆمچىكلىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-13507	1191_2L.png	wrong_characters	Headword	missed	ئۆمەكەن	ئۆمكەن	comparison_2009	no
+izahliq_lughet_2011_v2	D02-13528	1192_2L.png	wrong_characters	Headword	missed	ئۆنچەمەس	ئۆنجىمەس	manual_audit	no
+izahliq_lughet_2011_v2	D02-13583	1195_1R.png	wrong_characters	Headword	missed	ئۈجمە پىش، ئاغزىمغا چۈش	ئۈجمە پىش، ئاغزىمغا چۈش دېمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-13590	1195_2L.png	wrong_characters	Headword	missed	ئۈجۈلمەك	ئۈجۈلىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-13723	1201_1R.png	wrong_characters	Headword	accepted_overturned	ئۇشقىرتىلماق	ئۈشقىرتىلماق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-13783	1202_2L.png	wrong_characters	Headword	missed	ئۈمچەيىشمەك	ئۈمچىيىشمەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-13976	1209_2L.png	wrong_characters	Headword	missed	ۋاستە	ۋاسىتە	comparison_2009	no
+izahliq_lughet_2011_v2	D02-14203	1218_1R.png	wrong_characters	Headword	missed	ۋەلىي	ۋەلىي نېمەت	manual_audit	no
+izahliq_lughet_2011_v2	D02-14343	1222_2L.png	wrong_characters	Headword	missed	ۋىسالغا يەتمەك	ۋىسالىغا يەتمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-14345	1223_1R.png	wrong_characters	Headword	missed	ۋىسكوزمېتىر	ۋىسكوزىمېتىر	manual_audit	no
+izahliq_lughet_2011_v2	D02-14465	1227_2L.png	wrong_characters	Headword	missed	ئېتىكلىق	ئېتىكىلىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-14551	1230_2L.png	wrong_characters	Headword	missed	ئېرفان	ئېرپان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-14601	1232_2L.png	wrong_characters	Headword	missed	ئېسەلىنمەك	ئېسەلەنمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-14608	1232_2L.png	wrong_characters	Headword	missed	ئېسەنگىرەمەك	ئېسەنگىرىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-14641	1234_1R.png	wrong_characters	Headword	missed	ئېشەك ئوچىسى	ئېشەك ئۇچىسى	comparison_2009	no
+izahliq_lughet_2011_v2	D02-14642	1234_1R.png	wrong_characters	Headword	missed	ئېشەكى بەش تەڭگە، توقۇمى ئون تەڭگە بولماق	ئېشىكى بەش تەڭگە، توقۇمى ئون تەڭگە بولماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-14643	1234_1R.png	wrong_characters	Headword	missed	ئېشەكى تۆت چىشلىق بولماق	ئېشىكى تۆت چىشلىق بولماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-14644	1234_1R.png	wrong_characters	Headword	missed	ئېشەكى ئۈچ تەڭگە، توقۇمى بەش تەڭگە بولماق ← ئېشەكى بەش تەڭگە، توقۇمى ئون تەڭگە بولماق	ئېشىكى ئۈچ تەڭگە، توقۇمى بەش تەڭگە بولماق ← ئېشىكى بەش تەڭگە، توقۇمى ئون تەڭگە بولماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-14645	1234_1R.png	wrong_characters	Headword	missed	ئېشەكىنى بېقىپ، تېزىكىنى تەرمەك	ئېشىكىنى بېقىپ، تېزىكىنى تەرمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-14707	1236_1R.png	wrong_characters	Headword	missed	ئېغىز گارمونى	ئېغىز گارمۇنى	manual_audit	no
+izahliq_lughet_2011_v2	D02-14837	1241_1R.png	wrong_characters	Headword	missed	ئېڭەك قوۋۇشتۇرماق	ئېڭەك قوشتۇرماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-14953	1245_1R.png	wrong_characters	Headword	missed	ئېمۇلسىيەلەنمەك	ئېمۇلسىيەلىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-15019	1247_2L.png	wrong_order	Headword	found_rejected_round1	ئېۋەنلىك	ئېۋەنسىز	manual_audit	yes
+izahliq_lughet_2011_v2	D02-15020	1247_2L.png	wrong_order	Headword	found_rejected_round1	ئېۋەنسىز	ئېۋەنلىك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-15207	1257_1R.png	wrong_characters	Headword	missed	ئىچ پوشماق	ئىچ پۇشماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-15218	1257_2L.png	wrong_characters	Headword	missed	ئىچى بوشماق	ئىچى بوشىماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-15263	1259_1R.png	wrong_characters	Headword	missed	ئىچ - قارنىنى بىلەمەك	ئىچ - قارنىنى بىلمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-15390	1264_1R.png	wrong_characters	Headword	missed	ئىرادەچىلىك	ئىرادىچىلىك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-15444	1266_1R.png	wrong_characters	Headword	missed	ئىرىمچەك	ئىرىمچىك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-15490	1268_2L.png	wrong_characters	Headword	missed	ئىز-دېرەكلەمەك	ئىز-دېرەكلىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-15545	1270_2L.png	wrong_characters	Headword	missed	ئىزولياتسىيەلەمەك	ئىزولياتسىيەلىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-15788	1280_2L.png	wrong_characters	Headword	missed	ئىسلامى	ئىسلامىي	manual_audit	no
+izahliq_lughet_2011_v2	D02-15963	1287_2L.png	wrong_characters	Headword	missed	ئىشمەر	ئىشمىر	manual_audit	no
+izahliq_lughet_2011_v2	D02-16030	1290_2L.png	wrong_characters	Headword	missed	ئىككى توغقان	ئىككى تۇغقان	comparison_2009	no
+izahliq_lughet_2011_v2	D02-16057	1291_2L.png	wrong_characters	Headword	missed	ئىككىلەنمەچى	ئىككىلەمچى	manual_audit	no
+izahliq_lughet_2011_v2	D02-16063	1292_1R.png	wrong_characters	Headword	missed	ئىككىنچى جو	ئىككىنچى جۇ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-16093	1293_1R.png	wrong_characters	Headword	missed	ئىڭەلەمەك	ئىڭەلىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-16130	1294_2L.png	wrong_characters	Headword	missed	ئىلەڭ	ئىلەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-16133	1294_2L.png	wrong_characters	Headword	missed	ئىلەڭگۈتەڭ	ئىلەڭگۈتمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-16178	1296_1R.png	wrong_characters	Headword	missed	ئىلگىرىلىتىلمەك	ئىلگىرىلەتمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-16179	1296_1R.png	wrong_characters	Headword	missed	ئىلگىرىلىتىشمەك	ئىلگىرىلەشمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-16218	1297_2L.png	wrong_characters	Headword	missed	ئىلۆھ	ئىلۋە	manual_audit	no
+izahliq_lughet_2011_v2	D02-16237	1298_1R.png	wrong_characters	Headword	missed	ئىلىكتەلمەك	ئىلىكدىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-16240	1298_2L.png	wrong_characters	Headword	missed	ئىللىماق	ئىلىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-16351	1302_2L.png	wrong_characters	Headword	missed	ئىنئانچى	ئىنانچى	manual_audit	no
+izahliq_lughet_2011_v2	D02-16364	1303_1R.png	wrong_characters	Headword	missed	ئىنتىرادا	ئىنترادا	comparison_2009	no
+izahliq_lughet_2011_v2	D02-16368	1303_1R.png	wrong_characters	Headword	missed	ئىنتېرفېرون	ئىنتېرفېرىن	manual_audit	no
+izahliq_lughet_2011_v2	D02-16520	1309_2L.png	wrong_characters	Headword	missed	ئىنلىق	ئىنىلىق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-16619	1314_1R.png	wrong_characters	Headword	missed	ياتاك	ياتاڭ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-16691	1317_1R.png	wrong_characters	Headword	missed	يادچى	يادىچى	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17061	1332_2L.png	wrong_characters	Headword	missed	يالتىرماق	يالتىرىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-17145	1335_2L.png	wrong_characters	Headword	missed	ياماق-چۆمەك	ياماق-چۈمەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17208	1338_1R.png	wrong_characters	Headword	missed	يانتوق	يانتۇق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17373	1345_1R.png	wrong_characters	Headword	missed	يەرەمەنكە	يەرمەنكە	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17419	1347_1R.png	wrong_characters	Headword	missed	يەڭدەمەك	يەڭدىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-17460	1348_2L.png	wrong_characters	Headword	missed	يەلكۈ	يەلكۇ	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17491	1350_1R.png	wrong_characters	Headword	missed	يوبىلىي	يوبىلېي	manual_audit	no
+izahliq_lughet_2011_v2	D02-17510	1350_2L.png	wrong_characters	Headword	missed	يوتقان تېشىدىن	يوتقان تېشىدىن بولغان	manual_audit	no
+izahliq_lughet_2011_v2	D02-17513	1350_2L.png	wrong_characters	Headword	missed	يوتوق	يوتۇق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17514	1350_2L.png	wrong_characters	Headword	missed	يوتوق	يوتۇق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17802	1361_2L.png	wrong_characters	Headword	accepted_overturned	يۇمىلاق	يۇملاق تاۋۇز	manual_audit	yes
+izahliq_lughet_2011_v2	D02-17802	1361_2L.png	wrong_characters	Headword	missed	يۇملاق تاۋۇز	يۇمىلاق تاۋۇز	manual_audit	yes
+izahliq_lughet_2011_v2	D02-17845	1362_2L.png	wrong_characters	Headword	missed	يۆتكەمەك	يۆتكىمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-17846	1362_2L.png	wrong_characters	Headword	missed	يۆتۆك	يۆتۈك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-17880	1364_1R.png	wrong_characters	Headword	missed	يۆلۆتمەك	يۆلۈتمەك	comparison_2009	no
+izahliq_lughet_2011_v2	D02-18013	1369_2L.png	wrong_characters	Headword	missed	يۈزى پولۇ قېلىن	يۈزى پولۇ	manual_audit	no
+izahliq_lughet_2011_v2	D02-18277	1378_2L.png	wrong_characters	Headword	missed	يېشىل چىراغ يېقىپ بېرمەك	يېشىل چىراغ يېقىپ بەرمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-18312	1380_1R.png	wrong_characters	Headword	missed	يېقىن يولماسلىق	يېقىن يولىماسلىق	manual_audit	no
+izahliq_lughet_2011_v2	D02-18455	1387_1R.png	wrong_characters	Headword	missed	يىپتىن يىڭنىسىگىچە	يىپىدىن يىڭنىسىگىچە	manual_audit	no
+izahliq_lughet_2011_v2	D02-18529	1389_2L.png	wrong_characters	Headword	missed	يىغلاغۇ	يىغلاڭغۇ	manual_audit	no
+izahliq_lughet_2011_v2	D02-18580	1392_1R.png	wrong_characters	Headword	missed	يىكتەك	يىكتەك بولۇپ كەتمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-18606	1393_2L.png	wrong_characters	Headword	missed	يىڭنەزىرە	يىڭنىزىرە	comparison_2009	no
+izahliq_lughet_2011_v2	D02-18608	1393_2L.png	wrong_characters	Headword	missed	يىڭنەمىخ	يىڭنىمىخ	manual_audit	no
+izahliq_lughet_2011_v2	D02-18625	1394_1R.png	wrong_characters	Headword	missed	يىلتىزدىن قومۇرۇپ تاشلىماق	يىلتىزىدىن قومۇرۇپ تاشلىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-18626	1394_1R.png	wrong_characters	Headword	missed	يىلتىزدىن قۇرۇتماق ← يىلتىزدىن قومۇرۇپ تاشلىماق	يىلتىزىدىن قۇرۇتماق ← يىلتىزىدىن قومۇرۇپ تاشلىماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-18671	1396_1R.png	wrong_characters	Headword	missed	يىلماق	يىلىماق	comparison_2009	no
+izahliq_lughet_2011_v2	D02-18679	716_2L.png	missing_headword	Headword	found_rejected_round1		فونتانلىق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-18697	1112_2L.png	missing_headword	Headword	found_rejected_round1		ھېقىق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-18701	727_1R.png	missing_headword	Headword	found_rejected_round1		قاتكۆك ← كاللەكبەسەي	manual_audit	yes
+izahliq_lughet_2011_v2	D02-18796	841_2L.png	missing_headword	Headword	found_rejected_round1		كەلدى - باردى ← باردى - كەلدى	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19012	1184_1R.png	missing_headword	Headword	found_rejected_round1		ئۆزلە	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19013	1184_1R.png	missing_headword	Headword	found_rejected_round1		ئۆزلەشتۈرمە	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19014	1184_1R.png	missing_headword	Headword	found_rejected_round1		ئۆزلەشتۈرۈلمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19073	1278_1R.png	missing_headword	Headword	found_rejected_round1		ئىسسىق ئۆتمەك	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19107	1306_1R.png	missing_headword	Headword	found_rejected_round1		ئىندۇكسىيون	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19119	1318_1R.png	missing_headword	Headword	found_rejected_round1		ياراغسىز	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19148	1350_1R.png	missing_headword	Headword	found_rejected_round1		يەھۇدىي دىنى	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19161	1383_2L.png	missing_headword	Headword	found_rejected_round1		يېلىملىق	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19172	972_2L.png	missing_headword	Headword	missed		مەرپە	manual_audit	no
+izahliq_lughet_2011_v2	D02-19173	1000_1R.png	missing_headword	Headword	missed		مۇتلەقلەشتۈرۈلمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-19174	1004_1R.png	missing_headword	Headword	missed		مۇزىكىلىق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19175	1045_2L.png	missing_headword	Headword	missed		ناملىق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19176	1120_1R.png	missing_headword	Headword	missed		ئوپېرالاشتۇرۇشماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19178	1185_1R.png	missing_headword	Headword	missed		ئۆزلىشىملىك	manual_audit	no
+izahliq_lughet_2011_v2	D02-19200	1345_1R.png	missing_headword	Headword	missed		يەرلەشتۈرۈلمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-19201	1372_1R.png	missing_headword	Headword	missed		يۈسۈن	manual_audit	no
+izahliq_lughet_2011_v2	D02-19202	817_1R.png	missing_headword	Headword	missed		ك	manual_audit	no
+izahliq_lughet_2011_v2	D02-19203	893_2L.png	missing_headword	Headword	missed		كىرىدىغان تۆشۈك تاپالماسلىق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19204	903_1R.png	missing_headword	Headword	missed		گېلى پوق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19205	903_1R.png	missing_headword	Headword	missed		گېلى قىچىشماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19206	903_1R.png	missing_headword	Headword	missed		گېلىنى قىسماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19209	938_1R.png	missing_headword	Headword	missed		لەلەڭ	manual_audit	no
+izahliq_lughet_2011_v2	D02-19210	946_1R.png	missing_headword	Headword	missed		لىڭ تاسما	manual_audit	no
+izahliq_lughet_2011_v2	D02-19211	984_1R.png	missing_headword	Headword	missed		مەمۇرىي جازا	manual_audit	no
+izahliq_lughet_2011_v2	D02-19212	1035_1R.png	missing_headword	Headword	missed		مىلەنمەك	manual_audit	no
+izahliq_lughet_2011_v2	D02-19213	1065_2L.png	missing_headword	Headword	missed		نېسىدىن تەلىيىم يوق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19214	1076_1R.png	missing_headword	Headword	missed		ھارسىز	manual_audit	no
+izahliq_lughet_2011_v2	D02-19215	1090_1R.png	missing_headword	Headword	missed		ھەرقانداق قىلغان بىلەن	manual_audit	no
+izahliq_lughet_2011_v2	D02-19216	1117_2L.png	missing_headword	Headword	missed		ھىيلە قىلماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19217	1118_1R.png	missing_headword	Headword	missed		ئو	manual_audit	no
+izahliq_lughet_2011_v2	D02-19218	1140_2L.png	missing_headword	Headword	missed		ئولاش - چولاش	manual_audit	no
+izahliq_lughet_2011_v2	D02-19219	1147_2L.png	missing_headword	Headword	missed		ئويۇن قېپى	manual_audit	no
+izahliq_lughet_2011_v2	D02-19220	1195_2L.png	missing_headword	Headword	missed		ئۈجمىلىك باغقا كىرىپ قالماق	manual_audit	no
+izahliq_lughet_2011_v2	D02-19221	1197_1R.png	missing_headword	Headword	missed		ئۈچىنچى كەسىپ	manual_audit	no
+izahliq_lughet_2011_v2	D02-19222	1283_2L.png	missing_headword	Headword	missed		ئىشىڭنى قىل	manual_audit	no
+izahliq_lughet_2011_v2	D02-19223	1311_1R.png	missing_headword	Headword	found_rejected_round1		ي	manual_audit	yes
+izahliq_lughet_2011_v2	D02-19224	1337_2L.png	missing_headword	Headword	missed		يېنى چىڭ	manual_audit	no
+izahliq_lughet_2011_v2	D02-19225	1342_2L.png	missing_headword	Headword	missed		يەتتە ئەزاسى پۈتۈن	manual_audit	no

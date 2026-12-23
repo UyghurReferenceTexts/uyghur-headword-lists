@@ -86,6 +86,10 @@ INDEX_MATCH = re.compile(
     r"MATCH\(TRIM\((?P<key>[A-Z]+)\d+\),'(?P=sheet)'!\$(?P<keycol>[A-Z]+):",
 )
 
+# Pointers into our own working sheets, which mean nothing to a reader:
+# '[Review_xyz row 3617]' and '(row 18)'.
+WORKING_REF = re.compile(r"\s*(?:\[Review_[^\]]*\]|\(row \d+\))")
+
 replaced_whitespace = 0
 
 
@@ -210,6 +214,7 @@ def export_print_errors(path, label):
                     if raw_v is None:
                         unresolved += 1
             rec[col] = clean(raw_v)
+        rec["note"] = WORKING_REF.sub("", rec.get("note", "")).strip()
         out.append([rec.get(c, "") for c in PRINT_COLUMNS])
     formulas.close()
     values.close()

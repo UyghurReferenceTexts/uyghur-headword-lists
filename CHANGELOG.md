@@ -20,6 +20,51 @@ that row was deleted, not renumbered.
 
 ## [Unreleased]
 
+## [1.5.0] — 2026-12-23
+
+626 entries corrected, 259 headwords added, 59 removed, 29,318 newly verified.
+
+The manual audit of the 2011 explanatory dictionary is finished: a native
+speaker has checked every entry of both volumes against the scans. With the
+2009 imla list (1.4.0), two of the three works are now fully verified, and
+67.5% of all published forms.
+
+Part of the counts below comes from a clean-up of how the lists are built, not
+from new readings of the scans:
+
+- Homonym numerals left at the end of some forms are no longer published as
+  part of the word.
+- A sub-entry printed with a cross-reference (`A ← B`) is now the phrase `A`
+  plus a `-v1` row for `B`, as headwords already were. Until now the arrow was
+  published inside the phrase.
+- Where the 2009 dictionary prints several possessive forms in one pair of
+  parentheses, each form now has its own row (`-i1`, `-i2`, `-i3`) instead of one
+  row holding all three.
+
+### Changed
+- `imla_lughiti_2009` — 43 entries corrected, 85 headwords added, 1 removed.
+- `izahliq_lughet_1990s_v1` — 35 entries corrected, 28 sub-entries added, 4 sub-entries removed, 2 newly verified.
+- `izahliq_lughet_1990s_v2` — 31 entries corrected, 27 sub-entries added, 7 sub-entries removed, 3 newly verified.
+- `izahliq_lughet_1990s_v3` — 40 entries corrected, 4 removed, 35 sub-entries added, 4 sub-entries removed, 1 newly verified.
+- `izahliq_lughet_1990s_v4` — 71 entries corrected, 6 removed, 59 sub-entries added, 4 sub-entries removed, 6 newly verified.
+- `izahliq_lughet_1990s_v5` — 54 entries corrected, 8 removed, 30 sub-entries added, 3 sub-entries removed.
+- `izahliq_lughet_1990s_v6` — 24 entries corrected, 1 removed, 20 sub-entries added, 1 sub-entry removed.
+- `izahliq_lughet_2011_v1` — 183 entries corrected, 101 headwords added, 27 removed, 14,476 newly verified.
+- `izahliq_lughet_2011_v2` — 145 entries corrected, 73 headwords added, 12 removed, 14,830 newly verified.
+
+### Corrected by hand
+* `izahliq_lughet_2011_v1` — 227 OCR misspellings corrected by hand (224 headwords, 3 inflected forms); 2 misprints of the printed book corrected (listed in `audit/print_errors.tsv`); 74 headword rows inserted; 7 entries removed; 15,299 entries newly verified.
+* `izahliq_lughet_2011_v2` — 154 OCR misspellings corrected by hand (all headwords); 55 headword rows inserted; 1 entry removed; 15,209 entries newly verified.
+
+### Added
+- `audit/gemini_recall_2011.tsv` — the errors the model missed in the 2011 dictionary, now that every entry has been checked by hand (693 rows, including the round-1 verdicts that were overturned). The model found 75.6% of the real spelling errors (1,602 of 2,120), 94.6% of the skipped headwords and 97.3% of the cut-off cross-references. Method, exclusions and a reproduction snippet in `audit/README.md`.
+
+### Changed (audit data)
+- `audit/print_errors.tsv` — 23 misprints of the 2011 dictionary added (9 in volume 1, 14 in volume 2; 265 rows in all). Three of the new rows concern a word inside a definition, as their notes say.
+- `audit/spelling_2009_vs_2011.tsv` — `D02-06710`, `D02-11504`, `D02-14676` and `D02-14899` removed: checked against the scan again, the 2011 dictionary prints them as one word, like the 2009 dictionary. `D02-06543` (لۇڭيەن / لوڭيەن) and `D02-12474` (ئۇچقورۇل / ئۇچقۇرۇل) added, and 20 more pairs that came to light because the 2011 form had been corrected, or its row added, after the first comparison. Four of the 20 are coded `variant`; for the other 16 the note gives the preferred form and the reason. 218 pairs.
+- `README.md` — benchmark section: the low accept rates of `extra_row` (2%) and `wrong_order` (0%) in 2011 are now explained. Most of those findings were right but were recorded as `reject` because the row had already been repaired by hand; the earlier conclusion that these classes behave differently in 2011 and the 1990s is withdrawn. The verdicts themselves are unchanged.
+- `excluded/excluded_wordlist.tsv` — 1,113 rows (was 1,105). No new entry was rejected; the difference comes from the build changes above and from corrected rows.
+
 ## [1.4.1] — 2026-12-05
 
 226 entries corrected, 40 headwords added, 6 removed, 2,274 newly verified.

@@ -8,15 +8,16 @@ Every figure in those sections can be recomputed from these files.
 | file | rows | contents |
 |---|---:|---|
 | `gemini_audit.tsv` | 16,149 | every correction proposed during the audit, with the native speaker's verdict |
-| `print_errors.tsv` | 242 | misprints in the printed dictionaries themselves |
+| `print_errors.tsv` | 265 | misprints in the printed dictionaries themselves |
 | `gheyret_crosscheck.tsv` | 1,357 | the 2009 dictionary compared with an independent digitization, each difference resolved against the scan |
 | `gemini_recall.tsv` | 1,628 | 2009 dictionary: every error the model missed, for the recall figures |
-| `spelling_2009_vs_2011.tsv` | 200 | words the 2009 and 2011 dictionaries both print correctly, but spell differently |
+| `gemini_recall_2011.tsv` | 693 | 2011 dictionary: every error the model missed, and the verdicts later overturned |
+| `spelling_2009_vs_2011.tsv` | 218 | words the 2009 and 2011 dictionaries both print correctly, but spell differently |
 
 `gemini_audit.tsv` and `print_errors.tsv` are generated from the dictionary
 workbooks by `export_audit.py` and are not edited by hand.
-`gheyret_crosscheck.tsv`, `gemini_recall.tsv` and `spelling_2009_vs_2011.tsv`
-are exported by hand from review workbooks; no script regenerates them.
+`gheyret_crosscheck.tsv`, `gemini_recall.tsv`, `gemini_recall_2011.tsv` and
+`spelling_2009_vs_2011.tsv` are exported by hand from review workbooks; no script regenerates them.
 
 ## How the audit worked
 
@@ -54,6 +55,11 @@ dictionary (stray parenthetical text, generated mechanically) and 40 `claude`
 rows in the 1990s volumes (mostly possible lost entries). They are kept so the
 file is the complete record of what was reviewed.
 
+**In 2011 a `reject` can mean "already fixed".** 82 of the 83 rejected
+`extra_row` rows, and most of the rejected `missing_headword` rows that are now
+in the list, carry a note such as "manually fixed": the finding was right, but
+the row had been repaired by hand before it was reviewed. See the root README.
+
 **Only `accept` and `reject` count.** 63 rows in the 2009 dictionary carry no
 verdict or a different note, because the error had already been corrected
 before the proposal was reviewed.
@@ -77,12 +83,12 @@ for d in total:
 
 This gives 15,934 proposals and 9,560 accepted (60.0%), as in the root README.
 
-## Recall (2009 dictionary only)
+## Recall: 2009 dictionary
 
 The root README also gives the model's recall for the 2009 dictionary: of the
 real errors on the page, how many it proposed. This needs the full set of
-errors, which exists only for a dictionary audited by hand entry by entry. So
-far that is the 2009 dictionary (v1.4.0).
+errors, which exists only for a dictionary audited by hand entry by entry:
+the 2009 dictionary (v1.4.0) and, below, the 2011 dictionary (v1.5.0).
 
 **How it was counted.** The 2009 workbook as the model's audit left it (the
 state before any manual fix, release 1.3.0) was compared with the workbook
@@ -155,12 +161,79 @@ for c in ("split_parenthetical", "wrong_characters", "missing_headword"):
     print(c, f, m, f"{100 * f / (f + m):.1f}%")
 ```
 
+## Recall: 2011 dictionary
+
+**How it was counted.** The same way as for 2009: the 2011 workbooks as the
+model's audit left them (all accepted fixes applied, the state of releases
+1.1.0 to 1.3.0) were compared with the workbooks after the manual audit,
+headword by headword. Only headwords were in the model's scope, so inflected forms and
+definitions are not counted.
+
+- *Found:* accepted proposals, minus 29 whose text the manual audit overturned,
+  plus rejected proposals whose exact form is now in the list (25 spelling, 50
+  skipped headwords, 7 order).
+- *Missed:* every other headword corrected after that point, and every row inserted whose text
+  existed nowhere among the headwords. A headword the model flagged with a wrong
+  fix counts as missed.
+- *Left out:* misprints of the book; spacing, hyphen, homonym-number and encoding
+  changes; cross-references the OCR had read but put in the definition; inserted
+  homonyms of a headword already in the list (22); 94 inserted rows on scan
+  columns for which the OCR had produced no rows at all; spelling slips in rows
+  added during the audit itself; and hand corrections already in the starting
+  workbooks that no proposal covers (147 spelling, 57 headwords, 13
+  cross-references), since some were made before the model's pass and they cannot
+  be told apart. Rows removed from the list are not scored either.
+
+| class | found | missed | recall |
+|---|---:|---:|---:|
+| `missing_headword` | 991 | 57 | 94.6% |
+| `truncated_arrow_equals` | 251 | 7 | 97.3% |
+| `wrong_characters` | 1,602 | 518 | 75.6% |
+
+### `gemini_recall_2011.tsv`
+
+The columns of `gemini_recall.tsv`, with `dictionary` in front, and these
+differences:
+
+| column | meaning |
+|---|---|
+| `outcome` | also `accepted_overturned`: accepted in round 1, but the text is not what the finished list has. `before` and `after` are the model's `excel_text` and `image_text` |
+| `found_by` | `comparison_2009` (found by comparing with the 2009 list) or `manual_audit` |
+
+To reproduce the table:
+
+```python
+import csv
+from collections import Counter
+
+def rows(name):
+    return csv.DictReader(open(name, encoding="utf-8"),
+                          delimiter="\t", quoting=csv.QUOTE_NONE)
+
+found, missed = Counter(), Counter()
+for r in rows("gemini_audit.tsv"):
+    if (r["dictionary"].startswith("izahliq_lughet_2011")
+            and r["finder"] == "gemini" and r["decision"] == "accept"):
+        found[r["issue"]] += 1
+for r in rows("gemini_recall_2011.tsv"):
+    if r["outcome"] == "missed":
+        missed[r["class"]] += 1
+    elif r["outcome"] == "found_rejected_round1":
+        found[r["class"]] += 1
+    else:                                # accepted_overturned
+        found[r["class"]] -= 1
+for c in ("missing_headword", "truncated_arrow_equals", "wrong_characters"):
+    f, m = found[c], missed[c]
+    print(c, f, m, f"{100 * f / (f + m):.1f}%")
+```
+
 ## `print_errors.tsv`
 
-Headwords and sub-entries that are misspelled in the printed book itself, not by OCR. Each was
+Headwords and sub-entries, and in a few cases words inside a 2011 definition, that are misspelled in the printed book itself, not by OCR. Each was
 confirmed against the scan during the audit. The published lists use
 `correct_form`. 165 rows in the 2009 dictionary are sub-entries; the note
-column says so.
+column says so. Rows whose note begins "error is in definition" concern the
+definition text, which is not published.
 
 | column | meaning |
 |---|---|
@@ -171,8 +244,8 @@ column says so.
 | `source_page` | the scanned column image |
 | `note` | reviewer's note, where one was made |
 
-These 242 rows are in the 2009 dictionary (192), the 1990s dictionary (43),
-2011 volume 1 (3), and 2011 volume 2 (4). The 1990s rows are in volume 1 (23),
+These 265 rows are in the 2009 dictionary (192), the 1990s dictionary (43),
+2011 volume 1 (12), and 2011 volume 2 (18). The 1990s rows are in volume 1 (23),
 volume 3 (4), volume 4 (5), volume 5 (2), and volume 6 (9). 1990s volume 2
 has none.
 
@@ -285,10 +358,13 @@ to pick one silently.
 Forms are given without cross-references (`← …`), homonym numbers and the
 2009 possessive in parentheses, and with spaces around hyphens.
 
-**Most pairs are still `undecided` (199 of 200).** Deciding *why* two books
+**Most pairs are still `undecided` (213 of 218).** Deciding *why* two books
 differ needs more evidence than the scan: the 2009 spelling rules, the 1990s
 dictionary, usage elsewhere. Recording the pair comes first; the code is filled
 in as that evidence is checked, and each change is listed in `CHANGELOG.md`.
+Where the reviewer already prefers one form, the note names it and gives the
+reason. This is an opinion about spelling, not a correction: both lists still
+keep what their book prints.
 
 The differences fall into a few recurring kinds (2011 form first): one word or two (قاپاقكاللا /
 قاپاق كاللا), an extra ى in a consonant cluster (ئامپلىتۇدا / ئامپىلىتۇدا), و or
@@ -313,6 +389,7 @@ and the change recorded in `CHANGELOG.md`.
 The scanned images themselves are not published; filenames are given so that
 anyone with access to the printed volumes can find the column in question.
 
+`gemini_recall.tsv` and `gemini_recall_2011.tsv` are fixed at v1.4.0 and v1.5.0.
 `gheyret_crosscheck.tsv` is not regenerated by any script. It was revised by
 hand in v1.4.0 and v1.4.1 (see above). `spelling_2009_vs_2011.tsv` will be
 revised as its codes are decided.

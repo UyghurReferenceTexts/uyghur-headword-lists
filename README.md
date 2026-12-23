@@ -4,7 +4,7 @@ Open, machine-readable headword lists extracted from three printed Uyghur
 dictionaries, released as plain TSV under CC BY 4.0.
 
 <!-- stats:headline -->
-**131,782 written forms** and **48,145 sub-entry phrases**, each traceable to
+**131,982 written forms** and **48,321 sub-entry phrases**, each traceable to
 the scanned column it came from.
 <!-- stats:end -->
 
@@ -25,9 +25,9 @@ volumes; 2011, two volumes) were converted to spreadsheets with Tesseract and
 against the scanned pages and flagged likely errors. A native speaker checked
 every flag against the scan, one by one, and the headword lists were built and
 published here. Every entry is then checked by hand against the scan, one by
-one. The 2009 imla list is finished: all of its entries are verified (v1.4.0).
-The 1990s and 2011 lists are next, with corrections pushed to this repository
-as they are made.
+one. The 2009 imla list (v1.4.0) and both volumes of the 2011 list (v1.5.0) are
+finished: all of their entries are verified. The 1990s volumes are next, with
+corrections pushed to this repository as they are made.
 
 \* **Human-in-the-Loop Verified:** The `status_v1` column shows, for every entry, whether a human has checked it against the original scan.
 
@@ -45,7 +45,7 @@ This repository provides the concrete technical foundation for that preservation
 
 The 2011 and 1990s source dictionaries were compiled under the very same state apparatus whose assimilationist policies this project counters. One visible legacy of that state control is a layer of Chinese transliterations artificially inserted as Uyghur headwords, tagged as `[خەن]` in the original etymology columns. Standardizing a state-mandated loanword in a reference dictionary is a deliberate tactic to make it appear settled, ordinary, and official. Uyghur linguists have a specific term for the endpoint of this process: *تولۇق ئاسسىمىلياتسىيە* (total assimilation).
 
-To counteract this, 1,120 entries were reviewed individually across two rounds. We removed 982 from the final lists because they are forced transliterations that never took root in natural Uyghur usage — 1,105 TSV rows once their variant and sub-entry forms are counted. The remaining 138 were preserved—either because the original tag was an OCR error on a native Uyghur word, or because the loanword has been genuinely integrated into the living language.
+To counteract this, 1,120 entries were reviewed individually across two rounds. We removed 982 from the final lists because they are forced transliterations that never took root in natural Uyghur usage — 1,113 TSV rows once their variant and sub-entry forms are counted. The remaining 138 were preserved—either because the original tag was an OCR error on a native Uyghur word, or because the loanword has been genuinely integrated into the living language.
 
 This is a deliberate editorial intervention, and we prioritize absolute transparency over silent deletion. Every removed entry is documented in [`excluded/excluded_wordlist.tsv`](excluded/excluded_wordlist.tsv) alongside its original `row_id`, source dictionary, and scanned page, allowing anyone who disagrees with this assessment to trace or reverse the decision. Crucially, this curation was performed word-by-word by a native Uyghur speaker rather than by automated pattern matching. This human review ensures precision; for example, several rejected Chinese transliterations share spellings with legitimate Uyghur homographs (such as جازا *punishment*, پەن *science*, and باشى *his head*), which remain fully intact and protected within the dataset.
 
@@ -99,6 +99,11 @@ other Uyghur text, into the 2009 standard, use
 - `nonstandard` — a spelling the dictionary records in order to correct it.
 - `corrected_form` — the standard spelling a `nonstandard` entry points to.
 
+Where the book prints several forms in one pair of parentheses
+(`ئىلتىجايىم، ئىلتىجايىڭ، ئىلتىجاسى`), each form has its own row: `-i1`, `-i2`,
+`-i3`. A sub-entry printed with a cross-reference (`A ← B`) gives the phrase
+itself and a `-v1` row for the form it points to.
+
 One line per distinct written form. Homonyms printed as `ئاپپاق I` and
 `ئاپپاق II` collapse to a single line, since the list is an inventory of
 orthography, not of senses.
@@ -110,10 +115,10 @@ orthography, not of senses.
 <!-- stats:coverage -->
 | work | headwords | sub-entries | verified | excluded |
 |---|---|---|---|---|
-| [Imla Lughiti 2009](data/imla_lughiti_2009/) | 37,963 | 43,316 | 37,963 | 312 |
-| [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 53,792 | 4,829 | 10,849 | 443 |
-| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 40,027 | 0 | 10,698 | 350 |
-| **total** | **131,782** | **48,145** | **59,510** | **1,105** |
+| [Imla Lughiti 2009](data/imla_lughiti_2009/) | 38,047 | 43,316 | 38,047 | 318 |
+| [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 53,773 | 5,005 | 10,853 | 445 |
+| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 40,162 | 0 | 40,162 | 350 |
+| **total** | **131,982** | **48,321** | **89,062** | **1,113** |
 <!-- stats:end -->
 
 Counts are **after** the exclusions described above; the *excluded* column shows
@@ -138,8 +143,8 @@ df = pd.concat(pd.read_csv(f, sep="\t", dtype=str)
 
 The lists were produced by OCR of printed scans and then audited by a native
 speaker, page by page, against the original images. The 2009 imla dictionary
-has been audited entry by entry in full (v1.4.0); the 1990s and 2011
-dictionaries are still in progress. Expect a steady stream of corrections, and
+(v1.4.0) and the 2011 explanatory dictionary (v1.5.0) have been audited entry
+by entry in full; the 1990s volumes are still in progress. Expect a steady stream of corrections, and
 expect the raw counts above to drift as errors are fixed, duplicates merge, and
 skipped entries are restored.
 
@@ -156,7 +161,7 @@ the most correct data.
 - *blank* — the entry was added after round 1 had already passed that page.
 
 <!-- stats:verified -->
-Currently **59,510 of 131,782 forms (45.2%) are verified**.
+Currently **89,062 of 131,982 forms (67.5%) are verified**.
 <!-- stats:end -->
 
  When round 2 begins, a
@@ -209,7 +214,7 @@ printed and corrected forms, in
 were found through the cross-check above.
 
 **Remaining OCR errors, and missing or spurious entries.** Every entry of the
-2009 list has been checked by a human. In the 1990s and 2011 lists, entries
+2009 and 2011 lists has been checked by a human. In the 1990s lists, entries
 still marked `unverified` (see the table above) have not; assume a residual
 error rate in that portion.
 The audit finds three distinct problems, not one: characters misread by OCR,
@@ -319,6 +324,47 @@ The volume 2 figure is higher overall mainly because its mix is heavier in
 `missing_headword`, a class the model does well; class by class, the volumes
 agree.
 
+**Some rejected findings were right.** A finding was marked `reject` when there
+was nothing left to change, which includes errors already repaired by hand
+before the finding was reviewed. This hardly matters for spelling, but it
+distorts the structural classes. Of the 83 rejected `extra_row` findings, 82
+carry the note "manually fixed", and 65 of those rows are no longer in the
+list, so the model was right in at least 67 of 85 cases (79%), not 2%. In the
+same way 50 rejected `missing_headword` findings name entries that are now in
+the list (991 of 1,023, 97%), and 12 of the 14 `wrong_order` findings were fixed by
+hand. The table is left as the verdicts were recorded.
+
+### Izahliq Lughet 2011: what the model missed
+
+Both volumes have now been checked by hand, entry by entry (v1.5.0), so the
+misses can be counted here too, as for the 2009 dictionary.
+
+| error class                                    | model found | found by hand only | recall | vol 1 | vol 2 |
+| ---------------------------------------------- | ----------- | ------------------ | ------ | ----- | ----- |
+| `missing_headword` — entry skipped by OCR      | 991         | 57                 | 94.6%  | 94.9% | 94.2% |
+| `truncated_arrow_equals` — cross-reference cut | 251         | 7                  | 97.3%  | 95.2% | 100%  |
+| `wrong_characters` — spelling                  | 1,602       | 518                | 75.6%  | 72.5% | 78.6% |
+
+**It found three spelling errors in four**, against six in ten in the 2009
+dictionary, and again did better on structure than on spelling. Of the 518
+spelling errors it missed, 192 surfaced when the 2011 headwords were compared
+with the 2009 list and 326 in the manual audit. In 30 of them the model had
+flagged the headword but proposed the wrong spelling. The most common miss is a
+dropped ى: 118 of the 518 lack that one letter and nothing else.
+
+**29 accepted corrections did not survive the manual audit.** For some the
+printed spelling had been right all along; others needed a further fix. They
+are not counted as found. In the other direction, 25 rejected spelling
+proposals turned out to be right and are.
+
+Like the 2009 figures, these are upper bounds. As there, the
+starting point is the workbooks as they stood before the manual audit. Left out
+are 147 spelling errors, 57 skipped headwords and 13 cut cross-references that
+had already been corrected by hand at that point without a proposal from the
+model, some of them before its pass. Counting them all as misses gives a
+spelling recall of 70.7%. Eleven scan columns that the OCR had skipped entirely are also left out.
+Every case is in [`audit/gemini_recall_2011.tsv`](audit/).
+
 ### Izahliq Lughet 1990s
 
 Six volumes, audited one after another with the same workflow. Each volume's
@@ -409,12 +455,12 @@ one that predicts it.
   were 322 of 322 correct in 2009 and 2011, and 86% in the 1990s volumes.
   Skipped headwords were 92% correct in 2011 and 98% in the 1990s.
 - **The same class can flip with the book.** `missing_headword` was 7% in 2009
-  and 92–98% elsewhere; `extra_row` was 2% in 2011 and 90% in the 1990s;
-  `wrong_order` went from 0 of 14 to 12 of 15. What changes is whether the error
-  actually occurs in that extraction and how the dictionary is laid out: the
-  2009 dictionary nests compounds under the preceding lemma, and the 1990s
-  extraction had genuine extra rows (definitions split across rows, page-header
-  text, duplicated homonyms). A class's track record in one book does not
+  and 92–98% elsewhere. What changes is whether the error actually occurs in
+  that extraction and how the dictionary is laid out: the 2009 dictionary nests
+  compounds under the preceding lemma, and the model reported them as skipped
+  entries. (`extra_row` and `wrong_order` look as if they flip too, from 2% and
+  0% in 2011 to 90% and 80% in the 1990s, but that is mostly an artefact of how
+  the 2011 verdicts were recorded; see above.) A class's track record in one book does not
   transfer to the next.
 - **Spelling accuracy is lowest in the pre-2009 book.** `wrong_characters`
   precision was 80% in the 2009 imla dictionary, 61% in 2011 and 32% in the
@@ -431,8 +477,9 @@ one that predicts it.
 **A triage rule that works.** Review structural findings first. Treat any
 single-vowel "correction" toward a more familiar form, and any proposal whose
 result does not occur elsewhere in the same book, as probably wrong until the
-scan says otherwise. And do not treat a page the model passed as checked: in
-the 2009 dictionary it left four spelling errors in ten behind.
+scan says otherwise. And do not treat a page the model passed as checked: it
+left four spelling errors in ten behind in the 2009 dictionary and one in four
+in 2011.
 
 All figures are from the first audit round (`status_v1`). The 1990s vowel and
 edit-pattern counts were recomputed uniformly from the six `Processed` sheets,

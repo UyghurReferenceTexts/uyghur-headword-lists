@@ -3020,7 +3020,9 @@ D_02970	ئەۋرىشكىلىك	headword	067_col2.png	verified
 D_02971	ئەۋرىشىم	headword	067_col2.png	verified
 D_02972	ئەۋرىشىملىك	headword	067_col2.png	verified
 D_02973	ئەۋزا	headword	067_col2.png	verified
-D_02973-i1	ئەۋزايىم، ئەۋزايىڭ، ئەۋزاسى	inflected	067_col2.png	verified
+D_02973-i1	ئەۋزايىم	inflected	067_col2.png	verified
+D_02973-i2	ئەۋزايىڭ	inflected	067_col2.png	verified
+D_02973-i3	ئەۋزاسى	inflected	067_col2.png	verified
 D_02974	ئەۋزەل¹	headword	067_col2.png	verified
 D_02975	ئەۋزەل²	headword	067_col2.png	verified
 D_02976	ئەۋزەللەش	verb_stem	067_col3.png	verified
@@ -3628,7 +3630,9 @@ D_03564-i1	بانكىشۇناسى	inflected	080_col3.png	verified
 D_03565	بانكىشۇناسلىق	headword	080_col3.png	verified
 D_03566	بانۇ	headword	080_col3.png	verified
 D_03567	باھا	headword	080_col3.png	verified
-D_03567-i1	باھايىم، باھايىڭ، باھاسى	inflected	080_col3.png	verified
+D_03567-i1	باھايىم	inflected	080_col3.png	verified
+D_03567-i2	باھايىڭ	inflected	080_col3.png	verified
+D_03567-i3	باھاسى	inflected	080_col3.png	verified
 D_03568	باھار	headword	080_col3.png	verified
 D_03568-i1	باھارى	inflected	080_col3.png	verified
 D_03569	باھارگۈل	headword	080_col3.png	verified
@@ -6139,9 +6143,10 @@ D_06052	پەرقلەندۈرۈش	verb_stem	130_col3.png	verified
 D_06053	پەرقلەندۈرۈل	verb_stem	130_col3.png	verified
 D_06054	پەرقلىق	headword	130_col3.png	verified
 D_06055	پەركا¹	headword	131_col1.png	verified
-D_06055-i1	پەركا¹پەركايىم، پەركايىڭ، پەركاسى	inflected	131_col1.png	verified
+D_06055-i1	پەركايىم	inflected	131_col1.png	verified
+D_06055-i2	پەركايىڭ	inflected	131_col1.png	verified
+D_06055-i3	پەركاسى	inflected	131_col1.png	verified
 D_06056	پەركا²	headword	131_col1.png	verified
-D_06056-i1	پەركا²پەركايىم، پەركايىڭ، پەركاسى	inflected	131_col1.png	verified
 D_06057	پەركا³	headword	131_col1.png	verified
 D_06057-i1	پەركا³پەركايى	inflected	131_col1.png	verified
 D_06058	پەركا⁴	headword	131_col1.png	verified
@@ -6240,7 +6245,9 @@ D_06144	پەشمال	headword	132_col3.png	verified
 D_06145	پەشمەت	headword	132_col3.png	verified
 D_06146	پەشمەك	headword	132_col3.png	verified
 D_06147	پەشۋا	headword	132_col3.png	verified
-D_06147-i1	پەشۋايىم، پەشۋايىڭ، پەشۋاسى	inflected	132_col3.png	verified
+D_06147-i1	پەشۋايىم	inflected	132_col3.png	verified
+D_06147-i2	پەشۋايىڭ	inflected	132_col3.png	verified
+D_06147-i3	پەشۋاسى	inflected	132_col3.png	verified
 D_06148	پەشۋاچى	headword	133_col1.png	verified
 D_06149	پەشۋالا	verb_stem	133_col1.png	verified
 D_06150	پەشۋالاش	verb_stem	133_col1.png	verified
@@ -6262,7 +6269,9 @@ D_06164	پەلەي	headword	133_col2.png	verified
 D_06165	پەلەيلىك	headword	133_col2.png	verified
 D_06166	پەلتەڭ	headword	133_col2.png	verified
 D_06167	پەلتو	headword	133_col2.png	verified
-D_06167-i1	پەلتوپەلتويۇم، پەلتويۇڭ، پەلتوسى	inflected	133_col2.png	verified
+D_06167-i1	پەلتويۇم	inflected	133_col2.png	verified
+D_06167-i2	پەلتويۇڭ	inflected	133_col2.png	verified
+D_06167-i3	پەلتوسى	inflected	133_col2.png	verified
 D_06168	پەلتوسىز	headword	133_col2.png	verified
 D_06169	پەلتولۇق	headword	133_col2.png	verified
 D_06170	پەلس	headword	133_col2.png	verified
@@ -6557,7 +6566,9 @@ D_06451	پولكا	headword	139_col2.png	verified
 D_06452	پولكوۋنىك	headword	139_col2.png	verified
 D_06453	پوللۇق	headword	139_col2.png	verified
 D_06454	پولۇ	headword	139_col2.png	verified
-D_06454-i1	پولۇپولۇيۇم، پولۇيۇڭ، پولۇسى	inflected	139_col2.png	verified
+D_06454-i1	پولۇيۇم	inflected	139_col2.png	verified
+D_06454-i2	پولۇيۇڭ	inflected	139_col2.png	verified
+D_06454-i3	پولۇسى	inflected	139_col2.png	verified
 D_06455	پولىياكرىلونىترىل	headword	139_col2.png	verified
 D_06456	پولىباش	headword	139_col2.png	verified
 D_06457	پولىپ	headword	139_col2.png	verified
@@ -8935,7 +8946,9 @@ D_08791	تەلىم - تەربىيە	headword	191_col1.png	verified
 D_08792	تەم	headword	191_col1.png	verified
 D_08792-i1	تەمى	inflected	191_col1.png	verified
 D_08793	تەمە	headword	191_col1.png	verified
-D_08793-i1	تەمەيىم، تەمەيىڭ، تەمەسى	inflected	191_col1.png	verified
+D_08793-i1	تەمەيىم	inflected	191_col1.png	verified
+D_08793-i2	تەمەيىڭ	inflected	191_col1.png	verified
+D_08793-i3	تەمەسى	inflected	191_col1.png	verified
 D_08794	تەمەننا	headword	191_col2.png	verified
 D_08794-i1	تەمەنناسى	inflected	191_col2.png	verified
 D_08795	تەمەنناچى	headword	191_col2.png	verified
@@ -9045,7 +9058,9 @@ D_08896	تەھلىل	headword	193_col2.png	verified
 D_08897	تەھلىلچى	headword	193_col3.png	verified
 D_08898	تەۋ	headword	193_col3.png	verified
 D_08899	تەۋە¹	headword	193_col3.png	verified
-D_08899-i1	تەۋەيىم، تەۋەيىڭ، تەۋەسى	inflected	193_col3.png	verified
+D_08899-i1	تەۋەيىم	inflected	193_col3.png	verified
+D_08899-i2	تەۋەيىڭ	inflected	193_col3.png	verified
+D_08899-i3	تەۋەسى	inflected	193_col3.png	verified
 D_08900	تەۋە²	headword	193_col3.png	verified
 D_08901	تەۋەر	headword	193_col3.png	verified
 D_08902	تەۋەررۈك	headword	193_col3.png	verified
@@ -9181,7 +9196,9 @@ D_09029	توختىتىل	verb_stem	196_col2.png	verified
 D_09030	توخرى	headword	196_col2.png	verified
 D_09031	توخشورغۇچ	headword	196_col2.png	verified
 D_09032	توخۇ	headword	196_col2.png	verified
-D_09032-i1	توخۇيۇم، توخۇيۇڭ، توخۇسى	inflected	196_col2.png	verified
+D_09032-i1	توخۇيۇم	inflected	196_col2.png	verified
+D_09032-i2	توخۇيۇڭ	inflected	196_col2.png	verified
+D_09032-i3	توخۇسى	inflected	196_col2.png	verified
 D_09033	توخۇچى	headword	196_col3.png	verified
 D_09034	توخۇچىلىق	headword	196_col3.png	verified
 D_09035	توخۇسىمان	headword	196_col3.png	verified
@@ -9909,7 +9926,9 @@ D_09768	تۇملۇتماق	headword	213_col1.png	verified
 D_09769	تۇملۇغ	headword	213_col1.png	verified
 D_09770	تۇمناقى	headword	213_col1.png	verified
 D_09771	تۇمۇ	headword	213_col2.png	verified
-D_09771-i1	تۇمۇيۇم، تۇمۇيۇڭ، تۇمۇسى	inflected	213_col2.png	verified
+D_09771-i1	تۇمۇيۇم	inflected	213_col2.png	verified
+D_09771-i2	تۇمۇيۇڭ	inflected	213_col2.png	verified
+D_09771-i3	تۇمۇسى	inflected	213_col2.png	verified
 D_09772	تۇمۇچۇق	headword	213_col2.png	verified
 D_09773	تۇمۇشماق	headword	213_col2.png	verified
 D_09774	تۇمۇقا	verb_stem	213_col2.png	verified
@@ -10977,7 +10996,9 @@ D_10834	تىلقانات	headword	237_col1.png	verified
 D_10835	تىلقىيار	headword	237_col1.png	verified
 D_10836	تىلگەن	headword	237_col1.png	verified
 D_10837	تىللا	headword	237_col1.png	verified
-D_10837-i1	تىللايىم، تىللايىڭ، تىللاسى	inflected	237_col1.png	verified
+D_10837-i1	تىللايىم	inflected	237_col1.png	verified
+D_10837-i2	تىللايىڭ	inflected	237_col1.png	verified
+D_10837-i3	تىللاسى	inflected	237_col1.png	verified
 D_10839	تىللات	verb_stem	237_col1.png	verified
 D_10840	تىللاش	verb_stem	237_col2.png	verified
 D_10841	تىللاقوڭغۇز	headword	237_col2.png	verified
@@ -14076,7 +14097,9 @@ D_13986	خۇپىيانە	headword	302_col2.png	verified
 D_13987	خۇتبە	headword	302_col2.png	verified
 D_13988	خۇد	headword	302_col2.png	verified
 D_13989	خۇدا	headword	302_col2.png	verified
-D_13989-i1	خۇدايىم، خۇدايىڭ، خۇداسى	inflected	302_col2.png	verified
+D_13989-i1	خۇدايىم	inflected	302_col2.png	verified
+D_13989-i2	خۇدايىڭ	inflected	302_col2.png	verified
+D_13989-i3	خۇداسى	inflected	302_col2.png	verified
 D_13990	خۇداسىز	headword	302_col3.png	verified
 D_13991	خۇداسىزلىق	headword	302_col3.png	verified
 D_13992	خۇداگۇي	headword	302_col3.png	verified
@@ -14519,7 +14542,9 @@ D_14426	داكا	headword	311_col2.png	verified
 D_14427	داكىرون	headword	311_col2.png	verified
 D_14428	داڭ¹	headword	311_col2.png	verified
 D_14429	داڭ²	headword	311_col2.png	verified
-D_14429-i1	داڭقىم، داڭقىڭ، داڭقى	inflected	311_col2.png	verified
+D_14429-i1	داڭقىم	inflected	311_col2.png	verified
+D_14429-i2	داڭقىڭ	inflected	311_col2.png	verified
+D_14429-i3	داڭقى	inflected	311_col2.png	verified
 D_14430	داڭ³	headword	311_col2.png	verified
 D_14431	داڭ⁴	headword	311_col2.png	verified
 D_14432	داڭدار	headword	311_col2.png	verified
@@ -14905,7 +14930,9 @@ D_14810	دەھشەت	headword	319_col2.png	verified
 D_14811	دەھشەتلىك	headword	319_col2.png	verified
 D_14812	دەھلىز	headword	319_col2.png	verified
 D_14813	دەۋا	headword	319_col2.png	verified
-D_14813-i1	دەۋايىم، دەۋايىڭ، دەۋاسى	inflected	319_col2.png	verified
+D_14813-i1	دەۋايىم	inflected	319_col2.png	verified
+D_14813-i2	دەۋايىڭ	inflected	319_col2.png	verified
+D_14813-i3	دەۋاسى	inflected	319_col2.png	verified
 D_14814	دەۋاگەر	headword	319_col2.png	verified
 D_14815	دەۋاگەرلىك	headword	319_col2.png	verified
 D_14816	دەۋالاش	verb_stem	319_col2.png	verified
@@ -15131,7 +15158,9 @@ D_15039	دوۋساق	headword	324_col2.png	verified
 D_15040	دوۋسۇن	headword	324_col2.png	verified
 D_15041	دوۋۇس	headword	324_col2.png	verified
 D_15042	دۇئا	headword	324_col2.png	verified
-D_15042-i1	دۇئايىم، دۇئايىڭ، دۇئاسى	inflected	324_col2.png	verified
+D_15042-i1	دۇئايىم	inflected	324_col2.png	verified
+D_15042-i2	دۇئايىڭ	inflected	324_col2.png	verified
+D_15042-i3	دۇئاسى	inflected	324_col2.png	verified
 D_15043	دۇئا - تەكبىر	headword	324_col2.png	verified
 D_15044	دۇئا - تەلەپ	headword	324_col2.png	verified
 D_15045	دۇئا - تىلاۋەت	headword	324_col2.png	verified
@@ -15225,7 +15254,8 @@ D_15132	دۇنخۇاڭشۇناسلىق	headword	326_col1.png	verified
 D_15133	دۇنيا¹	headword	326_col1.png	verified
 D_15133-i1	دۇنياسى	inflected	326_col1.png	verified
 D_15134	دۇنيا²	headword	326_col2.png	verified
-D_15134-i1	دۇنيايىم، دۇنيايىڭ، دۇنياسى	inflected	326_col2.png	verified
+D_15134-i1	دۇنيايىم	inflected	326_col2.png	verified
+D_15134-i2	دۇنيايىڭ	inflected	326_col2.png	verified
 D_15135	دۇنياپەرەس	headword	326_col2.png	verified
 D_15136	دۇنياپەرەسلىك	headword	326_col2.png	verified
 D_15137	دۇنيا - دەپىنە	headword	326_col2.png	verified
@@ -17055,7 +17085,9 @@ D_16893	ساغىر	headword	365_col3.png	verified
 D_16894	ساغىنچ	headword	365_col3.png	verified
 D_16895	ساغىنماق	headword	365_col3.png	verified
 D_16896	سافا	headword	365_col3.png	verified
-D_16896-i1	سافايىم، سافايىڭ، سافاسى	inflected	365_col3.png	verified
+D_16896-i1	سافايىم	inflected	365_col3.png	verified
+D_16896-i2	سافايىڭ	inflected	365_col3.png	verified
+D_16896-i3	سافاسى	inflected	365_col3.png	verified
 D_16897	ساق¹	headword	365_col3.png	verified
 D_16898	ساق²	headword	365_col3.png	verified
 D_16899	ساقا¹	headword	365_col3.png	verified
@@ -17273,7 +17305,9 @@ D_17106	سان²	headword	369_col3.png	verified
 D_17107	سان³	headword	369_col3.png	verified
 D_17108	سان⁴	headword	369_col3.png	verified
 D_17109	سانا	headword	369_col3.png	verified
-D_17109-i1	سانايىم، سانايىڭ، ساناسى	inflected	369_col3.png	verified
+D_17109-i1	سانايىم	inflected	369_col3.png	verified
+D_17109-i2	سانايىڭ	inflected	369_col3.png	verified
+D_17109-i3	ساناسى	inflected	369_col3.png	verified
 D_17111	سانائەت	headword	369_col3.png	verified
 D_17112	سانائەتچى	headword	370_col1.png	verified
 D_17113	سانائەت - قاتناش	headword	370_col1.png	verified
@@ -17461,7 +17495,9 @@ D_17289	سەپچى²	headword	373_col2.png	verified
 D_17290	سەپداش	headword	373_col2.png	verified
 D_17291	سەپداشلىق	headword	373_col2.png	verified
 D_17292	سەپرا	headword	373_col2.png	verified
-D_17292-i1	سەپرايىم، سەپرايىڭ، سەپراسى	inflected	373_col2.png	verified
+D_17292-i1	سەپرايىم	inflected	373_col2.png	verified
+D_17292-i2	سەپرايىڭ	inflected	373_col2.png	verified
+D_17292-i3	سەپراسى	inflected	373_col2.png	verified
 D_17293	سەپراس	headword	373_col2.png	verified
 D_17294	سەپرالاش	verb_stem	373_col2.png	verified
 D_17295	سەپرالىق	headword	373_col2.png	verified
@@ -17760,7 +17796,9 @@ D_17582	سەھەر	headword	378_col3.png	verified
 D_17583	سەھەرلەپ	headword	378_col3.png	verified
 D_17584	سەھەرلىك	headword	378_col3.png	verified
 D_17585	سەھرا	headword	378_col3.png	verified
-D_17585-i1	سەھرايىم، سەھرايىڭ، سەھراسى	inflected	378_col3.png	verified
+D_17585-i1	سەھرايىم	inflected	378_col3.png	verified
+D_17585-i2	سەھرايىڭ	inflected	378_col3.png	verified
+D_17585-i3	سەھراسى	inflected	378_col3.png	verified
 D_17586	سەھراچە	headword	378_col3.png	verified
 D_17587	سەھراچىلىق	headword	378_col3.png	verified
 D_17588	سەھرالىق	headword	378_col3.png	verified
@@ -18124,7 +18162,9 @@ D_17945	سويۇل	verb_stem	386_col1.png	verified
 D_17946	سويۇم	headword	386_col1.png	verified
 D_17947	سويۇنساۋىنچى	headword	386_col1.png	verified
 D_17948	سۇ	headword	386_col1.png	verified
-D_17948-i1	سۈيۈم، سۈيۈڭ، سۈيى	inflected	386_col1.png	verified
+D_17948-i1	سۈيۈم	inflected	386_col1.png	verified
+D_17948-i2	سۈيۈڭ	inflected	386_col1.png	verified
+D_17948-i3	سۈيى	inflected	386_col1.png	verified
 D_17949	سۇبتروپىك	headword	387_col2.png	verified
 D_17950	سۇبستانسىيە	headword	387_col2.png	verified
 D_17951	سۇبلىمات	headword	387_col2.png	verified
@@ -18257,7 +18297,9 @@ D_18076	سۇلفونال	headword	389_col3.png	verified
 D_18077	سۇلفىد	headword	389_col3.png	verified
 D_18078	سۇلفىدىن	headword	389_col3.png	verified
 D_18079	سۇلۇ	headword	389_col3.png	verified
-D_18079-i1	سۇلۇيۇم، سۇلۇيۇڭ، سۇلۇسى	inflected	389_col3.png	verified
+D_18079-i1	سۇلۇيۇم	inflected	389_col3.png	verified
+D_18079-i2	سۇلۇيۇڭ	inflected	389_col3.png	verified
+D_18079-i3	سۇلۇسى	inflected	389_col3.png	verified
 D_18080	سۇلۇق	headword	390_col1.png	verified
 D_18081	سۇلۇلۇق	headword	390_col1.png	verified
 D_18082	سۇلېما	headword	390_col1.png	verified
@@ -19073,7 +19115,9 @@ D_18889	سىڭىرى	headword	408_col2.png	verified
 D_18890	سىڭىش	verb_stem	408_col2.png	verified
 D_18891	سىڭىشلىك	headword	408_col2.png	verified
 D_18892	سىڭىل	headword	408_col2.png	verified
-D_18892-i1	سىڭلىم، سىڭلىڭ، سىڭلىسى	inflected	408_col2.png	verified
+D_18892-i1	سىڭلىم	inflected	408_col2.png	verified
+D_18892-i2	سىڭلىڭ	inflected	408_col2.png	verified
+D_18892-i3	سىڭلىسى	inflected	408_col2.png	verified
 D_18893	سىڭىلچاق	headword	408_col2.png	verified
 D_18894	سىڭىللىق	headword	408_col2.png	verified
 D_18895	سىل¹	headword	408_col2.png	verified
@@ -19497,7 +19541,9 @@ D_19316	شال³	headword	419_col1.png	verified
 D_19317	شال⁴	headword	419_col1.png	verified
 D_19318	شال⁵	headword	419_col1.png	verified
 D_19319	شالا	headword	419_col1.png	verified
-D_19319-i1	شالايىم، شالايىڭ، شالاسى	inflected	419_col1.png	verified
+D_19319-i1	شالايىم	inflected	419_col1.png	verified
+D_19319-i2	شالايىڭ	inflected	419_col1.png	verified
+D_19319-i3	شالاسى	inflected	419_col1.png	verified
 D_19320	شالاپ	headword	419_col1.png	verified
 D_19321	شالاپپىدە	headword	419_col1.png	verified
 D_19322	شالاپ - شالاپ	headword	419_col1.png	verified
@@ -20772,7 +20818,9 @@ D_20578	غىرلاڭ	headword	445_col2.png	verified
 D_20579	غىرىلدا	verb_stem	445_col2.png	verified
 D_20580	غىرىلدات	verb_stem	445_col2.png	verified
 D_20581	غىزا	headword	445_col2.png	verified
-D_20581-i1	غىزايىم، غىزايىڭ، غىزاسى	inflected	445_col2.png	verified
+D_20581-i1	غىزايىم	inflected	445_col2.png	verified
+D_20581-i2	غىزايىڭ	inflected	445_col2.png	verified
+D_20581-i3	غىزاسى	inflected	445_col2.png	verified
 D_20582	غىزالان	verb_stem	445_col2.png	verified
 D_20583	غىزالاندۇر	verb_stem	445_col2.png	verified
 D_20584	غىزالاندۇرۇش	verb_stem	445_col2.png	verified
@@ -22395,7 +22443,9 @@ D_22190	قورلۇق¹	headword	483_col3.png	verified
 D_22191	قورلۇق²	headword	483_col3.png	verified
 D_22192	قورمال	headword	483_col3.png	verified
 D_22193	قورۇ	headword	483_col3.png	verified
-D_22193-i1	قورۇيۇم، قورۇيۇڭ، قورۇسى	inflected	483_col3.png	verified
+D_22193-i1	قورۇيۇم	inflected	483_col3.png	verified
+D_22193-i2	قورۇيۇڭ	inflected	483_col3.png	verified
+D_22193-i3	قورۇسى	inflected	483_col3.png	verified
 D_22195	قورۇت	verb_stem	483_col3.png	verified
 D_22196	قورۇ - جاي	headword	483_col3.png	verified
 D_22197	قورۇش	verb_stem	483_col3.png	verified
@@ -24559,7 +24609,9 @@ D_24341	كەندىل	headword	536_col1.png	verified
 D_24342	كەنزى	headword	536_col1.png	verified
 D_24343	كەنگەر	headword	536_col1.png	verified
 D_24344	كەھرىۋا	headword	536_col1.png	verified
-D_24344-i1	كەھرىۋايىم، كەھرىۋايىڭ، كەھرىۋاسى	inflected	536_col1.png	verified
+D_24344-i1	كەھرىۋايىم	inflected	536_col1.png	verified
+D_24344-i2	كەھرىۋايىڭ	inflected	536_col1.png	verified
+D_24344-i3	كەھرىۋاسى	inflected	536_col1.png	verified
 D_24345	كەۋەگ	headword	536_col1.png	verified
 D_24346	كەۋەل	headword	536_col1.png	verified
 D_24347	كەۋچى	headword	536_col1.png	verified
@@ -24702,7 +24754,9 @@ D_24480	كولاشتۇر	verb_stem	538_col3.png	verified
 D_24481	كولان	verb_stem	538_col3.png	verified
 D_24482	كولبا	headword	538_col3.png	verified
 D_24483	كولباسا	headword	538_col3.png	verified
-D_24483-i1	كولباسايىم، كولباسايىڭ، كولباساسى	inflected	538_col3.png	verified
+D_24483-i1	كولباسايىم	inflected	538_col3.png	verified
+D_24483-i2	كولباسايىڭ	inflected	538_col3.png	verified
+D_24483-i3	كولباساسى	inflected	538_col3.png	verified
 D_24484	كولخوز	headword	538_col3.png	verified
 D_24485	كولخوزچى	headword	538_col3.png	verified
 D_24486	كولخوزلاش	verb_stem	538_col3.png	verified
@@ -25890,7 +25944,9 @@ D_25685	كىچىكلىتىل	verb_stem	568_col2.png	verified
 D_25686	كىچىكلىك	headword	568_col2.png	verified
 D_25687	كىر	headword	568_col2.png	verified
 D_25689	كىرا	headword	568_col2.png	verified
-D_25689-i1	كىرايىم، كىرايىڭ، كىراسى	inflected	568_col2.png	verified
+D_25689-i1	كىرايىم	inflected	568_col2.png	verified
+D_25689-i2	كىرايىڭ	inflected	568_col2.png	verified
+D_25689-i3	كىراسى	inflected	568_col2.png	verified
 D_25690	كىراتون	headword	568_col2.png	verified
 D_25691	كىراتېر	headword	568_col2.png	verified
 D_25692	كىراخمال	headword	568_col2.png	verified
@@ -26257,7 +26313,9 @@ D_26041	گاگۇ	headword	576_col3.png	verified
 D_26042	گاڭ¹	headword	576_col3.png	verified
 D_26043	گاڭ²	headword	577_col1.png	verified
 D_26045	گاڭبى	headword	577_col1.png	verified
-D_26045-i1	گاڭبىسىم، گاڭبىسىڭ، گاڭبىسى	inflected	577_col1.png	verified
+D_26045-i1	گاڭبىسىم	inflected	577_col1.png	verified
+D_26045-i2	گاڭبىسىڭ	inflected	577_col1.png	verified
+D_26045-i3	گاڭبىسى	inflected	577_col1.png	verified
 D_26048	گاڭسا - جىسا	headword	577_col1.png	verified
 D_26049	گاڭ - گالاس	headword	577_col1.png	verified
 D_26051	گاڭگۇڭلۇق	headword	577_col1.png	verified
@@ -27553,7 +27611,9 @@ D_27335	ماپ	headword	603_col2.png	verified
 D_27336	مات¹	headword	603_col2.png	verified
 D_27337	مات²	headword	603_col2.png	verified
 D_27338	ماتا	headword	603_col2.png	verified
-D_27338-i1	ماتايىم، ماتايىڭ، ماتاسى	inflected	603_col2.png	verified
+D_27338-i1	ماتايىم	inflected	603_col2.png	verified
+D_27338-i2	ماتايىڭ	inflected	603_col2.png	verified
+D_27338-i3	ماتاسى	inflected	603_col2.png	verified
 D_27340	ماتات	verb_stem	603_col2.png	verified
 D_27341	ماتاش	verb_stem	603_col2.png	verified
 D_27342	ماتاڭ	headword	603_col3.png	verified
@@ -28532,7 +28592,9 @@ D_28283	مەۋجۇدىيەتچىلىك	headword	624_col3.png	verified
 D_28284	مەۋسۇم	headword	624_col3.png	verified
 D_28285	مەۋسۇملۇق	headword	624_col3.png	verified
 D_28286	مەۋقە	headword	624_col3.png	verified
-D_28286-i1	مەۋقەيىم، مەۋقەيىڭ، مەۋقەسى	inflected	624_col3.png	verified
+D_28286-i1	مەۋقەيىم	inflected	624_col3.png	verified
+D_28286-i2	مەۋقەيىڭ	inflected	624_col3.png	verified
+D_28286-i3	مەۋقەسى	inflected	624_col3.png	verified
 D_28287	مەۋقەسىز	headword	624_col3.png	verified
 D_28288	مەۋقەسىزلىك	headword	624_col3.png	verified
 D_28289	مەۋلۇت	headword	624_col3.png	verified
@@ -28842,7 +28904,9 @@ D_28582	مۇددەت	headword	631_col2.png	verified
 D_28583	مۇددەتسىز	headword	631_col2.png	verified
 D_28584	مۇددەتلىك	headword	631_col2.png	verified
 D_28585	مۇددىئا	headword	631_col2.png	verified
-D_28585-i1	مۇددىئايىم، مۇددىئايىڭ، مۇددىئاسى	inflected	631_col2.png	verified
+D_28585-i1	مۇددىئايىم	inflected	631_col2.png	verified
+D_28585-i2	مۇددىئايىڭ	inflected	631_col2.png	verified
+D_28585-i3	مۇددىئاسى	inflected	631_col2.png	verified
 D_28586	مۇدھىش	headword	631_col3.png	verified
 D_28587	مۇدۇي	headword	631_col3.png	verified
 D_28588	مۇدىر	headword	631_col3.png	verified
@@ -29076,7 +29140,9 @@ D_28808	مۇمكىن	headword	636_col3.png	verified
 D_28809	مۇمكىنچىلىك	headword	636_col3.png	verified
 D_28810	مۇمكىنقەدەر	headword	636_col3.png	verified
 D_28811	مۇمىيا	headword	636_col3.png	verified
-D_28811-i1	مۇمىيايىم، مۇمىيايىڭ، مۇمىياسى	inflected	636_col3.png	verified
+D_28811-i1	مۇمىيايىم	inflected	636_col3.png	verified
+D_28811-i2	مۇمىيايىڭ	inflected	636_col3.png	verified
+D_28811-i3	مۇمىياسى	inflected	636_col3.png	verified
 D_28812	مۇمىيالا	verb_stem	636_col3.png	verified
 D_28813	مۇمىيالات	verb_stem	636_col3.png	verified
 D_28814	مۇمىيالان	verb_stem	637_col1.png	verified
@@ -29544,7 +29610,9 @@ D_29253-i1	مىسالى	inflected	646_col3.png	verified
 D_29254	مىستىكا	headword	646_col3.png	verified
 D_29255	مىستىكىلىق	headword	646_col3.png	verified
 D_29256	مىسرا	headword	646_col3.png	verified
-D_29256-i1	مىسرايىم، مىسرايىڭ، مىسراسى	inflected	646_col3.png	verified
+D_29256-i1	مىسرايىم	inflected	646_col3.png	verified
+D_29256-i2	مىسرايىڭ	inflected	646_col3.png	verified
+D_29256-i3	مىسراسى	inflected	646_col3.png	verified
 D_29257	مىسرالىق	headword	646_col3.png	verified
 D_29258	مىسران	headword	646_col3.png	verified
 D_29259	مىسسىدە	headword	646_col3.png	verified
@@ -31910,7 +31978,9 @@ D_31549	ئوقۇغۇچىلىق	headword	700_col3.png	verified
 D_31550	ئوقۇل	verb_stem	700_col3.png	verified
 D_31551	ئوقۇمۇشلۇق	headword	700_col3.png	verified
 D_31552	ئوقيا	headword	700_col3.png	verified
-D_31552-i1	ئوقيايىم، ئوقيايىڭ، ئوقياسى	inflected	700_col3.png	verified
+D_31552-i1	ئوقيايىم	inflected	700_col3.png	verified
+D_31552-i2	ئوقيايىڭ	inflected	700_col3.png	verified
+D_31552-i3	ئوقياسى	inflected	700_col3.png	verified
 D_31553	ئوق - ياراغ	headword	700_col3.png	verified
 D_31554	ئوكاپى	headword	700_col3.png	verified
 D_31555	ئوكتان	headword	700_col3.png	verified
@@ -35299,7 +35369,9 @@ D_34869	ئىشتىراك	headword	777_col1.png	verified
 D_34870	ئىشتىراكچى	headword	777_col2.png	verified
 D_34871	ئىشتىك	headword	777_col2.png	verified
 D_34872	ئىشتىھا	headword	777_col2.png	verified
-D_34872-i1	ئىشتىھايىم، ئىشتىھايىڭ، ئىشتىھاسى	inflected	777_col2.png	verified
+D_34872-i1	ئىشتىھايىم	inflected	777_col2.png	verified
+D_34872-i2	ئىشتىھايىڭ	inflected	777_col2.png	verified
+D_34872-i3	ئىشتىھاسى	inflected	777_col2.png	verified
 D_34873	ئىشتىھاسىز	headword	777_col2.png	verified
 D_34874	ئىشتىھاسىزلان	verb_stem	777_col2.png	verified
 D_34875	ئىشتىھاسىزلىق	headword	777_col2.png	verified
@@ -35529,7 +35601,9 @@ D_35100	ئىلتىپاتسىز	headword	783_col1.png	verified
 D_35101	ئىلتىپاتسىزلىق	headword	783_col1.png	verified
 D_35102	ئىلتىپاتلىق	headword	783_col1.png	verified
 D_35103	ئىلتىجا	headword	783_col1.png	verified
-D_35103-i1	ئىلتىجايىم، ئىلتىجايىڭ، ئىلتىجاسى	inflected	783_col1.png	verified
+D_35103-i1	ئىلتىجايىم	inflected	783_col1.png	verified
+D_35103-i2	ئىلتىجايىڭ	inflected	783_col1.png	verified
+D_35103-i3	ئىلتىجاسى	inflected	783_col1.png	verified
 D_35104	ئىلتىجالىق	headword	783_col1.png	verified
 D_35105	ئىلتىماس	headword	783_col1.png	verified
 D_35105-i1	ئىلتىماسى	inflected	783_col1.png	verified
@@ -35636,7 +35710,9 @@ D_35203	ئىم¹	headword	785_col1.png	verified
 D_35204	ئىم²	headword	785_col1.png	verified
 D_35205	ئىم³	headword	785_col1.png	verified
 D_35206	ئىما	headword	785_col1.png	verified
-D_35206-i1	ئىمايىم، ئىمايىڭ، ئىماسى	inflected	785_col1.png	verified
+D_35206-i1	ئىمايىم	inflected	785_col1.png	verified
+D_35206-i2	ئىمايىڭ	inflected	785_col1.png	verified
+D_35206-i3	ئىماسى	inflected	785_col1.png	verified
 D_35207	ئىماتا	headword	785_col1.png	verified
 D_35208	ئىمارەت	headword	785_col1.png	verified
 D_35209	ئىمارەتچى	headword	785_col1.png	verified
@@ -35676,7 +35752,9 @@ D_35237	ئىمتىيازسىز	headword	785_col3.png	verified
 D_35238	ئىمتىيازلىق	headword	785_col3.png	verified
 D_35239	ئىمرەم	headword	785_col3.png	verified
 D_35240	ئىمزا	headword	785_col3.png	verified
-D_35240-i1	ئىمزايىم، ئىمزايىڭ، ئىمزاسى	inflected	785_col3.png	verified
+D_35240-i1	ئىمزايىم	inflected	785_col3.png	verified
+D_35240-i2	ئىمزايىڭ	inflected	785_col3.png	verified
+D_35240-i3	ئىمزاسى	inflected	785_col3.png	verified
 D_35241	ئىمزاسىز	headword	785_col3.png	verified
 D_35242	ئىمزالا	verb_stem	785_col3.png	verified
 D_35243	ئىمزالات	verb_stem	785_col3.png	verified
@@ -35691,7 +35769,9 @@ D_35251	ئىمكانىيەتسىز	headword	786_col1.png	verified
 D_35252	ئىمكانىيەتسىزلىك	headword	786_col1.png	verified
 D_35253	ئىمكانىيەتلىك	headword	786_col1.png	verified
 D_35254	ئىملا	headword	786_col1.png	verified
-D_35254-i1	ئىملايىم، ئىملايىڭ، ئىملاسى	inflected	786_col1.png	verified
+D_35254-i1	ئىملايىم	inflected	786_col1.png	verified
+D_35254-i2	ئىملايىڭ	inflected	786_col1.png	verified
+D_35254-i3	ئىملاسى	inflected	786_col1.png	verified
 D_35256	ئىملاماق	headword	786_col1.png	verified
 D_35257	ئىملىق	headword	786_col1.png	verified
 D_35258	ئىممۇنلا	verb_stem	786_col1.png	verified
@@ -35863,7 +35943,9 @@ D_35409	ئىنس - جىن	headword	789_col2.png	verified
 D_35410	ئىنسۇلىن	headword	789_col2.png	verified
 D_35411	ئىنسىقتى	headword	789_col2.png	verified
 D_35412	ئىنشا	headword	789_col2.png	verified
-D_35412-i1	ئىنشايىم، ئىنشايىڭ، ئىنشاسى	inflected	789_col2.png	verified
+D_35412-i1	ئىنشايىم	inflected	789_col2.png	verified
+D_35412-i2	ئىنشايىڭ	inflected	789_col2.png	verified
+D_35412-i3	ئىنشاسى	inflected	789_col2.png	verified
 D_35413	ئىنشائات	headword	789_col2.png	verified
 D_35413-i1	ئىنشائاتى	inflected	789_col2.png	verified
 D_35414	ئىنشائاللا	headword	789_col2.png	verified
@@ -35932,7 +36014,9 @@ D_35472	ئىيىن¹	headword	790_col3.png	verified
 D_35473	ئىيىن²	headword	790_col3.png	verified
 D_35474	ئىيىندىماق	headword	790_col3.png	verified
 D_35475	يا¹	headword	791_col1.png	verified
-D_35475-i1	يايىم، يايىڭ، ياسى	inflected	791_col1.png	verified
+D_35475-i1	يايىم	inflected	791_col1.png	verified
+D_35475-i2	يايىڭ	inflected	791_col1.png	verified
+D_35475-i3	ياسى	inflected	791_col1.png	verified
 D_35476	يا²	headword	791_col1.png	verified
 D_35477	يا³	headword	791_col1.png	verified
 D_35478	ياباقۇ¹	headword	791_col1.png	verified
