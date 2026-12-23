@@ -2,7 +2,7 @@
 export_audit.py -- export the Gemini audit verdicts and the printed-error lists
 from the dictionary workbooks into two TSV files for publication.
 
-    python export_audit.py --src E:\\uyghur_library\\dictionaries --out audit
+    python export_audit.py --src path/to/dictionaries --out audit
 
 Reads, from every workbook listed in WORKS:
 
