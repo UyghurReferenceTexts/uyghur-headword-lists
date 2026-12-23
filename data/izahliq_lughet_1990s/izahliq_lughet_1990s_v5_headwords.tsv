@@ -75,7 +75,6 @@ D90-5-00081	ماتېرىيالىزملىق	headword	008_2L.png	verified
 D90-5-00082	ماتېرىيالىست	headword	008_2L.png	unverified
 D90-5-00083	ماتېرىيالىستىك	headword	009_1R.png	unverified
 D90-5-00085	ماتېرىيە	headword	009_1R.png	unverified
-D90-5-00085-v1	ماددا II	variant	009_1R.png	unverified
 D90-5-00086	ماتېماتىك	headword	009_1R.png	unverified
 D90-5-00087	ماتېماتىكا	headword	009_2L.png	unverified
 D90-5-00088	ماتېماتىكىلىق	headword	009_2L.png	unverified
@@ -296,16 +295,14 @@ D90-5-00326	ماغدۇرلاندۇرماق	headword	032_1R.png	unverified
 D90-5-00327	ماغدۇرلانماق	headword	032_1R.png	unverified
 D90-5-00328	ماغدۇرلۇق	headword	032_1R.png	unverified
 D90-5-00329	ماغزاپ	headword	032_1R.png	unverified
-D90-5-00330	ماقال I	headword	032_1R.png	verified
+D90-5-00330	ماقال	headword	032_1R.png	verified
 D90-5-00330-i1	ماقالى	inflected	032_1R.png	verified
-D90-5-00331	ماقال	headword	032_2L.png	unverified
 D90-5-00331-v1	داقال	variant	032_2L.png	unverified
 D90-5-00332	ماقالە	headword	032_2L.png	unverified
 D90-5-00333	ماقال-تەمسىل	headword	032_2L.png	unverified
 D90-5-00334	ماقالىلىق	headword	032_2L.png	unverified
-D90-5-00335	ماقام I	headword	032_2L.png	verified
+D90-5-00335	ماقام	headword	032_2L.png	verified
 D90-5-00335-i1	ماقامى	inflected	032_2L.png	verified
-D90-5-00336	ماقام	nonstandard	033_1R.png	verified
 D90-5-00337	ماقۇل	headword	033_1R.png	unverified
 D90-5-00340	ماقۇل جاۋاب	headword	033_2L.png	unverified
 D90-5-00341	ماقۇل چۈشمەك	headword	033_2L.png	unverified
@@ -982,7 +979,6 @@ D90-5-01051	مەرھۇمە	headword	107_1R.png	verified
 D90-5-01052	مەرۇپ	headword	107_1R.png	verified
 D90-5-01053	مەرۇزە	headword	107_2L.png	verified
 D90-5-01054	مەرۇزە گىلەم	headword	107_2L.png	verified
-D90-5-01054-v1	مەرۇزە I	variant	107_2L.png	verified
 D90-5-01057	مەرۇزىچى	headword	107_2L.png	verified
 D90-5-01058	مەرۋايىت	headword	107_2L.png	unverified
 D90-5-01059	مەرۋايىتگۈل	headword	108_1R.png	unverified
@@ -4899,7 +4895,7 @@ D90-5-05428	ھەددىدىن كۆپ	headword	495_1R.png	unverified
 D90-5-05429	ھەددىدىن ئوشۇق	headword	495_1R.png	unverified
 D90-5-05430	ھەددى يوق	headword	495_1R.png	unverified
 D90-5-05431	ھەدە	headword	495_1R.png	verified
-D90-5-05431-v1	ئاچا I	variant	495_1R.png	verified
+D90-5-05431-v1	ئاچا	variant	495_1R.png	verified
 D90-5-05432	ھەددى-ھېساب	headword	495_1R.png	unverified
 D90-5-05433	ھەددى-ھېسابى يوق	headword	495_1R.png	unverified
 D90-5-05434	ھەددى-ھېسابسىز	headword	495_1R.png	unverified
@@ -5463,7 +5459,7 @@ D90-5-06038	ھۇزۇرلىنارلىق	headword	554_1R.png	verified
 D90-5-06039	ھۇزۇرلىنىشماق	headword	554_1R.png	verified
 D90-5-06040	ھۇزۇر-ھالاۋەت	headword	554_1R.png	verified
 D90-5-06041	ھۇشتەك	nonstandard	554_1R.png	verified
-D90-5-06041-c1	پۇشتەك I	corrected_form	554_1R.png	verified
+D90-5-06041-c1	پۇشتەك	corrected_form	554_1R.png	verified
 D90-5-06042	ھۇشقۇرتماق	nonstandard	554_1R.png	verified
 D90-5-06043	ھۇقۇش	headword	554_1R.png	verified
 D90-5-06044	ھۇل	nonstandard	554_2L.png	verified
@@ -5975,7 +5971,6 @@ D90-5-06593	ئوتاشماق	headword	606_1R.png	unverified
 D90-5-06594	ئوتاق	headword	606_2L.png	unverified
 D90-5-06598	ئوتاقچى	headword	606_2L.png	unverified
 D90-5-06599	ئوتالغۇ	headword	606_2L.png	unverified
-D90-5-06599-v1	ئوتاق II	variant	606_2L.png	unverified
 D90-5-06600	ئوتالماق	headword	606_2L.png	unverified
 D90-5-06601	ئوت-بوغۇز	headword	606_2L.png	unverified
 D90-5-06602	ئوتپەرەس	headword	606_2L.png	unverified
@@ -6049,7 +6044,7 @@ D90-5-06674	ئوتتۇرىچە قىممەت	headword	613_1R.png	unverified
 D90-5-06675	ئوتتۇرىچە ھاۋا تېمپېراتۇرىسى	headword	613_1R.png	verified
 D90-5-06676	ئوتتۇرىلاشماق	headword	613_1R.png	verified
 D90-5-06677	ئوتتۇرىلىق	headword	613_2L.png	verified
-D90-5-06677-v1	ئارىلىق I	variant	613_2L.png	verified
+D90-5-06677-v1	ئارىلىق	variant	613_2L.png	verified
 D90-5-06678	ئوتتۇز	headword	613_2L.png	unverified
 D90-5-06679	ئوتتۇز ئوغۇل	headword	613_2L.png	unverified
 D90-5-06680	ئوتتۇز ئوغۇلنىڭ ئالدىدا	headword	613_2L.png	unverified
@@ -6290,7 +6285,7 @@ D90-5-06940	ئورنىتىلماق	headword	636_2L.png	verified
 D90-5-06941	ئورنىدا	headword	636_2L.png	unverified
 D90-5-06942	ئورنىماق	headword	636_2L.png	unverified
 D90-5-06943	ئورۇس	nonstandard	637_1R.png	verified
-D90-5-06943-c1	رۇس II	corrected_form	637_1R.png	verified
+D90-5-06943-c1	رۇس	corrected_form	637_1R.png	verified
 D90-5-06944	ئورۇسگۈل	headword	637_1R.png	verified
 D90-5-06945	ئورۇشماق	headword	637_1R.png	verified
 D90-5-06946	ئورۇق	headword	637_1R.png	verified
@@ -6363,7 +6358,6 @@ D90-5-07022	ئورىئون يۇلتۇز تۈركۈمى	headword	644_2L.png	unver
 D90-5-07023	ئوزا	headword	645_1R.png	unverified
 D90-5-07024-i1	ئوزايى	inflected	645_1R.png	verified
 D90-5-07025	ئوزاقى	headword	645_1R.png	unverified
-D90-5-07025-v1	ئوزا I	variant	645_1R.png	unverified
 D90-5-07026	ئوزدۇرماق	headword	645_1R.png	unverified
 D90-5-07027	ئوزدۇرۇلماق	headword	645_1R.png	unverified
 D90-5-07028	ئوزماق	headword	645_1R.png	unverified
@@ -6468,7 +6462,6 @@ D90-5-07144	ئوغۇتلۇق	headword	655_1R.png	unverified
 D90-5-07145	ئوغۇتلىماق	headword	655_1R.png	unverified
 D90-5-07146	ئوغۇز	headword	655_1R.png	unverified
 D90-5-07148	ئوغۇز سۈتى	headword	655_2L.png	verified
-D90-5-07148-v1	ئوغۇز II	variant	655_2L.png	verified
 D90-5-07149	ئوغۇل	headword	655_2L.png	unverified
 D90-5-07149-i1	ئوغلى	inflected	655_2L.png	unverified
 D90-5-07154	ئوغۇلچاق	headword	655_2L.png	unverified
@@ -6521,7 +6514,7 @@ D90-5-07214	ئوقۇرەك	headword	660_1R.png	verified
 D90-5-07216	ئوقۇرسىمان	headword	660_1R.png	unverified
 D90-5-07217	ئوقۇرلۇق	headword	660_1R.png	unverified
 D90-5-07218	ئوقۇرۇق	headword	660_1R.png	unverified
-D90-5-07218-v1	سايغاق I	variant	660_1R.png	unverified
+D90-5-07218-v1	سايغاق	variant	660_1R.png	unverified
 D90-5-07220	ئوقۇرۇقلىماق	headword	660_1R.png	unverified
 D90-5-07221	ئوقۇش	headword	660_1R.png	unverified
 D90-5-07222	ئوقۇش پۇلى	headword	660_2L.png	unverified
@@ -7067,7 +7060,6 @@ D90-5-07798	ئۇچۇرما	headword	714_1R.png	unverified
 D90-5-07799	ئۇچۇرما بولماق	headword	714_2L.png	unverified
 D90-5-07805	ئۇچۇرماق	headword	714_2L.png	unverified
 D90-5-07806	ئۇچۇرۇم	nonstandard	715_1R.png	verified
-D90-5-07806-c1	ئۇچۇرما I	corrected_form	715_1R.png	verified
 D90-5-07807	ئۇچۇرۇشماق	headword	715_1R.png	verified
 D90-5-07808	ئۇچۇرۇلماق	headword	715_1R.png	verified
 D90-5-07809	ئۇچۇش	headword	715_1R.png	verified
@@ -8577,7 +8569,7 @@ D90-5-09461	ئۈركۈمەك	headword	876_1R.png	unverified
 D90-5-09463	ئۈرگۈنە	headword	876_1R.png	unverified
 D90-5-09464	ئۈرمەك	headword	876_2L.png	verified
 D90-5-09465	ئۈز	nonstandard	876_2L.png	verified
-D90-5-09465-c1	يۈز II	corrected_form	876_2L.png	verified
+D90-5-09465-c1	يۈز	corrected_form	876_2L.png	verified
 D90-5-09466	ئۈزە	nonstandard	876_2L.png	verified
 D90-5-09466-c1	يۈزە	corrected_form	876_2L.png	verified
 D90-5-09467	ئۈزەكى	nonstandard	876_2L.png	verified
@@ -8592,7 +8584,7 @@ D90-5-09475	ئۈزدۈرمەك	headword	877_1R.png	unverified
 D90-5-09477	ئۈزرە	headword	877_2L.png	verified
 D90-5-09478	ئۈزگۈچى	headword	877_2L.png	verified
 D90-5-09480	ئۈزلۈك	nonstandard	877_2L.png	verified
-D90-5-09480-c1	يۈزلۈك I	corrected_form	877_2L.png	verified
+D90-5-09480-c1	يۈزلۈك	corrected_form	877_2L.png	verified
 D90-5-09481	ئۈزلۈكسىز	headword	877_2L.png	verified
 D90-5-09482	ئۈزمەك	headword	878_1R.png	unverified
 D90-5-09483	ئۈزۈپ تاشلانغان ئاش	headword	878_2L.png	unverified

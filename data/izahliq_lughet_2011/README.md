@@ -14,8 +14,8 @@ the 2009 orthographic standard.
 <!-- stats:work -->
 | | |
 |---|---|
-| headwords | 40,027 |
-| verified against scans | 10,698 |
+| headwords | 40,162 |
+| verified against scans | 40,162 |
 | excluded as Chinese transliterations | 350 |
 <!-- stats:end -->
 
@@ -36,6 +36,11 @@ in the root README. 4,195 machine-proposed corrections were verified by a native
 speaker against the scans, of which 2,815 were accepted. Applying them
 corrected 1,866 headwords in place, restored 941 headwords the OCR had skipped,
 and removed 2 spurious rows (see `CHANGELOG.md`, release 1.1.0).
+
+A native speaker then checked every entry of both volumes by hand against the
+scans. That audit is complete as of release 1.5.0: all entries are `verified`.
+Misprints of the book are listed in `audit/print_errors.tsv`, and the errors the
+model had missed in `audit/gemini_recall_2011.tsv`.
 
 ## Filtering
 

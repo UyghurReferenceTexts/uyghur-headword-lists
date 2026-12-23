@@ -3557,7 +3557,6 @@ D90-3-03919-v1	قىليورغا	variant	385_2L.png	verified
 D90-3-03920	سازلىماق	headword	385_2L.png	verified
 D90-3-03921	سازىكەپ	headword	385_2L.png	verified
 D90-3-03922	ساس	nonstandard	385_2L.png	verified
-D90-3-03922-c1	ساز III	corrected_form	385_2L.png	verified
 D90-3-03924	ساغ	nonstandard	386_1R.png	unverified
 D90-3-03925	ساغاداۋا	headword	386_1R.png	unverified
 D90-3-03926	ساغاداۋا بايرىمى	headword	386_1R.png	unverified
@@ -4306,7 +4305,6 @@ D90-3-04760	سەكرىمەك	headword	482_1R.png	unverified
 D90-3-04761	سەكسەن	headword	482_2L.png	unverified
 D90-3-04762	سەكسەن ياماق	headword	482_2L.png	unverified
 D90-3-04763	سەكسەنئاياغ	headword	482_2L.png	verified
-D90-3-04763-v1	سەكسەنپۇت I	variant	482_2L.png	verified
 D90-3-04764	سەكسەنپاچاق	headword	482_2L.png	verified
 D90-3-04765	سەكسەنپۇت	headword	482_2L.png	verified
 D90-3-04767	سەكسەنخالتا	headword	483_1R.png	verified
@@ -4414,7 +4412,6 @@ D90-3-04876	سەن-پەنلەشمەك	headword	495_1R.png	unverified
 D90-3-04878	سەنتۈرۈلمەك	headword	495_1R.png	unverified
 D90-3-04879	سەندەل	headword	495_1R.png	unverified
 D90-3-04882	سەندەل دەرىخى	headword	495_2L.png	unverified
-D90-3-04882-v1	سەندەل II	variant	495_2L.png	unverified
 D90-3-04886	سەندۈرۈلمەك	nonstandard	496_1R.png	unverified
 D90-3-04887	سەندى	headword	496_1R.png	unverified
 D90-3-04888	سەندىرەكلىمەك	headword	496_1R.png	verified
@@ -4538,7 +4535,6 @@ D90-3-05024	سەيناق	headword	511_1R.png	unverified
 D90-3-05025	سەينالىق	headword	511_1R.png	unverified
 D90-3-05026	سەينەك	headword	511_2L.png	unverified
 D90-3-05028	سەينىگە	headword	511_2L.png	unverified
-D90-3-05028-v1	سەينەك II	variant	511_2L.png	unverified
 D90-3-05030	سەيىد	headword	511_2L.png	verified
 D90-3-05031	سەييات	headword	511_2L.png	unverified
 D90-3-05032	سەيياتلىق	headword	511_2L.png	unverified
@@ -6326,7 +6322,7 @@ D90-3-06926	سىڭدۈرۈشمەك	headword	699_2L.png	unverified
 D90-3-06927	سىڭدۈرۈلمەك	headword	699_2L.png	unverified
 D90-3-06928	سىڭمەك	headword	700_1R.png	verified
 D90-3-06929	سىڭىر	headword	700_2L.png	verified
-D90-3-06929-v1	پەي II	variant	700_2L.png	verified
+D90-3-06929-v1	پەي	variant	700_2L.png	verified
 D90-3-06931	سىڭىرتاش	headword	700_2L.png	verified
 D90-3-06932	سىڭىرمەك	headword	700_2L.png	verified
 D90-3-06933	سىڭىش	headword	700_2L.png	verified
@@ -8086,7 +8082,7 @@ D90-3-08871	غېمىگە چۈشمەك	headword	887_2L.png	verified
 D90-3-08872	غېمىنى قىلماق	headword	887_2L.png	unverified
 D90-3-08873	غېمىنى يېمەك	headword	887_2L.png	unverified
 D90-3-08874	غەم-ئەندىشە	headword	887_2L.png	unverified
-D90-3-08875	غەمخان	headword	887_2L.png	unverified
+D90-3-08875	غەمخان	headword	887_2L.png	verified
 D90-3-08876	غەمخانە	headword	888_1R.png	unverified
 D90-3-08877	غەمخور	headword	888_1R.png	verified
 D90-3-08878	غەمخورلۇق	headword	888_1R.png	verified

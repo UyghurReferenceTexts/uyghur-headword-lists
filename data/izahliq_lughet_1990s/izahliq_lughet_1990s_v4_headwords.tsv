@@ -201,7 +201,6 @@ D90-4-00209	قاتلىما نان	headword	027_1R.png	unverified
 D90-4-00210	قاتلىماق	headword	027_1R.png	unverified
 D90-4-00211	قاتما	headword	027_2L.png	unverified
 D90-4-00215	قاتما كېسەل	headword	028_1R.png	unverified
-D90-4-00215-v1	قاتما II	variant	028_1R.png	unverified
 D90-4-00216	قاتماق	headword	028_1R.png	unverified
 D90-4-00218	قاتمال	headword	029_1R.png	unverified
 D90-4-00219	قاتماللاشتۇرماق	headword	029_2L.png	unverified
@@ -323,7 +322,7 @@ D90-4-00358	قارا جىسىم	headword	046_2L.png	unverified
 D90-4-00359	قارا چاپلىماق	headword	046_2L.png	unverified
 D90-4-00360	قارا چويۇن	headword	047_1R.png	unverified
 D90-4-00361	قارا چېچەك	headword	047_1R.png	unverified
-D90-4-00361-v1	چېچەك II	variant	047_1R.png	unverified
+D90-4-00361-v1	چېچەك	variant	047_1R.png	unverified
 D90-4-00362	قارا چېكەتكە	headword	047_1R.png	unverified
 D90-4-00363	قارا چىراغ	headword	047_1R.png	unverified
 D90-4-00364	قارا چىلان	headword	047_2L.png	verified
@@ -591,7 +590,6 @@ D90-4-00636	قارنى-كۆكسى	headword	077_2L.png	unverified
 D90-4-00638	قارنى-كۆكسىنى بوشاتماق	headword	078_1R.png	unverified
 D90-4-00639	قارو	headword	078_1R.png	unverified
 D90-4-00640	قارۇغ	headword	078_1R.png	unverified
-D90-4-00640-v1	قورۇق II	variant	078_1R.png	unverified
 D90-4-00641	قارۇغباشى	headword	078_1R.png	verified
 D90-4-00642	قارۇغچى	headword	078_1R.png	unverified
 D90-4-00643	قارۇغچى باشى	headword	078_1R.png	unverified
@@ -2152,7 +2150,6 @@ D90-4-02332	قوشكېزەك	headword	254_2L.png	verified
 D90-4-02333	قوشلاپ	headword	254_2L.png	unverified
 D90-4-02334	قوشلاپ-قوشلاپ	headword	254_2L.png	unverified
 D90-4-02335	قوشلاق	headword	255_1R.png	unverified
-D90-4-02335-v1	قوشماق I	variant	255_1R.png	unverified
 D90-4-02338	قوشلىماق	headword	255_1R.png	unverified
 D90-4-02339	قوشما	headword	255_1R.png	unverified
 D90-4-02342	قوشما جۈملە	headword	255_2L.png	unverified
@@ -3510,12 +3507,12 @@ D90-4-03804	قىردۇرماق	headword	393_1R.png	unverified
 D90-4-03805	قىرس	headword	393_2L.png	verified
 D90-4-03806	قىرسىدە	headword	393_2L.png	unverified
 D90-4-03807	قىرس-قىرس	headword	393_2L.png	unverified
-D90-4-03808	قىرسلاتماق	headword	393_2L.png	unverified
-D90-4-03809	قىرسلىماق	headword	393_2L.png	unverified
-D90-4-03810	قىرسىق	headword	393_2L.png	unverified
-D90-4-03811	قىرسىقلىق	headword	393_2L.png	unverified
-D90-4-03812	قىرسىلداتماق	headword	393_2L.png	unverified
-D90-4-03813	قىرسىلدىماق	headword	393_2L.png	unverified
+D90-4-03808	قىرسلاتماق	headword	393_2L.png	verified
+D90-4-03809	قىرسلىماق	headword	393_2L.png	verified
+D90-4-03810	قىرسىق	headword	393_2L.png	verified
+D90-4-03811	قىرسىقلىق	headword	393_2L.png	verified
+D90-4-03812	قىرسىلداتماق	headword	393_2L.png	verified
+D90-4-03813	قىرسىلدىماق	headword	393_2L.png	verified
 D90-4-03814	قىرغاق	headword	393_2L.png	unverified
 D90-4-03815	قىرغاقچى	headword	394_1R.png	unverified
 D90-4-03816	قىرغاقلىق	headword	394_1R.png	unverified
@@ -5551,7 +5548,6 @@ D90-4-06056	كوي	headword	601_2L.png	unverified
 D90-4-06059	كويىدا يۈرمەك	headword	601_2L.png	verified
 D90-4-06059-v1	كويىدا بولماق	variant	601_2L.png	verified
 D90-4-06062	كويچەن	headword	602_1R.png	unverified
-D90-4-06062-v1	كوي III	variant	602_1R.png	unverified
 D90-4-06065	كويزا-كىشەن	headword	602_1R.png	unverified
 D90-4-06066	كويلا	headword	602_2L.png	unverified
 D90-4-06067	كويلۇق	headword	602_2L.png	unverified
@@ -5619,7 +5615,7 @@ D90-4-06140	كۇش-كۇش	headword	606_2L.png	unverified
 D90-4-06141	كۇشكۇشلىماق	headword	606_2L.png	verified
 D90-4-06142	كۇشۇلدىماق	headword	607_1R.png	verified
 D90-4-06143	كۇكۇ	headword	607_1R.png	unverified
-D90-4-06143-v1	پىستە II	variant	607_1R.png	unverified
+D90-4-06143-v1	پىستە	variant	607_1R.png	unverified
 D90-4-06144	كۇكۇم	headword	607_1R.png	unverified
 D90-4-06145	كۇكۇم-تالقان	headword	607_1R.png	unverified
 D90-4-06148	كۇڭ	headword	607_1R.png	unverified
@@ -7227,7 +7223,6 @@ D90-4-07873	كىبېرنېتىكا	headword	746_2L.png	unverified
 D90-4-07874	كىبىر	headword	746_2L.png	unverified
 D90-4-07875	كىبرى چوڭ	headword	747_1R.png	unverified
 D90-4-07876	كىبرى ئۈستۈن	headword	747_1R.png	unverified
-D90-4-07877-v1	كەپە II	variant	747_1R.png	verified
 D90-4-07878	كىبىرسىز	headword	747_1R.png	unverified
 D90-4-07879	كىبىرلەنمەك	headword	747_1R.png	unverified
 D90-4-07880	كىبىرلىك	headword	747_2L.png	unverified
@@ -9145,7 +9140,6 @@ D90-4-09980	لوبالار	headword	924_1R.png	unverified
 D90-4-09981	لوبېلىيە	headword	924_1R.png	verified
 D90-4-09981-v1	لوبېلىيە ئوتى	variant	924_1R.png	verified
 D90-4-09983	لوپ	headword	924_1R.png	unverified
-D90-4-09984-v1	لاپ III	variant	924_2L.png	unverified
 D90-4-09985	لوپا	headword	924_2L.png	unverified
 D90-4-09985-v1	لوپا ئەينەك	variant	924_2L.png	unverified
 D90-4-09987	لوپ-لوپ	headword	924_2L.png	unverified

@@ -26,10 +26,10 @@ therefore be spelled differently here than in the 2009 and 2011 lists.
 <!-- stats:work -->
 | | |
 |---|---|
-| headwords | 53,792 |
-| sub-entries | 4,829 |
-| verified against scans | 10,849 |
-| excluded as Chinese transliterations | 443 |
+| headwords | 53,773 |
+| sub-entries | 5,005 |
+| verified against scans | 10,853 |
+| excluded as Chinese transliterations | 445 |
 <!-- stats:end -->
 
 Load all six volumes at once:
@@ -81,5 +81,5 @@ removed 339 (see `CHANGELOG.md`, release 1.2.0).
 
 Entries tagged `[خەن]` (Chinese origin) in the source dictionary's own etymology
 column were reviewed individually and, where confirmed as transliterations,
-removed — 443 rows across the six volumes. See the root README and
+removed — 445 rows across the six volumes. See the root README and
 `excluded/excluded_wordlist.tsv`.
