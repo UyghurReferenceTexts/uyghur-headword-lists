@@ -22,7 +22,7 @@ repository regenerates them.
 
 ## How the audit worked
 
-All three dictionaries were audited with `gemini-3.1-pro-preview`. The model
+The 2009, 2011 and 1990s dictionaries were audited with `gemini-3.1-pro-preview`. The model
 read each scanned page column alongside the rows that OCR had produced from it
 and proposed corrections. A native speaker then checked every proposal against
 the scan and accepted or rejected it. The audit scripts were adjusted to the

@@ -19,6 +19,19 @@ or merged with another row that has the same written form; it was not renumbered
 
 ## [Unreleased]
 
+## [1.7.0] — 2026-12-25
+
+A fourth dictionary: 5,035 dialect headwords with their locations.
+
+### Added
+- `data/diyalekt_lughiti_2007/` — the headword list of *Hazirqi zaman Uyghur tilining diyalékt we shéwiliri lughiti* (2007): 5,035 headwords and 270 variants. 1,677 of its headword forms are in none of the other lists. A new column, `location`, gives the places the book names for each word. Homonyms have their own rows in this list. It records regional forms and is not a spelling reference.
+- `excluded/excluded_wordlist.tsv` — 40 rows from 38 rejected entries of the dialect dictionary; 1,161 rows in all.
+
+### Changed
+- The README files, `CITATION.cff` and `.zenodo.json` now describe four dictionaries.
+
+The lists of the other three dictionaries have not changed.
+
 ## [1.6.0] — 2026-12-25
 
 924 entries corrected, 442 headwords added, 80 removed, 47,026 newly verified.
