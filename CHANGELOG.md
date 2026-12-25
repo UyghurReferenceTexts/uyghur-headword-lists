@@ -21,7 +21,7 @@ or merged with another row that has the same written form; it was not renumbered
 
 ## [1.6.0] — 2026-12-25
 
-929 entries corrected, 442 headwords added, 80 removed, 47,026 newly verified.
+923 entries corrected, 442 headwords added, 80 removed, 47,026 newly verified.
 
 The manual audit of the six 1990s volumes is finished, and with it the whole
 first audit round. A native speaker has now checked every entry of all three
@@ -44,7 +44,7 @@ The changes have several sources:
   `D90-1-00805` instead of `D90-1-00803-v1`.
 
 ### Changed
-- `izahliq_lughet_1990s_v1` — 249 entries corrected, 73 headwords added, 22 removed, 23 sub-entries added, 7 sub-entries removed, 8,116 newly verified.
+- `izahliq_lughet_1990s_v1` — 243 entries corrected, 73 headwords added, 22 removed, 23 sub-entries added, 7 sub-entries removed, 8,116 newly verified.
 - `izahliq_lughet_1990s_v2` — 117 entries corrected, 128 headwords added, 11 removed, 18 sub-entries added, 8 sub-entries removed, 7,481 newly verified.
 - `izahliq_lughet_1990s_v3` — 148 entries corrected, 79 headwords added, 10 removed, 16 sub-entries added, 5 sub-entries removed, 7,435 newly verified.
 - `izahliq_lughet_1990s_v4` — 144 entries corrected, 116 headwords added, 15 removed, 102 sub-entries added, 4 sub-entries removed, 8,448 newly verified.
@@ -55,7 +55,7 @@ The changes have several sources:
 These figures count rows in the source workbooks, headwords and sub-entries
 together.
 
-- `izahliq_lughet_1990s_v1` — 92 misspellings corrected; 160 changes of spacing, hyphens or other formatting; 85 rows added, 68 of them from new page scans; 7 rows removed.
+- `izahliq_lughet_1990s_v1` — 86 misspellings corrected; 160 changes of spacing, hyphens or other formatting; 85 rows added, 68 of them from new page scans; 7 rows removed.
 - `izahliq_lughet_1990s_v2` — 93 misspellings corrected; 30 formatting changes; 127 rows added, 67 of them from new page scans; 7 rows removed.
 - `izahliq_lughet_1990s_v3` — 108 misspellings corrected; 54 formatting changes; 79 rows added, 22 of them from new page scans; 3 rows removed.
 - `izahliq_lughet_1990s_v4` — 146 misspellings corrected; 18 formatting changes; 207 rows added, 179 of them from new page scans; 4 rows removed.
@@ -63,10 +63,10 @@ together.
 - `izahliq_lughet_1990s_v6` — 113 misspellings corrected; 31 formatting changes; 29 rows added; 6 rows removed.
 
 ### Added
-- `audit/gemini_recall_1990s.tsv` — the errors that the model missed in the 1990s volumes, and the round-1 verdicts that were overturned (883 rows). The model found 77.6% of the real spelling errors (1,857 of 2,393), 86.7% of the skipped headwords and all of the cut-off cross-references. The method and the exclusions are described in `audit/README.md`.
+- `audit/gemini_recall_1990s.tsv` — the errors that the model missed in the 1990s volumes, and the round-1 verdicts that were overturned (877 rows). The model found 77.8% of the real spelling errors (1,857 of 2,387), 86.7% of the skipped headwords and all of the cut-off cross-references. The method and the exclusions are described in `audit/README.md`.
 
 ### Changed (audit data and documentation)
-- `audit/print_errors.tsv` — 33 misprints of the 1990s dictionary added; 298 rows in all.
+- `audit/print_errors.tsv` — 39 misprints of the 1990s dictionary added; 304 rows in all.
 - `excluded/excluded_wordlist.tsv` — 1,121 rows (was 1,113). Three entries from the new pages were rejected (`D90-1-10143` بوتۇڭ, `D90-1-10154` بوجاڭ and `D90-5-10048` مەنپەر); the same words had already been rejected in the 2009 and 2011 dictionaries. The other new rows belong to entries that had been rejected earlier.
 - The text of all README files and of this changelog has been revised to make it clearer and to correct language mistakes. One statement in the benchmark section was wrong and has been corrected: not every wrong proposal was labelled "high" by the model; 12 of them were labelled "medium" or "low".
 - `README.md` — a Hugging Face badge has been added, and the note about missing pages has been updated.

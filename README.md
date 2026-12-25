@@ -421,19 +421,19 @@ misses can be counted for the last of the three dictionaries.
 | ---------------------------------------------- | ----------- | ------------------ | ------ |
 | `missing_headword` — entry skipped by OCR      | 1,437       | 220                | 86.7%  |
 | `truncated_arrow_equals` — cross-reference cut | 243         | 0                  | 100%   |
-| `wrong_characters` — spelling                  | 1,857       | 536                | 77.6%  |
+| `wrong_characters` — spelling                  | 1,857       | 530                | 77.8%  |
 
 | recall by volume   | vol 1 | vol 2 | vol 3 | vol 4 | vol 5 | vol 6 |
 | ------------------ | ----- | ----- | ----- | ----- | ----- | ----- |
 | `missing_headword` | 93.0% | 81.5% | 82.3% | 90.8% | 86.1% | 89.2% |
-| `wrong_characters` | 78.2% | 78.0% | 76.7% | 76.1% | 78.7% | 78.6% |
+| `wrong_characters` | 79.5% | 78.0% | 76.7% | 76.1% | 78.7% | 78.6% |
 
 **Low precision, but not low recall.** In the 1990s volumes only one spelling
 proposal in three was right, yet the model still found more than three spelling
 errors in four, about as many as in the 2011 dictionary. It proposed far too
 much, and most of the real errors were somewhere in the pile. The rate is almost
 the same in all six volumes. As in 2011, the most common miss is a dropped ى: 138
-of the 536 lack that one letter and nothing else. In 83 of the 536 the model had
+of the 530 lack that one letter and nothing else. In 82 of the 530 the model had
 flagged the headword but proposed the wrong spelling.
 
 **56 accepted corrections did not survive the manual audit** and are not counted

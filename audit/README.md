@@ -8,11 +8,11 @@ Every figure in those sections can be recomputed from these files.
 | file | rows | contents |
 |---|---:|---|
 | `gemini_audit.tsv` | 16,149 | every correction proposed during the audit, with the native speaker's verdict |
-| `print_errors.tsv` | 298 | misprints in the printed dictionaries themselves |
+| `print_errors.tsv` | 304 | misprints in the printed dictionaries themselves |
 | `gheyret_crosscheck.tsv` | 1,357 | the 2009 dictionary compared with an independent digitization, each difference resolved against the scan |
 | `gemini_recall.tsv` | 1,628 | 2009 dictionary: every error the model missed, for the recall figures |
 | `gemini_recall_2011.tsv` | 693 | 2011 dictionary: every error the model missed, and the verdicts later overturned |
-| `gemini_recall_1990s.tsv` | 883 | the same for the six 1990s volumes |
+| `gemini_recall_1990s.tsv` | 877 | the same for the six 1990s volumes |
 | `spelling_2009_vs_2011.tsv` | 218 | words the 2009 and 2011 dictionaries both print correctly, but spell differently |
 
 `gemini_audit.tsv` and `print_errors.tsv` are generated from the dictionary
@@ -242,7 +242,7 @@ sub-entries are rows of their own, so they are included.
   skipped headwords, 1 cross-reference).
 - *Missed:* every other headword corrected after that point, and every inserted
   row whose text existed nowhere among the headwords. A headword that the model
-  flagged but gave a wrong fix counts as missed (83).
+  flagged but gave a wrong fix counts as missed (82).
 - *Left out:* misprints in the book; spacing, hyphen, homonym-number and encoding
   changes; everything read from the pages that were missing or damaged in the
   first scans (381 inserted rows and 3 changed headwords); 5 inserted rows on
@@ -256,7 +256,7 @@ sub-entries are rows of their own, so they are included.
 |---|---:|---:|---:|
 | `missing_headword` | 1,437 | 220 | 86.7% |
 | `truncated_arrow_equals` | 243 | 0 | 100% |
-| `wrong_characters` | 1,857 | 536 | 77.6% |
+| `wrong_characters` | 1,857 | 530 | 77.8% |
 
 `gemini_recall_1990s.tsv` has the same columns as `gemini_recall_2011.tsv`. The
 code above reproduces this table if `izahliq_lughet_2011` and
@@ -281,8 +281,8 @@ definition text, which is not published.
 | `source_page` | the scanned column image |
 | `note` | reviewer's note, where one was made |
 
-These 298 rows are in the 2009 dictionary (192), the 1990s dictionary (76), 2011
-volume 1 (12) and 2011 volume 2 (18). The 1990s rows are in volume 1 (25),
+These 304 rows are in the 2009 dictionary (192), the 1990s dictionary (82), 2011
+volume 1 (12) and 2011 volume 2 (18). The 1990s rows are in volume 1 (31),
 volume 2 (3), volume 3 (11), volume 4 (9), volume 5 (9) and volume 6 (19).
 
 Notes that mention "anatilim" refer to the Chinese–Uyghur dictionary
