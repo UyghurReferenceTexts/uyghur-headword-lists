@@ -1,11 +1,11 @@
 # Excluded entries
 
 `excluded_wordlist.tsv` lists every row removed from the published headword
-lists as a Chinese transliteration. It exists so the filtering decision is
-auditable rather than invisible — see [*Why the lists are filtered*](../README.md#why-the-lists-are-filtered)
-in the root README for the reasoning.
+lists as a Chinese transliteration, so that anyone can check the filtering
+decisions. The reasons are given under [*Why the lists are
+filtered*](../README.md#why-the-lists-are-filtered) in the root README.
 
-**1,113 rows**, from 982 entries rejected across two review rounds.
+**1,121 rows**, from 985 rejected entries.
 
 | column | meaning |
 |---|---|
@@ -20,15 +20,15 @@ in the root README for the reasoning.
 | dictionary | rows removed |
 |---|---:|
 | Imla 2009 | 318 |
-| 1990s v1 | 50 |
+| 1990s v1 | 52 |
 | 1990s v2 | 131 |
-| 1990s v3 | 123 |
-| 1990s v4 | 83 |
-| 1990s v5 | 24 |
-| 1990s v6 | 34 |
+| 1990s v3 | 124 |
+| 1990s v4 | 85 |
+| 1990s v5 | 26 |
+| 1990s v6 | 35 |
 | 2011 v1 | 251 |
 | 2011 v2 | 99 |
-| **total** | **1,113** |
+| **total** | **1,121** |
 
 A rejection removes rows, not spellings. Where a rejected Chinese
 transliteration is spelled exactly like a native Uyghur word that is kept
@@ -40,14 +40,14 @@ why a few sub-entry rows have a `parent_id` that does not appear in this file.
 ## This list is not final
 
 It will grow. The 2009 imla dictionary has no etymology column, so its
-transliterations cannot be found systematically — only by cross-reference
-against the 2011 dictionary or one at a time during the audit. Its 318
-removals are the least complete of the three works.
+transliterations cannot be found systematically, only by comparison with the
+2011 dictionary or one at a time during the audit. Its list of 318 removed rows
+is therefore the least complete of the three.
 
-Entries can also move the other way. A removal is a judgment about whether a
-form entered ordinary Uyghur usage, not a permanent verdict. If you can make
-the case that one of these belongs in the lists, open an issue and it will be
+Entries can also be restored. A removal is a judgment about whether a form
+entered ordinary Uyghur usage, not a permanent verdict. If you can show that one
+of these entries belongs in the lists, please open an issue, and it will be
 reconsidered.
 
-Restoring a row is exact rather than approximate: `row_id` values are permanent
-and never reused, so any row here can be put back precisely where it was.
+A row can be restored exactly: `row_id` values are permanent and never reused, so
+any row listed here can be put back precisely where it was.
