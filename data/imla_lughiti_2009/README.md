@@ -2,13 +2,13 @@
 
 **ھازىرقى زامان ئۇيغۇر ئەدەبىي تىلىنىڭ ئىملا لۇغىتى (ئىملا ۋە تەلەپپۇز قائىدىسى)**
 
-Compilers: Mirsultan Osmanof, Tahir Abduweli, Abdughappar Abduraxman,
-Memet'éli Abdurehim, Anargül Abdurehim, Enwer Exmet.
-Shinjang Xelq Neshriyati, Ürümchi, 2009. ISBN 978-7-228-12817-4.
+Compilers: Mirsultan Osmanof, Tahir Abduweli, Abdughappar Abduraxman, Memet'éli
+Abdurehim, Anargül Abdurehim, Enwer Exmet. Shinjang Xelq Neshriyati, Ürümchi,
+2009. ISBN 978-7-228-12817-4.
 
 **This is the reference work that defines the current orthographic standard.**
-The 2009 and 2011 lists follow it. The 1990s dictionary predates it and is
-published in its original spelling, not normalized to this standard.
+The 2009 and 2011 lists follow it. The 1990s dictionary is older than the
+standard and is published in its original spelling, without normalization.
 
 <!-- stats:work -->
 | | |
@@ -21,17 +21,18 @@ published in its original spelling, not normalized to this standard.
 
 ## Structure
 
-An orthography dictionary, not an explanatory one: it gives the correct
-spelling, the part of speech, and compounds, but no definitions. Sub-entries are
-the compounds and multi-word expressions listed under each lemma, which is how
-this dictionary records them rather than giving each its own headword.
+This is an orthography dictionary, not an explanatory one: it gives the correct
+spelling, the part of speech and compounds, but no definitions. Sub-entries are
+the compounds and multi-word expressions listed under each lemma. The dictionary
+records them there and does not give each its own headword.
 
 Verb entries are printed with a stem marker; the citation form adds `-ماق`
 or `-مەك`. These appear as `type=verb_stem`.
 
 ## Known source errors
 
-Typesetting errors present in the printed edition:
+Two examples of typesetting errors in the printed edition (all known ones are in
+`audit/print_errors.tsv`):
 
 - `مەخپىيلەشتۈرۈلۈش | مەخپىيلەشتۈرۈلۈش` — the first should read
   `مەخپىيلەشتۈرۈلمەك`
@@ -40,15 +41,18 @@ Typesetting errors present in the printed edition:
 ## Audit
 
 This dictionary went through a machine-assisted audit; see the OCR audit
-benchmark in the root README. 4,045 machine-proposed corrections were verified
-by a native speaker against the scans, of which 3,072 were accepted and applied.
+benchmark in the root README. A native speaker checked 4,045 machine-proposed
+corrections against the scans; 3,072 were accepted and applied.
+
+A native speaker then checked every entry by hand against the scans. That audit
+was completed in release 1.4.0, and all entries are `verified`.
 
 ## Filtering
 
 **This volume has no etymology column**, so Chinese transliterations cannot be
 identified systematically the way they can in the other two dictionaries. The
-318 rows removed here were found by cross-referencing forms already rejected
-in the 2011 dictionary, plus individual identification during the audit.
+318 rows removed here were found by looking for forms already rejected in the
+2011 dictionary, or one at a time during the audit.
 
-That makes this volume's exclusion list the least complete of the three, and it
-will grow as the audit proceeds. See `excluded/excluded_wordlist.tsv`.
+This volume's exclusion list is therefore the least complete of the three, and it
+will grow as more are found. See `excluded/excluded_wordlist.tsv`.
