@@ -4,7 +4,7 @@ Open, machine-readable headword lists extracted from four printed Uyghur
 dictionaries, released as plain TSV under CC BY 4.0.
 
 <!-- stats:headline -->
-**137,649 written forms** and **48,539 sub-entry phrases**, each traceable to
+**137,643 written forms** and **48,539 sub-entry phrases**, each traceable to
 the scanned column it came from.
 <!-- stats:end -->
 
@@ -28,10 +28,15 @@ flag against the scan, and the headword lists were built and published here.
 After that, every entry was checked by hand against the scan. This work is now
 finished for all three dictionaries: the 2009 imla list in v1.4.0, both volumes
 of the 2011 list in v1.5.0, and all six volumes of the 1990s list in v1.6.0.
-The 2007 dialect dictionary was added in v1.7.0; its
-[README](data/diyalekt_lughiti_2007/README.md) describes how it was checked.
+The 2007 dialect dictionary was added in v1.7.0.
 
-\* **Human-in-the-Loop Verified:** The `status_v1` column shows, for every entry, whether a human has checked it against the original scan.
+All four dictionaries are now fully verified against the scans. In the 2009, 2011
+and 1990s lists, a native speaker checked every entry. In the 2007 dialect list,
+Claude compared every headword with the page images. A native speaker decided the
+doubtful readings and checked 759 entries by hand, finding one error, which was
+corrected.
+
+\* **Human-in-the-Loop Verified:** The `status_v1` column shows, for every entry, whether it has been verified against the original scan. *Audit rounds* explains what this means for each dictionary.
 
 ---
 
@@ -123,10 +128,10 @@ line there, because each one has its own location.
 | work | headwords | sub-entries | verified | excluded |
 |---|---|---|---|---|
 | [Imla Lughiti 2009](data/imla_lughiti_2009/) | 38,047 | 43,316 | 38,047 | 318 |
-| [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 54,135 | 5,223 | 54,135 | 453 |
-| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 40,162 | 0 | 40,162 | 350 |
+| [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 54,134 | 5,223 | 54,134 | 453 |
+| [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 40,157 | 0 | 40,157 | 350 |
 | [Diyalékt Lughiti 2007](data/diyalekt_lughiti_2007/) | 5,305 | 0 | 5,305 | 40 |
-| **total** | **137,649** | **48,539** | **137,649** | **1,161** |
+| **total** | **137,643** | **48,539** | **137,643** | **1,161** |
 <!-- stats:end -->
 
 Counts are **after** the exclusions described above; the *excluded* column shows
@@ -163,13 +168,16 @@ want the most recent corrections.
 
 `status_v1` records the first full audit pass:
 
-- `verified` — a human compared this entry with the scan and confirmed it.
+- `verified` — this entry was compared with the scan and confirmed. In the 2009,
+  2011 and 1990s lists, a native speaker checked every entry. In the 2007 dialect
+  list, Claude compared every headword with the page images, and a native speaker
+  decided the doubtful readings and checked 759 entries by hand.
 - `unverified` — not yet checked. The entry is OCR output that has passed only
   automated checks. Since v1.6.0 no entry has this status.
 - *blank* — the entry was added after round 1 had already covered that page.
 
 <!-- stats:verified -->
-Currently **137,649 of 137,649 forms (100.0%) are verified**.
+Currently **137,643 of 137,643 forms (100.0%) are verified**.
 <!-- stats:end -->
 
 When round 2 begins, a `status_v2` column will be added and round 1 will not be
@@ -180,17 +188,18 @@ current status of an entry is its last non-empty `status_vN` column.**
 
 The 2009 list was compared with Gheyret's independent digitization of the same
 dictionary ([gheyret/imlalughet](https://github.com/gheyret/imlalughet)). Of
-80,864 entries, 1,357 (1.7%) differed; each was resolved against the scan. 742
-were our OCR errors (now corrected), 313 were errors in the other list, 164 were
+80,864 entries, 1,357 (1.7%) differed; each was resolved against the scan. 741
+were our OCR errors (now corrected), 313 were errors in the other list, 165 were
 misprints in the book itself (corrected; see
 [`audit/print_errors.tsv`](audit/print_errors.tsv)), 121 are genuine spelling
 variants kept as printed, and 17 were cases where the comparison had paired two
-different entries. Of our 742 errors, 269 were in rows already marked
+different entries. Of our 741 errors, 268 were in rows already marked
 `verified`. A single human pass misses things, which is why a second,
 independent source is valuable. An error that both digitizations share cannot
 show up in such a comparison, but the full manual audit of the 2009 list
 (v1.4.0) covered those too. That audit and the comparison with the 2011
-dictionary (v1.4.1) also corrected twelve of the cross-check's own resolutions.
+dictionary (v1.4.1) also corrected twelve of the cross-check's own resolutions,
+and one more was corrected in v1.8.0.
 Details are in [`audit/README.md`](audit/README.md).
 
 ### Known limitations
@@ -522,6 +531,42 @@ verdicts are overturned in round 2, the figures will be calculated again.
 its confidence and the native speaker's verdict, is in
 [`audit/gemini_audit.tsv`](audit/), so every figure in this section can be
 recomputed.
+
+### OCR error pairs
+
+[`audit/ocr_error_pairs.tsv`](audit/README.md) lists 9,945 OCR errors from these three
+dictionaries: what the OCR read, and what the book prints. It contains the
+errors that the model found and a native speaker accepted, and the errors found
+later by hand or in further checks against the scans.
+
+| dictionary | found by the model | found later | pairs |
+| --- | ---: | ---: | ---: |
+| Imla Lughiti 2009 | 2,258 | 2,464 | 4,722 |
+| Izahliq Lughet 1990s (6 vols) | 1,654 | 1,215 | 2,869 |
+| Izahliq Lughet 2011 (2 vols) | 1,595 | 759 | 2,354 |
+| **total** | **5,507** | **4,438** | **9,945** |
+
+Each pair gives the whole form, the damaged word and, for misread letters, the
+letters themselves, with the kind of error, the `row_id` and the scan image. The
+most common errors are easy to see:
+
+| OCR read | in the book | times |
+| --- | --- | ---: |
+| ∅ | ى | 1,358 |
+| ە | ى | 851 |
+| ۈ | ۇ | 457 |
+| ى | ∅ | 436 |
+| ا | ى | 361 |
+| گ | ك | 326 |
+| و | ۇ | 313 |
+| ۇ | ۈ | 276 |
+| ى | ە | 222 |
+| ز | ن | 167 |
+
+`∅` means that nothing is there: the OCR left a letter out, or added one. The
+pairs can be used to train or test OCR correction for Uyghur, or to make
+realistic errors for training data. The columns, and what was left out, are
+described in [`audit/README.md`](audit/README.md).
 
 **This is why the dataset exists.** A model cannot check Uyghur spelling without
 something to check it against. It needs ground truth, and for Uyghur that ground

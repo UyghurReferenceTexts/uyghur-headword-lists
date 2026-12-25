@@ -959,8 +959,7 @@ D01-00983	ئاغا	headword	035_2L.png	verified
 D01-00985	ئاغاداش	headword	035_2L.png	verified
 D01-00986	ئاغالىماق	headword	035_2L.png	verified
 D01-00987	ئاغامچى	headword	035_2L.png	verified
-D01-00988	ئاغا ـ ئىنى	headword	035_2L.png	verified
-D01-00988-v1	ئاكا ـ ئۇكا	variant	035_2L.png	verified
+D01-00988	ئاغا - ئىنى	headword	035_2L.png	verified
 D01-00989	ئاغداما	headword	035_2L.png	verified
 D01-00990	ئاغدۇرما	headword	035_2L.png	verified
 D01-00991	ئاغدۇرماق	headword	035_2L.png	verified
@@ -1147,8 +1146,7 @@ D01-01171	ئاقىل	headword	041_2L.png	verified
 D01-01172	ئاقىلانە	headword	041_2L.png	verified
 D01-01173	ئاقىلەي - كۆكىلەي	headword	041_2L.png	verified
 D01-01173-v1	ئاقىدى-كۆكىدى	variant	041_2L.png	verified
-D01-01174	ئاقىلەي ـ كۆكىلەي دېمەك	headword	041_2L.png	verified
-D01-01174-v1	ئاقىدى ـ كۆكىدى دېمەك	variant	041_2L.png	verified
+D01-01174	ئاقىلەي - كۆكىلەي دېمەك	headword	041_2L.png	verified
 D01-01175	ئاقىلەيمونچاق	headword	041_2L.png	verified
 D01-01176	ئاقىللىق	headword	041_2L.png	verified
 D01-01177	ئاقىن	headword	041_2L.png	verified
@@ -1425,7 +1423,7 @@ D01-01444	ئالدىرىما	headword	049_2L.png	verified
 D01-01445	ئالدىرىماق	headword	050_1R.png	verified
 D01-01446	ئالدى - ساتتى	headword	050_1R.png	verified
 D01-01447	ئالدى - كەينى	headword	050_1R.png	verified
-D01-01448	ئالدى ـ كەيىنگە قاراپ قالماق	headword	050_1R.png	verified
+D01-01448	ئالدى - كەيىنگە قاراپ قالماق	headword	050_1R.png	verified
 D01-01449	ئالدى - كەينىگە قارىماق	headword	050_1R.png	verified
 D01-01450	ئالدىماق	headword	050_1R.png	verified
 D01-01451	ئالدىن	headword	050_1R.png	verified
@@ -5057,7 +5055,7 @@ D01-05168	بىر - بىرىگە	headword	169_2L.png	verified
 D01-05169	بىر - بىرىنى	headword	169_2L.png	verified
 D01-05170	بىرپەس	headword	169_2L.png	verified
 D01-05171	بىرتالاي	headword	169_2L.png	verified
-D01-05172	بىرتە ـ يېرىمتە	headword	169_2L.png	verified
+D01-05172	بىرتە - يېرىمتە	headword	169_2L.png	verified
 D01-05173	بىرتوقاي	headword	169_2L.png	verified
 D01-05174	بىرتۇرۇپ	headword	169_2L.png	verified
 D01-05175	بىرتۈرلۈك	headword	169_2L.png	verified
@@ -7447,7 +7445,7 @@ D01-07666	تاراقلاتماق	headword	247_2L.png	verified
 D01-07667	تاراقلاشماق	headword	247_2L.png	verified
 D01-07668	تاراقلىماق	headword	247_2L.png	verified
 D01-07669	تاراڭ	headword	247_2L.png	verified
-D01-07670	تاراڭ ـ تاراڭ	headword	247_2L.png	verified
+D01-07670	تاراڭ - تاراڭ	headword	247_2L.png	verified
 D01-07671	تاراڭگا	headword	248_1R.png	verified
 D01-07672	تاراڭلاتماق	headword	248_1R.png	verified
 D01-07673	تاراڭلاشماق	headword	248_1R.png	verified
@@ -7800,7 +7798,6 @@ D01-08064	تاڭغۇت	headword	259_1R.png	verified
 D01-08067	تاڭگازىچى	headword	259_2L.png	verified
 D01-08068	تاڭگازىچىلىق	headword	259_2L.png	verified
 D01-08069	تاڭگىر - تۇڭگۇر	headword	259_2L.png	verified
-D01-08069-v1	تاراڭ - تۇرۇڭ	variant	259_2L.png	verified
 D01-08070	تاڭڭىدە	headword	259_2L.png	verified
 D01-08071	تاڭلا	headword	259_2L.png	verified
 D01-08072	تاڭلا قىيامەت	headword	259_2L.png	verified
@@ -7978,7 +7975,7 @@ D01-08258	تاۋاپچى	headword	264_1R.png	verified
 D01-08259	تاۋاپگاھ	headword	264_1R.png	verified
 D01-08260	تاۋار	headword	264_1R.png	verified
 D01-08261	تاۋار-تورقا	headword	264_1R.png	verified
-D01-08262	تاۋار ـ دۇردۇن	headword	264_2L.png	verified
+D01-08262	تاۋار - دۇردۇن	headword	264_2L.png	verified
 D01-08263	تاۋارگۈل	headword	264_2L.png	verified
 D01-08263-v1	لەيلىگۈل	variant	264_2L.png	verified
 D01-08264	تاۋارلاشتۇرماق	headword	264_2L.png	verified
@@ -8817,7 +8814,7 @@ D01-09113	تەھتىسارا	headword	288_1R.png	verified
 D01-09114	تەھدىت	headword	288_1R.png	verified
 D01-09115	تەھرىر	headword	288_1R.png	verified
 D01-09116	تەھرىرات	headword	288_2L.png	verified
-D01-09117	تەھرىر ـ تەرجىمە	headword	288_2L.png	verified
+D01-09117	تەھرىر - تەرجىمە	headword	288_2L.png	verified
 D01-09118	تەھرىرلەتمەك	headword	288_2L.png	verified
 D01-09119	تەھرىرلەشمەك	headword	288_2L.png	verified
 D01-09120	تەھرىرلەنمەك	headword	288_2L.png	verified
@@ -8901,9 +8898,9 @@ D01-09203	توپا	headword	291_1R.png	verified
 D01-09204	توپا تەرەت	headword	291_1R.png	verified
 D01-09205	توپا تۇتماق	headword	291_1R.png	verified
 D01-09206	توپا- توزان	headword	291_2L.png	verified
-D01-09207	توپا ـ تۇمان	headword	291_2L.png	verified
-D01-09207-v1	توپا ـ توزان	variant	291_2L.png	verified
-D01-09208	توپا ـ چاڭ	headword	291_2L.png	verified
+D01-09207	توپا - تۇمان	headword	291_2L.png	verified
+D01-09207-v1	توپا - توزان	variant	291_2L.png	verified
+D01-09208	توپا - چاڭ	headword	291_2L.png	verified
 D01-09209	توپاز	headword	291_2L.png	verified
 D01-09210	توپان	headword	291_2L.png	verified
 D01-09212	توپبېشى	headword	291_2L.png	verified
@@ -9327,7 +9324,7 @@ D01-09665	تونۇلماق	headword	309_1R.png	verified
 D01-09666	تونۇماق	headword	309_1R.png	verified
 D01-09667	تونىل	headword	309_1R.png	verified
 D01-09668	توۋا	headword	309_1R.png	verified
-D01-09669	توۋا ـ ئىستىغپار	headword	309_2L.png	verified
+D01-09669	توۋا - ئىستىغپار	headword	309_2L.png	verified
 D01-09670	توۋرا	headword	309_2L.png	verified
 D01-09671	توۋلاتماق	headword	309_2L.png	verified
 D01-09672	توۋلاشماق	headword	309_2L.png	verified
@@ -9549,7 +9546,7 @@ D01-09909	تۇغ-ئەلەم	headword	319_1R.png	verified
 D01-09910	تۇغبېگى	headword	319_1R.png	verified
 D01-09911	تۇغچى	headword	319_1R.png	verified
 D01-09912	تۇغدۇرماق	headword	319_1R.png	verified
-D01-09913	تۇغ ـ شەددە	headword	319_2L.png	verified
+D01-09913	تۇغ - شەددە	headword	319_2L.png	verified
 D01-09914	تۇغقان	headword	319_2L.png	verified
 D01-09915	تۇغقانچىلىق	headword	319_2L.png	verified
 D01-09916	تۇغقاندارچىلىق	headword	319_2L.png	verified
@@ -10621,7 +10618,7 @@ D01-11015	تىقىقلىق	headword	357_1R.png	verified
 D01-11016	تىقىلما	headword	357_1R.png	verified
 D01-11017	تىقىلماق	headword	357_1R.png	verified
 D01-11018	تىقىلىشماق	headword	357_1R.png	verified
-D01-11019	تىقىم ـ تىقىم	headword	357_1R.png	verified
+D01-11019	تىقىم - تىقىم	headword	357_1R.png	verified
 D01-11020	تىك	headword	357_2L.png	verified
 D01-11022	تىكەن	headword	357_2L.png	verified
 D01-11023	تىكەنسىز	headword	357_2L.png	verified
@@ -10630,7 +10627,7 @@ D01-11024-v1	كاكتۇس	variant	357_2L.png	verified
 D01-11025	تىكەنلەشتۈرمەك	headword	357_2L.png	verified
 D01-11026	تىكەنلەشمەك	headword	357_2L.png	verified
 D01-11027	تىكەنلىك	headword	357_2L.png	verified
-D01-11028	تىك ـ تاك	headword	357_2L.png	verified
+D01-11028	تىك - تاك	headword	357_2L.png	verified
 D01-11029	تىكتاك	headword	358_1R.png	verified
 D01-11030	تىكتاك توپ	headword	358_1R.png	verified
 D01-11031	تىكتولوگىيە	headword	358_1R.png	verified
@@ -12479,12 +12476,12 @@ D01-13056	چوك	headword	414_2L.png	verified
 D01-13057	چوكا	headword	414_2L.png	verified
 D01-13058	چوكان	headword	414_2L.png	verified
 D01-13059	چوكانتال	headword	414_2L.png	verified
-D01-13060	چوكان ـ سېكىلەك	headword	414_2L.png	verified
+D01-13060	چوكان - سېكىلەك	headword	414_2L.png	verified
 D01-13061	چوكانلىق	headword	415_1R.png	verified
 D01-13062	چوكانلاتماق	headword	415_1R.png	verified
 D01-13063	چوكانلاشماق	headword	415_1R.png	verified
 D01-13064	چوكانلىماق	headword	415_1R.png	verified
-D01-13065	چوك ـ چوك	headword	415_1R.png	verified
+D01-13065	چوك - چوك	headword	415_1R.png	verified
 D01-13066	چوكچوك	headword	415_1R.png	verified
 D01-13067	چوككىدە	headword	415_1R.png	verified
 D01-13068	چوكۇلداتماق	headword	415_1R.png	verified
@@ -12818,7 +12815,7 @@ D01-13421	چۈشەندۈرۈشمەك	headword	425_1R.png	verified
 D01-13422	چۈشەندۈرۈلمەك	headword	425_1R.png	verified
 D01-13423	چۈشەنگۈسىز	headword	425_1R.png	verified
 D01-13424	چۈشەنمەك	headword	425_1R.png	verified
-D01-13425	چۈش ـ پېشىن	headword	425_1R.png	verified
+D01-13425	چۈش - پېشىن	headword	425_1R.png	verified
 D01-13426	چۈشسىمان	headword	425_1R.png	verified
 D01-13427	چۈشكۈرتمەك	headword	425_1R.png	verified
 D01-13428	چۈشكۈرتۈشمەك	headword	425_1R.png	verified
@@ -14243,7 +14240,7 @@ D01-14941	خىرپە	headword	477_1R.png	verified
 D01-14942	خىرت	headword	477_1R.png	verified
 D01-14943	خىرت-خىرت	headword	477_1R.png	verified
 D01-14944	خىرتىڭ	headword	477_1R.png	verified
-D01-14944-v1	خىرتىڭ ـ سىرتىڭ	variant	477_1R.png	verified
+D01-14944-v1	خىرتىڭ - سىرتىڭ	variant	477_1R.png	verified
 D01-14945	خىرتىڭ-سىرتىڭ	headword	477_1R.png	verified
 D01-14946	خىرتىلداتماق	headword	477_1R.png	verified
 D01-14947	خىرتىلداشماق	headword	477_1R.png	verified
@@ -14541,7 +14538,7 @@ D01-15264	داڭىلدىتىشماق	headword	488_2L.png	verified
 D01-15265	داڭىلدىماق	headword	488_2L.png	verified
 D01-15266	دال	headword	488_2L.png	verified
 D01-15267	دالا	headword	488_2L.png	verified
-D01-15268	دالا ـ تۈز	headword	489_1R.png	verified
+D01-15268	دالا - تۈز	headword	489_1R.png	verified
 D01-15269	دالاسى	headword	489_1R.png	verified
 D01-15270	دالالەت	headword	489_1R.png	verified
 D01-15271	دالالەتچى	headword	489_1R.png	verified
@@ -14714,7 +14711,7 @@ D01-15450	دەرەخسىمان	headword	495_1R.png	verified
 D01-15451	دەرەخلىك	headword	495_1R.png	verified
 D01-15452	دەرەش	headword	495_2L.png	verified
 D01-15453	دەرەڭگە	headword	495_2L.png	verified
-D01-15454	دەرەندە ـ چەرەندە	headword	495_2L.png	verified
+D01-15454	دەرەندە - چەرەندە	headword	495_2L.png	verified
 D01-15455	دەربەدەر	headword	495_2L.png	verified
 D01-15456	دەربەست	headword	495_2L.png	verified
 D01-15457	دەرپەردە	headword	495_2L.png	verified
@@ -15707,7 +15704,7 @@ D01-16489	دىلىستان	headword	531_1R.png	verified
 D01-16490	دىماق	headword	531_1R.png	verified
 D01-16491	دىمىقىدىن دۈت چىقارماق	headword	531_1R.png	verified
 D01-16492	دىمىقى ئۈستۈن	headword	531_1R.png	verified
-D01-16493	دىم ـ دام	headword	531_1R.png	verified
+D01-16493	دىم - دام	headword	531_1R.png	verified
 D01-16494	دىمىق	headword	531_1R.png	verified
 D01-16495	دىمىقتا	headword	531_1R.png	verified
 D01-16496	دىمىقتۇرماق	headword	531_2L.png	verified
@@ -15943,7 +15940,7 @@ D01-16726	رەت	headword	540_1R.png	verified
 D01-16728	رەتكە چۈشمەك	headword	540_1R.png	verified
 D01-16729	رەتكە سالماق	headword	540_1R.png	verified
 D01-16730	رەتكە ئۆتمەك	headword	540_1R.png	verified
-D01-16731	رەت ـ رەت	headword	540_2L.png	verified
+D01-16731	رەت - رەت	headword	540_2L.png	verified
 D01-16732	رەتسىز	headword	540_2L.png	verified
 D01-16733	رەتلەتمەك	headword	540_2L.png	verified
 D01-16734	رەتلەشمەك	headword	540_2L.png	verified
@@ -17353,14 +17350,13 @@ D01-18172	ساندۇقچىلىق	headword	593_1R.png	verified
 D01-18173	ساندۇقلۇق	headword	593_1R.png	verified
 D01-18174	ساندۇلاچ	headword	593_1R.png	verified
 D01-18175	سان - ساپا	headword	593_1R.png	verified
-D01-18175-v1	سان - سۈپەت	variant	593_1R.png	verified
 D01-18176	سان - سالماق	headword	593_1R.png	verified
 D01-18177	سانسان	headword	593_1R.png	verified
-D01-18178	سان ـ ساناق	headword	593_2L.png	verified
-D01-18179	سان ـ ساناقسىز	headword	593_2L.png	verified
+D01-18178	سان - ساناق	headword	593_2L.png	verified
+D01-18179	سان - ساناقسىز	headword	593_2L.png	verified
 D01-18180	سانسكرىت	headword	593_2L.png	verified
-D01-18181	سان ـ سۈپەت	headword	593_2L.png	verified
-D01-18182	سان ـ سېپىر	headword	593_2L.png	verified
+D01-18181	سان - سۈپەت	headword	593_2L.png	verified
+D01-18182	سان - سېپىر	headword	593_2L.png	verified
 D01-18183	سانسىز	headword	593_2L.png	verified
 D01-18184	سانسىزلىغان	headword	593_2L.png	verified
 D01-18185	سانلىق	headword	593_2L.png	verified
@@ -17760,8 +17756,7 @@ D01-18589	سەنەقەس	headword	606_2L.png	verified
 D01-18590	سەنەم	headword	606_2L.png	verified
 D01-18592	سەن - پەن	headword	606_2L.png	verified
 D01-18593	سەن - پەن دېيىشمەك	headword	606_2L.png	verified
-D01-18594	سەن ـ پەنلەشمەك	headword	606_2L.png	verified
-D01-18594-v1	سەن ـ پەن دېيىشمەك	variant	606_2L.png	verified
+D01-18594	سەن - پەنلەشمەك	headword	606_2L.png	verified
 D01-18596	سەنتۈرۈلمەك	headword	606_2L.png	verified
 D01-18597	سەنتىرەكلەتمەك	headword	606_2L.png	verified
 D01-18598	سەنتىرەكلەشمەك	headword	606_2L.png	verified
@@ -17999,7 +17994,7 @@ D01-18843	سوق	headword	615_1R.png	verified
 D01-18844	سوقا	headword	615_1R.png	verified
 D01-18846	سوقا سۆھبەت	headword	615_1R.png	verified
 D01-18849	سوقا-سايمان	headword	615_1R.png	verified
-D01-18850	سوقا ـ سەندەلدەك	headword	615_1R.png	verified
+D01-18850	سوقا - سەندەلدەك	headword	615_1R.png	verified
 D01-18851	سوقان	headword	615_1R.png	verified
 D01-18852	سوقتۇرماق	headword	615_1R.png	verified
 D01-18853	سوقتۇرۇشماق	headword	615_1R.png	verified
@@ -19677,7 +19672,7 @@ D01-20593	شوراشماق	headword	677_2L.png	verified
 D01-20594	شورالماق	headword	677_2L.png	verified
 D01-20595	شورپا	headword	677_2L.png	verified
 D01-20596	شورپىسىنىڭ شورپىسى	headword	677_2L.png	verified
-D01-20597	شورپا ـ شەلەڭ	headword	677_2L.png	verified
+D01-20597	شورپا - شەلەڭ	headword	677_2L.png	verified
 D01-20598	شورپىلانماق	headword	677_2L.png	verified
 D01-20599	شورتاڭلىق	headword	678_1R.png	verified
 D01-20600	شورسىز	headword	678_1R.png	verified
@@ -20785,7 +20780,7 @@ D01-21739	بوغۇرساق	headword	142_1R.png	verified
 D01-21740	بولاشماق	headword	143_2L.png	verified
 D01-21741	بولۇشسىز	headword	145_2L.png	verified
 D01-21742	بويلام	headword	147_2L.png	verified
-D01-21743	بۇردا ـ بۇردا	headword	150_1R.png	verified
+D01-21743	بۇردا - بۇردا	headword	150_1R.png	verified
 D01-21744	بۇرمىلاتماق	headword	150_2L.png	verified
 D01-21745	بۇزماق	headword	152_1R.png	verified
 D01-21746	بۇزىلىتىلماق	headword	152_2L.png	verified
@@ -20900,7 +20895,7 @@ D01-21859	تاجاۋۇزلۇق	headword	245_2L.png	verified
 D01-21860	تاختىغا ياتقۇزماق	headword	246_2L.png	verified
 D01-21861	تاختىبېشىغا ئېلىپ قويماق	headword	247_1R.png	verified
 D01-21862	تاراسلاشماق	headword	247_2L.png	verified
-D01-21863	تاراڭ ـ تۇرۇڭ	headword	248_1R.png	verified
+D01-21863	تاراڭ - تۇرۇڭ	headword	248_1R.png	verified
 D01-21864	تارايتىشماق	headword	248_2L.png	verified
 D01-21865	تارتۇقلىماق	headword	249_2L.png	verified
 D01-21866	تارقاقلاشتۇرۇشماق	headword	250_2L.png	verified
@@ -21004,7 +20999,7 @@ D01-21965	جاي - جايى	headword	375_1R.png	verified
 D01-21966	جايسىز	headword	375_1R.png	verified
 D01-21967	جەددال	headword	375_2L.png	verified
 D01-21968	جوي	headword	380_2L.png	verified
-D01-21969	جۇغ ـ جەم	headword	382_1R.png	verified
+D01-21969	جۇغ - جەم	headword	382_1R.png	verified
 D01-21970	جۇغلانما	headword	382_1R.png	verified
 D01-21971	جۇمھۇرىيەتلىك	headword	384_1R.png	verified
 D01-21972	جىققىدە	headword	389_2L.png	verified
@@ -21110,7 +21105,7 @@ D01-22074	دىرامىچىلىق	headword	526_2L.png	verified
 D01-22075	دىرىلداتماق	headword	527_1R.png	verified
 D01-22076	دىرىلداشماق	headword	527_1R.png	verified
 D01-22077	دىففېرېنسىيال - ئىنتېگرال	headword	527_2L.png	verified
-D01-22078	دىڭگىر ـ دىڭگىر	headword	529_2L.png	verified
+D01-22078	دىڭگىر - دىڭگىر	headword	529_2L.png	verified
 D01-22079	دىلى سۇ ئىچمەك	headword	529_2L.png	verified
 D01-22080	دىلخىراج	headword	530_2L.png	verified
 D01-22082	دىۋىنىشماق	headword	533_1R.png	verified
