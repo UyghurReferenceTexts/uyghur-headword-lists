@@ -1,5 +1,5 @@
 cff-version: 1.3.0
-title: "uyghur-headword-lists: headword inventories from three printed Uyghur dictionaries"
+title: "uyghur-headword-lists: headword inventories from four printed Uyghur dictionaries"
 message: "If you use this dataset, please cite it."
 type: dataset
 # Zenodo's CFF parser rejects a person with only `alias:` and fails silently
@@ -13,20 +13,22 @@ authors:
     website: "https://github.com/UyghurReferenceTexts"
 repository-code: "https://github.com/UyghurReferenceTexts/uyghur-headword-lists"
 abstract: >-
-  Open, machine-readable headword lists extracted from three printed Uyghur
-  dictionaries: 132,344 written forms and 48,539 sub-entry phrases in the
+  Open, machine-readable headword lists extracted from four printed Uyghur
+  dictionaries: 137,649 written forms and 48,539 sub-entry phrases in the
   Uyghur (ئۇيغۇر) script. Every entry is traceable to the scanned page column it
   was extracted from and carries a per-round audit status recording whether a
   native speaker has verified it against the original scan. The sources are
   the 2009 Hazirqi zaman Uyghur edebiy tilining imla lughiti, the 2011 Hazirqi
-  zaman Uyghur tilining izahliq lughiti (qisqartilmisi), and the six-volume
-  Uyghur edebiy tilining izahliq lughiti (1990-1999). The 2009 and 2011 lists
+  zaman Uyghur tilining izahliq lughiti (qisqartilmisi), the six-volume
+  Uyghur edebiy tilining izahliq lughiti (1990-1999), and the 2007 Hazirqi zaman
+  Uyghur tilining diyalekt we shewiliri lughiti. The 2009 and 2011 lists
   follow the 2009 orthographic standard; the 1990s volumes are older and
-  are published in their original spelling. Chinese transliterations tagged in the
-  sources' own etymology columns were reviewed individually and removed, with the full
+  are published in their original spelling. The 2007 list records dialect words
+  with their locations and is not a spelling reference. Chinese transliterations
+  tagged in the source dictionaries were reviewed individually and removed, with the full
   removal list published for audit. Also includes a benchmark quantifying
   frontier-model (gemini-3.1-pro-preview) reliability on post-OCR correction of Uyghur Arabic script,
-  covering all three dictionaries, with the full per-proposal verdicts.
+  covering three of the dictionaries, with the full per-proposal verdicts.
   Intended for spellchecking, orthographic normalization, OCR ground truth, and
   language preservation.
 keywords:
@@ -42,7 +44,7 @@ keywords:
 license: CC-BY-4.0
 license-url: "https://github.com/UyghurReferenceTexts/uyghur-headword-lists/blob/main/LICENSE"
 doi: "10.5281/zenodo.22747775"
-version: 1.6.0
+version: 1.7.0
 date-released: "2026-12-25"
 references:
   - type: book
@@ -68,3 +70,11 @@ references:
       name: "Shinjang Xelq Neshriyati"
     year: 2011
     isbn: "978-7-228-13933-0"
+  - type: book
+    title: "ھازىرقى زامان ئۇيغۇر تىلىنىڭ دىئالېكت ۋە شېۋىلىرى لۇغىتى"
+    authors:
+      - name: "Sh.U.A.R. Ijtimaiy Penler Akadémiyisi Til Tetqiqat Orni"
+    publisher:
+      name: "Milletler Neshriyati"
+    year: 2007
+    isbn: "978-7-105-08162-2"

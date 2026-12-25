@@ -5,7 +5,7 @@ lists as a Chinese transliteration, so that anyone can check the filtering
 decisions. The reasons are given under [*Why the lists are
 filtered*](../README.md#why-the-lists-are-filtered) in the root README.
 
-**1,121 rows**, from 985 rejected entries.
+**1,161 rows**, from 1,023 rejected entries.
 
 | column | meaning |
 |---|---|
@@ -28,7 +28,8 @@ filtered*](../README.md#why-the-lists-are-filtered) in the root README.
 | 1990s v6 | 35 |
 | 2011 v1 | 251 |
 | 2011 v2 | 99 |
-| **total** | **1,121** |
+| Dialect 2007 | 40 |
+| **total** | **1,161** |
 
 A rejection removes rows, not spellings. Where a rejected Chinese
 transliteration is spelled exactly like a native Uyghur word that is kept
@@ -42,7 +43,7 @@ why a few sub-entry rows have a `parent_id` that does not appear in this file.
 It will grow. The 2009 imla dictionary has no etymology column, so its
 transliterations cannot be found systematically, only by comparison with the
 2011 dictionary or one at a time during the audit. Its list of 318 removed rows
-is therefore the least complete of the three.
+is therefore the least complete.
 
 Entries can also be restored. A removal is a judgment about whether a form
 entered ordinary Uyghur usage, not a permanent verdict. If you can show that one

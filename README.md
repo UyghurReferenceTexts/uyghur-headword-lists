@@ -1,10 +1,10 @@
 # Uyghur Headword Lists
 
-Open, machine-readable headword lists extracted from three printed Uyghur
+Open, machine-readable headword lists extracted from four printed Uyghur
 dictionaries, released as plain TSV under CC BY 4.0.
 
 <!-- stats:headline -->
-**132,344 written forms** and **48,539 sub-entry phrases**, each traceable to
+**137,649 written forms** and **48,539 sub-entry phrases**, each traceable to
 the scanned column it came from.
 <!-- stats:end -->
 
@@ -20,7 +20,7 @@ the scanned column it came from.
        width="100%">
 </p>
 
-*How the lists are digitized.* The three dictionaries (2009 imla; 1990s, six
+*How the lists are digitized.* The first three dictionaries (2009 imla; 1990s, six
 volumes; 2011, two volumes) were converted to spreadsheets with Tesseract and
 `gemini-3.1-flash-lite`. Then `gemini-3.1-pro-preview` compared each spreadsheet
 with the scanned pages and flagged likely errors. A native speaker checked every
@@ -28,6 +28,8 @@ flag against the scan, and the headword lists were built and published here.
 After that, every entry was checked by hand against the scan. This work is now
 finished for all three dictionaries: the 2009 imla list in v1.4.0, both volumes
 of the 2011 list in v1.5.0, and all six volumes of the 1990s list in v1.6.0.
+The 2007 dialect dictionary was added in v1.7.0; its
+[README](data/diyalekt_lughiti_2007/README.md) describes how it was checked.
 
 \* **Human-in-the-Loop Verified:** The `status_v1` column shows, for every entry, whether a human has checked it against the original scan.
 
@@ -39,13 +41,13 @@ The Uyghur language is targeted for systematic eradication within its homeland o
 
 Amidst this systematic erasure, the practical urgency of this project is clear. The foundational reference works defining standard written Uyghur are now endangered physical artifacts—held in rapidly shrinking numbers and written in a script that modern digital infrastructure largely fails to support. A dictionary that exists only on paper can be easily confiscated, censored, or destroyed. A dictionary transformed into an open, versioned, and globally mirrored dataset with a permanent DOI is indestructible.
 
-This repository provides the concrete technical foundation for that preservation: it extracts the headword inventories of three major Uyghur dictionaries and transforms them into a robust, machine-readable format. It ensures this linguistic data becomes something a machine can process, a researcher can securely cite, and a spellchecker can use to keep the language alive on modern devices.
+This repository provides the concrete technical foundation for that preservation: it extracts the headword inventories of four major Uyghur dictionaries and transforms them into a robust, machine-readable format. It ensures this linguistic data becomes something a machine can process, a researcher can securely cite, and a spellchecker can use to keep the language alive on modern devices.
 
 ## Why the lists are filtered
 
-The 2011 and 1990s source dictionaries were compiled under the very same state apparatus whose assimilationist policies this project counters. One visible legacy of that state control is a layer of Chinese transliterations artificially inserted as Uyghur headwords, tagged as `[خەن]` in the original etymology columns. Standardizing a state-mandated loanword in a reference dictionary is a deliberate tactic to make it appear settled, ordinary, and official. Uyghur linguists have a specific term for the endpoint of this process: *تولۇق ئاسسىمىلياتسىيە* (total assimilation).
+The 2011, 2007 and 1990s source dictionaries were compiled under the very same state apparatus whose assimilationist policies this project counters. One visible legacy of that state control is a layer of Chinese transliterations artificially inserted as Uyghur headwords, tagged as `خەن` in the original dictionaries. Standardizing a state-mandated loanword in a reference dictionary is a deliberate tactic to make it appear settled, ordinary, and official. Uyghur linguists have a specific term for the endpoint of this process: *تولۇق ئاسسىمىلياتسىيە* (total assimilation).
 
-To counteract this, 1,123 entries were reviewed individually. We removed 985 of them from the final lists because they are forced transliterations that never took root in natural Uyghur usage. Counting their variant and sub-entry forms, that is 1,121 TSV rows. The remaining 138 were kept, either because the original tag was an OCR error on a native Uyghur word or because the loanword has become a genuine part of the living language.
+To counteract this, 1,185 entries were reviewed individually. We removed 1,023 of them from the final lists because they are forced transliterations that never took root in natural Uyghur usage. Counting their variant and sub-entry forms, that is 1,161 TSV rows. The remaining 162 were kept, either because the original tag was an OCR error on a native Uyghur word or because the loanword has become a genuine part of the living language.
 
 This is a deliberate editorial intervention, and nothing is deleted silently. Every removed entry is documented in [`excluded/excluded_wordlist.tsv`](excluded/excluded_wordlist.tsv) alongside its original `row_id`, source dictionary, and scanned page, allowing anyone who disagrees with this assessment to trace or reverse the decision. Crucially, this curation was performed word-by-word by a native Uyghur speaker rather than by automated pattern matching. This human review ensures precision; for example, several rejected Chinese transliterations share spellings with legitimate Uyghur homographs (such as جازا *punishment*, پەن *science*, and باشى *his head*), which remain fully intact and protected within the dataset.
 
@@ -64,7 +66,8 @@ volumes are older than the standard and are published in their original
 spelling, without normalization, so the same word can appear in two spellings
 across works. Even the 2009 and 2011 dictionaries sometimes disagree; both are
 published as printed, and the pairs are listed in
-[`audit/spelling_2009_vs_2011.tsv`](audit/README.md). Choose the directory you
+[`audit/spelling_2009_vs_2011.tsv`](audit/README.md). The 2007 dialect dictionary
+records regional forms as they are said, so it is not a spelling reference. Choose the directory you
 need if you want only one standard. Hyphens differ too: in the 1990s lists they
 have no spaces around them (`ئاپاق-چاپاق`), while in many entries of the 2009
 and 2011 lists they do (`A - B`). To bring the 1990s spellings, or other Uyghur
@@ -80,6 +83,7 @@ text, into the 2009 standard, use
 | `type`        | `headword`, `verb_stem`, `variant`, `inflected`, `nonstandard`, `corrected_form` |
 | `source_page` | the scanned column image the entry came from                 |
 | `status_v1`   | `verified`, `unverified`, or blank — see *Audit rounds*      |
+| `location`    | only in the 2007 dialect list: the places where the book records the word |
 
 ### `*_subentries.tsv`
 
@@ -108,7 +112,8 @@ itself and a `-v1` row for the form it points to.
 
 Each distinct written form has one line. Homonyms printed as `ئاپپاق I` and
 `ئاپپاق II` share a single line, because the list is an inventory of spellings,
-not of senses.
+not of senses. The 2007 dialect list is the exception: each homonym keeps its own
+line there, because each one has its own location.
 
 ---
 
@@ -120,7 +125,8 @@ not of senses.
 | [Imla Lughiti 2009](data/imla_lughiti_2009/) | 38,047 | 43,316 | 38,047 | 318 |
 | [Izahliq Lughet 1990s](data/izahliq_lughet_1990s/) (6 vols) | 54,135 | 5,223 | 54,135 | 453 |
 | [Izahliq Lughet 2011](data/izahliq_lughet_2011/) (2 vols) | 40,162 | 0 | 40,162 | 350 |
-| **total** | **132,344** | **48,539** | **132,344** | **1,121** |
+| [Diyalékt Lughiti 2007](data/diyalekt_lughiti_2007/) | 5,305 | 0 | 5,305 | 40 |
+| **total** | **137,649** | **48,539** | **137,649** | **1,161** |
 <!-- stats:end -->
 
 Counts are **after** the exclusions described above; the *excluded* column shows
@@ -144,8 +150,9 @@ df = pd.concat(pd.read_csv(f, sep="\t", dtype=str)
 
 The lists were produced by OCR from scans of the printed books. A native
 speaker then checked them against the scans, entry by entry. That first round is
-now complete for all three dictionaries: 2009 (v1.4.0), 2011 (v1.5.0) and the
-1990s (v1.6.0). One careful pass does not find every error, so corrections will
+now complete for the 2009 (v1.4.0), 2011 (v1.5.0) and 1990s (v1.6.0)
+dictionaries. The 2007 dialect dictionary was checked in a different way, described in
+its [README](data/diyalekt_lughiti_2007/README.md). One careful pass does not find every error, so corrections will
 continue, and the counts above will still change a little as errors are fixed,
 duplicates are merged and skipped entries are restored.
 
@@ -162,7 +169,7 @@ want the most recent corrections.
 - *blank* — the entry was added after round 1 had already covered that page.
 
 <!-- stats:verified -->
-Currently **132,344 of 132,344 forms (100.0%) are verified**.
+Currently **137,649 of 137,649 forms (100.0%) are verified**.
 <!-- stats:end -->
 
 When round 2 begins, a `status_v2` column will be added and round 1 will not be
@@ -206,8 +213,8 @@ is clear, the lists use it, and
 the corrected form. Where it is not clear, the printed form is kept. Most of the
 2009 misprints were found through the cross-check above.
 
-**Remaining errors.** A human has checked every entry of all three dictionaries
-against the scan, but only once, so some errors certainly remain. The audit found
+**Remaining errors.** A human has checked every entry of the 2009, 2011 and 1990s
+dictionaries against the scan, but only once, so some errors certainly remain. The audit found
 three kinds of problem: characters misread by OCR, headwords the OCR skipped
 entirely, and plausible-looking entries that are not in the printed dictionary at
 all. All three are corrected as they are found, which is why the totals above are
@@ -217,7 +224,7 @@ a snapshot and not a fixed figure. If you find an error, please open an issue.
 
 ## What machines got wrong: an OCR audit benchmark
 
-All three dictionaries were audited with assistance from `gemini-3.1-pro-preview`,
+The 2009, 2011 and 1990s dictionaries were audited with assistance from `gemini-3.1-pro-preview`,
 which read each scanned column alongside the rows that OCR had produced from it.
 A native speaker then checked every proposed correction against the scan. The
 result is worth publishing on its own, because it measures something that is
@@ -475,7 +482,7 @@ volumes, which makes it a property of the model rather than of any one book —
 and a cheap discriminator for future models: the ۇ/و and ۈ/ۆ proposals separate
 a model that reads Uyghur script from one that predicts it.
 
-### Across all three dictionaries
+### Across the three audited dictionaries
 
 - **Structural checks are strong, but not uniform.** Cut-off cross-references
   were 322 of 322 correct in 2009 and 2011, and 86% in the 1990s volumes.
@@ -546,6 +553,9 @@ that their authors, editors or publishers endorse this project.
 3. **ھازىرقى زامان ئۇيغۇر تىلىنىڭ ئىزاھلىق لۇغىتى (قىسقارتىلمىسى)** —
    Sh.U.A.R. Milletler Til-Yéziq Xizmiti Komitéti. Shinjang Xelq Neshriyati,
    Ürümchi, 2011. ISBN 978-7-228-13933-0.
+4. **ھازىرقى زامان ئۇيغۇر تىلىنىڭ دىئالېكت ۋە شېۋىلىرى لۇغىتى** — Sh.U.A.R.
+   Ijtimaiy Penler Akadémiyisi Til Tetqiqat Orni. Milletler Neshriyati, Beijing,
+   2007. ISBN 978-7-105-08162-2. *Records dialect words and their locations.*
 
 ## License
 
@@ -555,8 +565,8 @@ commercially, with attribution.
 The license covers **this extraction** — the structural data, the
 identifiers, the audit status, the organization of the lists. It does not and
 cannot license the underlying dictionaries. Definitions, examples, and
-explanatory text are deliberately excluded from this repository; only headwords
-and sub-entry phrases are published, as a factual inventory of what words the
+explanatory text are deliberately excluded from this repository; only headwords,
+sub-entry phrases and, for the dialect list, locations are published, as a factual inventory of what words the
 dictionaries record.
 
 ## Citation
