@@ -21,7 +21,7 @@ or merged with another row that has the same written form; it was not renumbered
 
 ## [1.6.0] — 2026-12-25
 
-923 entries corrected, 442 headwords added, 80 removed, 47,026 newly verified.
+924 entries corrected, 442 headwords added, 80 removed, 47,026 newly verified.
 
 The manual audit of the six 1990s volumes is finished, and with it the whole
 first audit round. A native speaker has now checked every entry of all three
@@ -49,7 +49,7 @@ The changes have several sources:
 - `izahliq_lughet_1990s_v3` — 148 entries corrected, 79 headwords added, 10 removed, 16 sub-entries added, 5 sub-entries removed, 7,435 newly verified.
 - `izahliq_lughet_1990s_v4` — 144 entries corrected, 116 headwords added, 15 removed, 102 sub-entries added, 4 sub-entries removed, 8,448 newly verified.
 - `izahliq_lughet_1990s_v5` — 131 entries corrected, 38 headwords added, 14 removed, 57 sub-entries added, 3 sub-entries removed, 8,201 newly verified.
-- `izahliq_lughet_1990s_v6` — 140 entries corrected, 8 headwords added, 8 removed, 31 sub-entries added, 2 sub-entries removed, 7,345 newly verified.
+- `izahliq_lughet_1990s_v6` — 141 entries corrected, 8 headwords added, 8 removed, 31 sub-entries added, 2 sub-entries removed, 7,345 newly verified.
 
 ### Corrected by hand
 These figures count rows in the source workbooks, headwords and sub-entries
@@ -66,7 +66,7 @@ together.
 - `audit/gemini_recall_1990s.tsv` — the errors that the model missed in the 1990s volumes, and the round-1 verdicts that were overturned (877 rows). The model found 77.8% of the real spelling errors (1,857 of 2,387), 86.7% of the skipped headwords and all of the cut-off cross-references. The method and the exclusions are described in `audit/README.md`.
 
 ### Changed (audit data and documentation)
-- `audit/print_errors.tsv` — 39 misprints of the 1990s dictionary added; 304 rows in all.
+- `audit/print_errors.tsv` — 40 misprints of the 1990s dictionary added; 305 rows in all.
 - `excluded/excluded_wordlist.tsv` — 1,121 rows (was 1,113). Three entries from the new pages were rejected (`D90-1-10143` بوتۇڭ, `D90-1-10154` بوجاڭ and `D90-5-10048` مەنپەر); the same words had already been rejected in the 2009 and 2011 dictionaries. The other new rows belong to entries that had been rejected earlier.
 - The text of all README files and of this changelog has been revised to make it clearer and to correct language mistakes. One statement in the benchmark section was wrong and has been corrected: not every wrong proposal was labelled "high" by the model; 12 of them were labelled "medium" or "low".
 - `README.md` — a Hugging Face badge has been added, and the note about missing pages has been updated.

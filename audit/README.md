@@ -8,7 +8,7 @@ Every figure in those sections can be recomputed from these files.
 | file | rows | contents |
 |---|---:|---|
 | `gemini_audit.tsv` | 16,149 | every correction proposed during the audit, with the native speaker's verdict |
-| `print_errors.tsv` | 304 | misprints in the printed dictionaries themselves |
+| `print_errors.tsv` | 305 | misprints in the printed dictionaries themselves |
 | `gheyret_crosscheck.tsv` | 1,357 | the 2009 dictionary compared with an independent digitization, each difference resolved against the scan |
 | `gemini_recall.tsv` | 1,628 | 2009 dictionary: every error the model missed, for the recall figures |
 | `gemini_recall_2011.tsv` | 693 | 2011 dictionary: every error the model missed, and the verdicts later overturned |
@@ -281,9 +281,9 @@ definition text, which is not published.
 | `source_page` | the scanned column image |
 | `note` | reviewer's note, where one was made |
 
-These 304 rows are in the 2009 dictionary (192), the 1990s dictionary (82), 2011
+These 305 rows are in the 2009 dictionary (192), the 1990s dictionary (83), 2011
 volume 1 (12) and 2011 volume 2 (18). The 1990s rows are in volume 1 (31),
-volume 2 (3), volume 3 (11), volume 4 (9), volume 5 (9) and volume 6 (19).
+volume 2 (3), volume 3 (11), volume 4 (9), volume 5 (9) and volume 6 (20).
 
 Notes that mention "anatilim" refer to the Chinese–Uyghur dictionary
 [xhacker/chinese-uyghur](https://github.com/xhacker/chinese-uyghur).
