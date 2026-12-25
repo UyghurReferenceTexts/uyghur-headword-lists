@@ -25,9 +25,9 @@ can therefore be spelled differently here and in the 2009 and 2011 lists.
 <!-- stats:work -->
 | | |
 |---|---|
-| headwords | 54,135 |
+| headwords | 54,134 |
 | sub-entries | 5,223 |
-| verified against scans | 54,135 |
+| verified against scans | 54,134 |
 | excluded as Chinese transliterations | 453 |
 <!-- stats:end -->
 

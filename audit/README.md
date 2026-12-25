@@ -8,11 +8,12 @@ Every figure in those sections can be recomputed from these files.
 | file | rows | contents |
 |---|---:|---|
 | `gemini_audit.tsv` | 16,149 | every correction proposed during the audit, with the native speaker's verdict |
-| `print_errors.tsv` | 305 | misprints in the printed dictionaries themselves |
+| `print_errors.tsv` | 313 | misprints in the printed dictionaries themselves |
 | `gheyret_crosscheck.tsv` | 1,357 | the 2009 dictionary compared with an independent digitization, each difference resolved against the scan |
 | `gemini_recall.tsv` | 1,628 | 2009 dictionary: every error the model missed, for the recall figures |
 | `gemini_recall_2011.tsv` | 693 | 2011 dictionary: every error the model missed, and the verdicts later overturned |
 | `gemini_recall_1990s.tsv` | 877 | the same for the six 1990s volumes |
+| `ocr_error_pairs.tsv` | 9,945 | OCR errors in the 2009, 2011 and 1990s dictionaries: what the OCR read, and what the book prints |
 | `spelling_2009_vs_2011.tsv` | 218 | words the 2009 and 2011 dictionaries both print correctly, but spell differently |
 
 `gemini_audit.tsv` and `print_errors.tsv` are generated from the dictionary
@@ -268,7 +269,7 @@ code above reproduces this table if `izahliq_lughet_2011` and
 This file lists headwords and sub-entries, and in a few cases words inside a 2011
 definition, that are misspelled in the printed book itself, not by OCR. Each one
 was confirmed against the scan during the audit. The published lists use
-`correct_form`. In the 2009 dictionary, 165 of the rows are sub-entries, as the
+`correct_form`. In the 2009 dictionary, 168 of the rows are sub-entries, as the
 note column says. Rows whose note begins "error is in definition" concern the
 definition text, which is not published.
 
@@ -281,14 +282,64 @@ definition text, which is not published.
 | `source_page` | the scanned column image |
 | `note` | reviewer's note, where one was made |
 
-These 305 rows are in the 2009 dictionary (192), the 1990s dictionary (83), 2011
-volume 1 (12) and 2011 volume 2 (18). The 1990s rows are in volume 1 (31),
-volume 2 (3), volume 3 (11), volume 4 (9), volume 5 (9) and volume 6 (20).
+These 313 rows are in the 2009 dictionary (195), the 1990s dictionary (88), 2011
+volume 1 (12) and 2011 volume 2 (18). The 1990s rows are in volume 1 (32),
+volume 2 (3), volume 3 (11), volume 4 (11), volume 5 (10) and volume 6 (21).
 
 Notes that mention "anatilim" refer to the Chinese–Uyghur dictionary
 [xhacker/chinese-uyghur](https://github.com/xhacker/chinese-uyghur).
 
 Most of the 2009 rows were found through the cross-check described below.
+
+## `ocr_error_pairs.tsv`
+
+One row per OCR error in the 2009, 2011 and 1990s dictionaries, 9,945 in all: the
+form as the OCR read it, and the form as the book prints it. The OCR text is the
+state of each list before any audit; the correct text comes from the lists after
+the full manual audit.
+
+| column | meaning |
+|---|---|
+| `dictionary` | work and volume |
+| `row_id` | the entry in the published list |
+| `source_page` | the scanned column image |
+| `field` | `headword` (6,644), `sub_entry` (2009 only, 2,902), `reference`, the word after `←` or `=` (372), or `inflected_form`, the form in parentheses (27) |
+| `error_type` | the kind of error (below) |
+| `found_by` | `gemini`: proposed by `gemini-3.1-pro-preview` and accepted by a native speaker (5,507); `manual`: found later, by hand or in further checks against the scans (4,438) |
+| `ocr_text` | the whole form as the OCR read it |
+| `correct_text` | the whole form as the book prints it |
+| `ocr_word` | only the damaged word or words; empty when the OCR left something out |
+| `correct_word` | the correct form of those words; empty when the OCR added something |
+| `ocr_letters` | the letters the OCR got wrong, in reading order, separated by spaces; filled for `misread` and `lookalike_character` |
+| `correct_letters` | what the book has in the same places, in the same order |
+
+In the two letter columns, `∅` means that nothing is there and `␣` means a space.
+
+| `error_type` | meaning | pairs |
+|---|---|---:|
+| `misread` | one or more letters were read wrongly, left out or added | 9,024 |
+| `cut_short` | the start is right, but one or more words, or the end of the last word, are missing | 356 |
+| `spacing` | all letters are right, but a space or hyphen was added or lost | 269 |
+| `wrong_word` | a whole word was replaced by another one | 146 |
+| `extra_text` | words that belong to the definition, or a part-of-speech label, were added | 119 |
+| `lookalike_character` | a character from outside the Uyghur alphabet that looks the same or nearly so, such as Arabic ه for ە or Persian ک for ك | 31 |
+
+**The correct side is what the book prints.** Where the book has a misprint, the
+published list has the corrected form, but the pair has the printed one, because
+OCR should read what is on the page. The corrected form is in `print_errors.tsv`.
+
+**Left out on purpose:** errors that only concern spaces around hyphens, arrows,
+homonym numbers or stem marks; skipped headwords, where there is no OCR text to
+compare (they are counted in the recall files); definitions, which were not
+proofread; and entries from pages that were scanned again.
+
+**Not every pair joins to a published row.** The `row_id` of 179 pairs is not in
+`data/`, because the word was excluded as a Chinese transliteration or because
+two homonyms share one line in the published list.
+
+**The counts differ from the recall tables.** Recall was counted per proposal
+and per cell, from the state after the model's audit. Here one entry can give
+several pairs, all kinds of error are included, and misprints are not.
 
 ## `gheyret_crosscheck.tsv`
 
@@ -307,8 +358,10 @@ then; `published_form` is the spelling in the current list.
 **Revised in v1.4.0 and v1.4.1.** In the full manual audit of the 2009 list,
 finished in November 2026, every entry was read against the scan again, and ten
 of the original resolutions were overturned. The comparison of the 2011
-dictionary with 2009 (v1.4.1) overturned two more. The `note` of each of these
-rows ends with "Resolution changed from … in v1.4.0" or "… in v1.4.1", and
+dictionary with 2009 (v1.4.1) overturned two more, and a last look at the scans
+in v1.8.0 one more: the sub-entry ئاليۇمىن قەغەز, where the book has the same
+misprint as in its headword. The `note` of each of these
+rows ends with "Resolution changed from … in v1.4.0", "… in v1.4.1" or "… in v1.8.0", and
 `CHANGELOG.md` lists them. The file will change only if a later audit finds
 another error in it.
 
@@ -326,9 +379,9 @@ another error in it.
 
 | code             | meaning                                                      | entries |
 | ---------------- | ------------------------------------------------------------ | ------: |
-| `ours_wrong`     | OCR misread the page; corrected (in two rows both spellings were wrong: `note` says so, `published_form` has the scan form) |     742 |
+| `ours_wrong`     | OCR misread the page; corrected (in two rows both spellings were wrong: `note` says so, `published_form` has the scan form) |     741 |
 | `his_wrong`      | the scan supports our spelling; Gheyret's list has an error  |     313 |
-| `print_error`    | the printed book is wrong; corrected and listed in `print_errors.tsv` |     164 |
+| `print_error`    | the printed book is wrong; corrected and listed in `print_errors.tsv` |     165 |
 | `his_normalized` | Gheyret follows a spelling rule or another dictionary; the print is kept |      92 |
 | `variant`        | both spellings are headwords in the 2011 or 1990s dictionary |      20 |
 | `era_form`       | a deliberate older spelling; 2011 differs ("2011 form: …" in `note`) |       9 |
@@ -339,7 +392,7 @@ another error in it.
 - Each list caught errors in the other. 55% of the differences were our OCR
   errors and 23% were errors in Gheyret's list. Two independent digitizations
   checked against the scan are better than either one alone.
-- `verified` means checked against the scan, not error-free. 269 of the 742
+- `verified` means checked against the scan, not error-free. 268 of the 741
   OCR errors were in rows already marked `verified`.
 - The comparison finds only places where the two lists disagree. An error both
   digitizations share does not show up. The full manual audit of the 2009 list
@@ -426,6 +479,8 @@ The scanned images themselves are not published. Their file names are given so
 that anyone with access to the printed volumes can find the column in question.
 
 `gemini_recall.tsv`, `gemini_recall_2011.tsv` and `gemini_recall_1990s.tsv` are
-fixed at v1.4.0, v1.5.0 and v1.6.0. `gheyret_crosscheck.tsv` was revised by hand
-in v1.4.0 and v1.4.1 (see above). `spelling_2009_vs_2011.tsv` will be revised as
+fixed at v1.4.0, v1.5.0 and v1.6.0. The few corrections made in v1.8.0 are not in
+them, and they do not change the recall figures noticeably. `gheyret_crosscheck.tsv`
+was revised by hand in v1.4.0, v1.4.1 and v1.8.0 (see above). `ocr_error_pairs.tsv`
+describes the lists as they are in v1.8.0. `spelling_2009_vs_2011.tsv` will be revised as
 its codes are decided.

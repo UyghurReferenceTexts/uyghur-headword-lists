@@ -54,11 +54,12 @@ lists in this repository, neither as headwords nor as sub-entries.
 
 ## Audit
 
-Every headword was compared with the scanned pages, and headwords that the
-extraction had cut short were searched for separately. Doubtful readings were
-decided by a native speaker, who also checked 759 entries by hand and found one
-error, which has been corrected. The locations were read from the scans with OCR,
-and doubtful ones were compared with the page images.
+The list is fully verified against the scans. Claude compared every headword
+with the page images, and headwords that the extraction had cut short were
+searched for separately. Doubtful readings were decided by a native speaker, who
+also checked 759 entries by hand and found one error, which has been corrected.
+The locations were read from the scans with OCR, and doubtful ones were compared
+with the page images.
 
 ## Filtering
 

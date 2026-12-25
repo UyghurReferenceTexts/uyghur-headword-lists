@@ -4,7 +4,7 @@ D_00302	headword	verified	007_col1.png	ئاچبېقىن	ئاچبىقىن	print_e
 D_00499	headword	verified	012_col1.png	ئاراتۈرۈك	ئاراتۈرك	his_wrong	ئاراتۈرۈك	
 D_00744	headword	verified	016_col3.png	ئارىلاشتۇرۇش	ئارىلاشتۇرۇش _	ours_wrong	ئارىلاشتۇرۇش _	
 D_00961	headword	verified	022_col2.png	ئاسماق - تاسماق	ئاسماق-ئاسماق	his_wrong	ئاسماق - تاسماق	
-D_01642	headword	verified	039_col1.png	ئاليومىن	ئاليۇمىن	print_error	ئاليۇمىن	print_error: scan shows ئاليومىن, but 2009's own sub-entry has ئاليۇمىن قەغەز (D_01642). 2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Resolution changed from his_wrong in v1.4.1.
+D_01642	headword	verified	039_col1.png	ئاليومىن	ئاليۇمىن	print_error	ئاليۇمىن	print_error: scan shows ئاليومىن. 2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Resolution changed from his_wrong in v1.4.1.
 D_02193	headword	verified	051_col3.png	ئەتۋركە	ئەتۋىركە	ours_wrong	ئەتۋىركە	
 D_02286	headword	verified	053_col3.png	ئەدەپ - ئىنساپ	ئەدەپ-ئىنساب	his_wrong	ئەدەپ - ئىنساپ	
 D_02306	headword	verified	054_col1.png	ئەر²	ئەر÷	his_wrong	ئەر²	
@@ -131,7 +131,7 @@ D_15354	headword	verified	331_col3.png	دېمۇدۇلياتور	دېمودۇلي
 D_15365	headword	verified	332_col1.png	دېمىفىزا	دېمىغىزا	print_error	دېمىغىزا	print_error: scan shows دېمىفىزا; print form found nowhere; 2011 headword (D01-16297 h) and 1990s headword (D90-3-01725 h) have Gheyret's form.
 D_15446	headword	verified	333_col3.png	دىزېنتېرىيە	دىزىنتېرىيە	ours_wrong	دىزىنتېرىيە	
 D_15466	headword	verified	334_col1.png	دىففراكسىيە	دىفراكسىيە	print_error	دىفراكسىيە	print_error: scan shows دىففراكسىيە. 2009 prints دىففراكسىيە throughout entry D_15466 (headword and all five sub-entries on the scan), but writes دىفراكسىيەسى with one ف elsewhere (D_05478, D_22250, D_33929) and has the neighbouring headword دىفراكتومېتىر (D_15465). 2011 (D01-16405 h) and 1990s (D90-6-05461 d, D90-6-06626 d) have دىفراكسىيە.
-D_15935	headword	verified	343_col3.png	رو = ئاليومىن	رو = ئاليۇمىن	print_error	رو = ئاليۇمىن	print_error: scan shows رو = ئاليومىن, the same misprint as the headword D_01642; 2009's own sub-entry has ئاليۇمىن قەغەز (D_01642). 2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Resolution changed from his_wrong in v1.4.1.
+D_15935	headword	verified	343_col3.png	رو = ئاليومىن	رو = ئاليۇمىن	print_error	رو = ئاليۇمىن	print_error: scan shows رو = ئاليومىن, the same misprint as the headword D_01642. 2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Resolution changed from his_wrong in v1.4.1.
 D_37376	headword	verified	345_col1.png	روياپ	رويال	his_wrong	روياپ	
 D_16167	headword	verified	348_col1.png	رىقابەتلەشتۈرۈش	رىقابەتلەشتۈرۈش _	ours_wrong	رىقابەتلەشتۈرۈش _	
 D_16168	headword	verified	348_col1.png	رىقابەتلەشتۈرۈل	رىقابەتلەشتۈرۈل _	ours_wrong	رىقابەتلەشتۈرۈل _	
@@ -566,7 +566,7 @@ D_01437	sub-entry	verified	034_col3.png	ئالتۇن پىرېمىئۇمى	ئال
 D_01497	sub-entry	verified	036_col2.png	ئالدىن كۈچەندۈرۈش	ئالدىن كۈچلەندۈرۈش	print_error	ئالدىن كۈچلەندۈرۈش	print_error: scan shows ئالدىن كۈچەندۈرۈش; 2009's own headword كۈچلەندۈرۈش (D_25224 h).
 D_01634	sub-entry	verified	038_col3.png	ئالىي ئاگرانوم	ئالىي ئاگرونوم	print_error	ئالىي ئاگرونوم	print_error: scan shows ئالىي ئاگرانوم; 2009's own headword ئاگرونوم (D_01306 h); also 2011 (D01-01262 h) and 1990s (D90-1-01846 h).
 D_01634	sub-entry	verified	038_col3.png	ئالىي لىكتور	ئالىي لېكتور	ours_wrong	ئالىي لېكتور	print error, D02-06603 verified
-D_01642	sub-entry	verified	039_col1.png	ئاليومىن قەغەز	ئاليۇمىن قەغەز	ours_wrong	ئاليۇمىن قەغەز	print error, D01-01595 verified
+D_01642	sub-entry	verified	039_col1.png	ئاليومىن قەغەز	ئاليۇمىن قەغەز	print_error	ئاليۇمىن قەغەز	print_error: scan shows ئاليومىن قەغەز, the same misprint as in the headword. 2011 headword ئاليۇمىن (D01-01595 h). Resolution changed from ours_wrong in v1.8.0.
 D_01723	sub-entry	verified	041_col1.png	ئامېرىكا مېھرىگىياسى	ئامېرىكا مېھرىگىياھى	print_error	ئامېرىكا مېھرىگىياھى	print_error: scan shows مېھرىگىياسى. 2009's own headword D_29134 «مېھرىگىياھ (مېھرىگىياھى)» gives the possessive مېھرىگىياھى; 2011 headword مېھرىگىياھ (D02-08985 h). مېھرىگىياسى is printed in D_01723, D_15340 and D_24439 only.
 D_01758	sub-entry	verified	041_col3.png	ئانالىتىك ئىستراتېگىرافىيە	ئانالىتىك ئىستراتېگرافىيە	ours_wrong	ئانالىتىك ئىستراتېگرافىيە	
 D_02017	sub-entry	verified	047_col1.png	ئايسىمان مىدوزا	ئايسىمان مېدۇزا	ours_wrong	ئايسىمان مېدۇزا	print error, D02-08915, D02-00858, D02-04758

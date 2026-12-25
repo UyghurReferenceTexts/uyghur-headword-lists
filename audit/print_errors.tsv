@@ -3,10 +3,12 @@ imla_lughiti_2009	D_00302	ئاچبېقىن	ئاچبىقىن	007_col1.png	print f
 imla_lughiti_2009	D_00494	ئارا ئىسكرىپكا	ئارا ئىسكىرىپكا	011_col3.png	error is in sub_entry
 imla_lughiti_2009	D_00651	ئارقا پىشاپ	ئارقا پېشاب	014_col3.png	error is in sub_entry. 2009 headword پېشاب (D_06863) and ئالدى پېشاب (D_01463); 2011 D01-07070 «ئارقا پېشاب». 2011 headword D01-00633 «ئارقا پېشاپ» is 2011's own slip.
 imla_lughiti_2009	D_00801	ئازغان مۇنچىقى	ئازغان مونچىقى	018_col2.png	error is in sub_entry. print form found nowhere; 1990s has مونچىقى (D90-4-03245, verified).
+imla_lughiti_2009	D_00958	ئاسانلاش	ئاسلانلاش	022_col1.png	error is in sub_entry. Its headword is ئاسلانلا and the sub-entry before it is ئاسلانلىماق.
 imla_lughiti_2009	D_01130	ئاق توندىرا كەكلىكى	ئاق تۇندرا كەكلىكى	026_col2.png	error is in sub_entry. print form توندىرا found nowhere. Correct form follows 2009's own headword تۇندرا (D_09784 h), consistent with D_09784 «تۇندرا كەكلىكى»/D_09784 «تۇندرا كىلىماتى» (not Gheyret's تۇندىرا, the 2011 form D01-10008).
 imla_lughiti_2009	D_01497	ئالدىن كۈچەندۈرۈش	ئالدىن كۈچلەندۈرۈش	036_col2.png	error is in sub_entry. 2009's own headword كۈچلەندۈرۈش (D_25224 h).
 imla_lughiti_2009	D_01634	ئالىي ئاگرانوم	ئالىي ئاگرونوم	038_col3.png	error is in sub_entry. 2009's own headword ئاگرونوم (D_01306 h); also 2011 (D01-01262 h) and 1990s (D90-1-01846 h).
-imla_lughiti_2009	D_01642	ئاليومىن	ئاليۇمىن	039_col1.png	2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 2009's own sub-entry ئاليۇمىن قەغەز (D_01642). 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions.
+imla_lughiti_2009	D_01642	ئاليومىن	ئاليۇمىن	039_col1.png	2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×. 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions.
+imla_lughiti_2009	D_01642	ئاليومىن قەغەز	ئاليۇمىن قەغەز	039_col1.png	error is in sub_entry. Same misprint as in the headword of this entry.
 imla_lughiti_2009	D_01723	ئامېرىكا مېھرىگىياسى	ئامېرىكا مېھرىگىياھى	041_col1.png	error is in sub_entry. 2009's own headword D_29134 «مېھرىگىياھ (مېھرىگىياھى)» gives the possessive مېھرىگىياھى; 2011 headword مېھرىگىياھ (D02-08985 h). مېھرىگىياسى is printed in D_01723, D_15340 and D_24439 only.
 imla_lughiti_2009	D_02331	ئەرچە سىيغا	ئەرچە سىرغا	054_col2.png	error is in sub_entry. 2009's own headword سىرغا (D_18735 h, earring); also 2011 (D01-19725 h) and 1990s (D90-3-06769 h).
 imla_lughiti_2009	D_02415	ئەرمۇدون قوۋزىقى	ئەرمۇدۇن قوۋزىقى	056_col1.png	error is in sub_entry
@@ -68,7 +70,7 @@ imla_lughiti_2009	D_15466	دىففراكسىيە دەرىجىسى	دىفراكس
 imla_lughiti_2009	D_15466	دىففراكسىيە نۇسخىسى	دىفراكسىيە نۇسخىسى	334_col1.png	error is in sub_entry. scan shows دىففراكسىيە. 2009 prints دىففراكسىيە throughout entry D_15466 (headword and all five sub-entries on the scan), but writes دىفراكسىيەسى with one ف elsewhere (D_05478, D_22250, D_33929) and has the neighbouring headword دىفراكتومېتىر (D_15465). 2011 (D01-16405 h) and 1990s (D90-6-05461 d, D90-6-06626 d) have دىفراكسىيە.
 imla_lughiti_2009	D_15653	رادىيو رۇجىكى	رادىيو روجىكى	338_col1.png	error is in sub_entry. scan shows رۇجىكى (found nowhere else); 2009's own headword روجەك (D_15941 h), also 2011 (D01-16901 h) and 1990s روجىكى (D90-3-02574 d).
 imla_lughiti_2009	D_15854	رەقەملىك چاستوتامېتىر	رەقەملىك چاستوتىمېتىر	342_col1.png	error is in sub_entry. scan shows چاستوتامېتىر (found nowhere else); 2009's own headword چاستوتىمېتىر (D_12095 h).
-imla_lughiti_2009	D_15935	رو = ئاليومىن	رو = ئاليۇمىن	343_col3.png	2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×; 2009's own sub-entry ئاليۇمىن قەغەز (D_01642). 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Same misprint as D_01642; found in the comparison of 2011 v1 with 2009.
+imla_lughiti_2009	D_15935	رو = ئاليومىن	رو = ئاليۇمىن	343_col3.png	2011 headword ئاليۇمىن (D01-01595 h) + 18 definitions; anatilim ئاليۇمىن 165× vs ئاليومىن 1×. 1990s ئاليۇمىن headword (D90-1-02236 h), «رو: ئاليۇمىن» (D90-3-02557 h) and many definitions. Same misprint as D_01642; found in the comparison of 2011 v1 with 2009.
 imla_lughiti_2009	D_16127	رېيتېر ئاگىنتلىقى	رېيتېر ئاگېنتلىقى	347_col1.png	error is in sub_entry
 imla_lughiti_2009	D_16400	زەھەر سانچىماق	زەھەر سانجىماق	353_col2.png	error is in sub_entry. scan shows سانچىماق (found nowhere else); 2009 sub-entries D_01130, D_17136, D_29807 have سانجىماق, as do 2011 (D01-18167 h) and 1990s (D90-3-04323 h).
 imla_lughiti_2009	D_16625	زىماتى كالىزىر	زىماتى كالىزىرە	358_col2.png	error is in sub_entry. scan shows كالىزىر (found nowhere else); 2009's own headword كالىزىرە (D_23939 h).
@@ -112,6 +114,7 @@ imla_lughiti_2009	D_23876	كالتەكسىمان ۋىبىراتور	كالتەك
 imla_lughiti_2009	D_24247	كەڭ بۇلۇڭلۇق لېنزا	كەڭ بۇلۇڭلۇق لىنزا	533_col3.png	error is in sub_entry. scan shows لېنزا (same in D_05070, D_06819, D_24247); 2009's own headword لىنزا (D_27320, verified) and its other sub-entries have لىنزا, as does 2011 (D02-06735 h, verified). لېنزا is not found outside these three rows.
 imla_lughiti_2009	D_24439	كورىيە مېھرىگىياسى	كورىيە مېھرىگىياھى	538_col1.png	error is in sub_entry. 2009's own headword D_29134 «مېھرىگىياھ (مېھرىگىياھى)» gives the possessive مېھرىگىياھى; 2011 headword مېھرىگىياھ (D02-08985 h). مېھرىگىياسى is printed in D_01723, D_15340 and D_24439 only. كورىيە kept as printed (era_form; 2011 appendix has كورېيە).
 imla_lughiti_2009	D_24902	كۆزدىن غايىپ بولماق	كۆزدىن غايىب بولماق	548_col1.png	error is in sub_entry. scan shows غايىپ (only here and D_30149). 2009's own headword غايىب (D_20217 h), also 2011 (D01-05530 d) and 1990s (D90-4-06565 h).
+imla_lughiti_2009	D_24922	كۆزىتىش ئاسترو فىزىكىسى	كۆزىتىش ئاستروفىزىكىسى	549_col3.png	error is in sub_entry. Printed with a space; the 2009 headword is ئاستروفىزىكا (D_00898).
 imla_lughiti_2009	D_24974	كۆك پۇرچاق مېتىسى	كۆك پۇرچاق مىتىسى	550_col3.png	error is in sub_entry. scan shows مېتىسى (same in D_06577 and D_24974); 2009's other pest sub-entries (D_01021, D_03423, D_25103, D_26385, D_27516) have مىتىسى, as does the 1990s (D90-5-09341 s). مېتىسى is not found outside these two rows.
 imla_lughiti_2009	D_24974	كۆك چېرتيۇژ	كۆك چېرتيوژ	550_col3.png	error is in sub_entry. scan shows چېرتيۇژ (found nowhere). 2009's own headword چېرتيوژ (D_13095 h), also 2011 (D01-13551 h) and 1990s (D90-2-07699 h).
 imla_lughiti_2009	D_25015	كۆكسۈ	كۆكسۇ	552_col1.png	print form found nowhere; 2011 headword (D02-04385 h) and 1990s headword (D90-4-06902 h) have Gheyret's form.
@@ -196,6 +199,7 @@ izahliq_lughet_1990s_v1	D90-1-02775	ئەپلاتوتنىڭ زەنجىرىنى ئ
 izahliq_lughet_1990s_v1	D90-1-03382	ئەقلىي ھېسىسيات	ئەقلىي ھېسسىيات	278_1R.png	
 izahliq_lughet_1990s_v1	D90-1-03923	ئەۋرە-چەرۋرىلىك	ئەۋرە-چەۋرىلىك	317_2L.png	
 izahliq_lughet_1990s_v1	D90-1-03991	ئەينەسىزلىك	ئەينەنسىزلىك	324_1R.png	
+izahliq_lughet_1990s_v1	D90-1-04037	باپكار (بابكارى)	باپكار (باپكارى)	329_2L.png	
 izahliq_lughet_1990s_v1	D90-1-04393	باشتىن ئاخىر  باشتىن ئاياغ	باشتىن ئاخىر ← باشتىن ئاياغ	355_1R.png	
 izahliq_lughet_1990s_v1	D90-1-04443	باشقا دەسىسمەك	باشقا دەسسىمەك	358_2L.png	
 izahliq_lughet_1990s_v1	D90-1-04564	بېشىغا ئىسىسىتما چۈشمەك	بېشىغا ئىسسىتما چۈشمەك	368_1R.png	
@@ -238,8 +242,10 @@ izahliq_lughet_1990s_v3	D90-3-08034	شوۋىگۈرۇچ	شوۋىگۈرۈچ	810_1R
 izahliq_lughet_1990s_v3	D90-3-09377	فرانزىئولوگىيىلىك	فرازىئولوگىيىلىك	928_2L.png	
 izahliq_lughet_1990s_v4	D90-4-00673	قارىغۇ ئۈچەي ياللۇغى ← سۇقۇر ئۈچەي ياللۇغى	قارىغۇ ئۈچەي ياللۇغى ← سوقۇر ئۈچەي ياللۇغى	083_1R.png	
 izahliq_lughet_1990s_v4	D90-4-01332	قانات-قۇيۇرۇق چىقارماق	قانات-قۇيرۇق چىقارماق	154_2L.png	
+izahliq_lughet_1990s_v4	D90-4-03383	قۇماق بايسماق	قۇماق باسماق	354_1R.png	
 izahliq_lughet_1990s_v4	D90-4-04243	قىڭراق بورۇن	قىڭراق بۇرۇن	436_2L.png	
 izahliq_lughet_1990s_v4	D90-4-04695	كادبوكسىل كىسلاتالار	كاربوكسىل كىسلاتالار	481_1R.png	
+izahliq_lughet_1990s_v4	D90-4-05641	كرېمنىي ← سىلتسىي	كرېمنىي ← سىلىتسىي	566_2L.png	
 izahliq_lughet_1990s_v4	D90-4-06432	كۆەر كۆزى يوق	كۆرەر كۆزى يوق	629_2L.png	
 izahliq_lughet_1990s_v4	D90-4-07841	كېمبرىي سېستىمىسى	كېمبرىي سىستېمىسى	743_2L.png	
 izahliq_lughet_1990s_v4	D90-4-08542	گەپنى سۆزماق	گەپنى سوزماق	805_1R.png	
@@ -253,11 +259,13 @@ izahliq_lughet_1990s_v5	D90-5-08014	ئۇزھال موقامى	ئۇزھال مۇ�
 izahliq_lughet_1990s_v5	D90-5-08303	ئۈمىۋالنىك	ئۇمىۋالنىك	762_2L.png	
 izahliq_lughet_1990s_v5	D90-5-08560	ئوتكەن ئىشقا سالاۋات	ئۆتكەن ئىشقا سالاۋات	787_2L.png	
 izahliq_lughet_1990s_v5	D90-5-08780	ئۆز قولىقىغا ئىشەنمەسلىك	ئۆز قۇلىقىغا ئىشەنمەسلىك	812_2L.png	
+izahliq_lughet_1990s_v5	D90-5-08967	ئۆستۈرگۈچى گورمون ← سىتىمۇلىن	ئۆستۈرگۈچى گورمون ← ستىمۇلىن	831_1R.png	
 izahliq_lughet_1990s_v5	D90-5-08988	ئۈسۈش سپېكترى	ئۆسۈش سپېكترى	833_2L.png	
 izahliq_lughet_1990s_v6	D90-6-00577	ۋېتا تېئورىمىسى	ۋېتا تېئورېمىسى	043_1R.png	
 izahliq_lughet_1990s_v6	D90-6-01576	ئېلىپنىڭ سۇنىقىنى تونۇماسلىق ← ئېلىپنىڭ سۇنۇقىنى بىلمەسلىك	ئېلىپنىڭ سۇنۇقىنى تونۇماسلىق ← ئېلىپنىڭ سۇنۇقىنى بىلمەسلىك	123_1R.png	
 izahliq_lughet_1990s_v6	D90-6-01621	ئېمۇلسىيلەشتۈرۈش	ئېمۇلسىيىلەشتۈرۈش	126_1R.png	
 izahliq_lughet_1990s_v6	D90-6-02401	ئىدېئال قاتتىق جىسىم كنېماتىكىسى	ئىدېئال قاتتىق جىسىم كىنېماتىكىسى	200_1R.png	
+izahliq_lughet_1990s_v6	D90-6-03533	ئىككى خۇسۇسىيەتلىك ئائېروبى باكتېرىيىسى	ئىككى خۇسۇسىيەتلىك ئانائېروبى باكتېرىيىسى	309_1R.png	
 izahliq_lughet_1990s_v6	D90-6-03970	ئىلىنچۇك	ئىلىنچۈك	347_2L.png	
 izahliq_lughet_1990s_v6	D90-6-04271	ئىندۇكتىپلىق كوئىففىتسېنتى ← ئىندۇكتىپلىق	ئىندۇكتىپلىق كوئېففىتسېنتى ← ئىندۇكتىپلىق	372_2L.png	
 izahliq_lughet_1990s_v6	D90-6-04375	ئىفرا قىزىل نۇررېشاتكىسى	ئىنفرا قىزىل نۇر رېشاتكىسى	381_2L.png	

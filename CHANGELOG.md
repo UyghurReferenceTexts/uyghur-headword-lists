@@ -19,6 +19,28 @@ or merged with another row that has the same written form; it was not renumbered
 
 ## [Unreleased]
 
+## [1.8.0] — 2026-12-25
+
+9,945 OCR error pairs, 38 entries corrected, 6 duplicate rows removed.
+
+### Added
+- `audit/ocr_error_pairs.tsv` — 9,945 OCR errors from the 2009, 2011 and 1990s dictionaries, each with the form the OCR read and the form the book prints. 5,507 were found by the model and accepted by a native speaker; 4,438 were found later, by hand or in further checks against the scans. The columns are described in `audit/README.md`.
+- `audit/print_errors.tsv` — 8 more misprints, found while the pairs were checked: five in the 1990s dictionary (D90-1-04037, D90-4-03383, D90-4-05641, D90-5-08967, D90-6-03533) and three sub-entries of the 2009 dictionary (D_00958, D_01642, D_24922). 313 rows in all.
+
+### Changed
+- `izahliq_lughet_2011_v1` — 32 entries had a stretching line (`ـ`) where the book prints a hyphen: `ئاغا ـ ئىنى` is now `ئاغا - ئىنى`. With their variants, 33 rows changed.
+- `izahliq_lughet_1990s` — 5 rows corrected:
+  - D90-1-04911 `بالا ـ قازا` → `بالا-قازا`, and its inflected form
+  - D90-2-01499 `تەسبى تارتماق` → `تەسۋى تارتماق`
+  - D90-4-05641-v1 `سىلتسىي` → `سىلىتسىي` (misprint in the book)
+  - D90-5-08967-v1 `سىتىمۇلىن` → `ستىمۇلىن` (misprint in the book)
+- `excluded/excluded_wordlist.tsv` — D90-1-09742-v1 `كوادرات` → `كۋادرات`.
+- `audit/gheyret_crosscheck.tsv` — the sub-entry ئاليۇمىن قەغەز (D_01642) changed from `ours_wrong` to `print_error`: the book has the same misprint there as in its headword.
+- The README files, `CITATION.cff` and `.zenodo.json` now say that all four lists are fully verified, and how each one was checked.
+
+### Removed
+- 6 rows whose corrected form was already in the same list: five variants in `izahliq_lughet_2011_v1` (D01-00988-v1, D01-01174-v1, D01-08069-v1, D01-18175-v1, D01-18594-v1) and one in `izahliq_lughet_1990s_v6` (D90-6-06497-v1, `ئېبرېي تىلى`, a misreading of `ئىبرېي تىلى`).
+
 ## [1.7.0] — 2026-12-25
 
 A fourth dictionary: 5,035 dialect headwords with their locations.

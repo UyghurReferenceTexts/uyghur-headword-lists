@@ -14,8 +14,8 @@ the 2009 orthographic standard.
 <!-- stats:work -->
 | | |
 |---|---|
-| headwords | 40,162 |
-| verified against scans | 40,162 |
+| headwords | 40,157 |
+| verified against scans | 40,157 |
 | excluded as Chinese transliterations | 350 |
 <!-- stats:end -->
 
